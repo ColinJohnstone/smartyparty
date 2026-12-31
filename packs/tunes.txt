@@ -1,0 +1,75 @@
+name: Name That Tune
+
+# Pipes and Drums
+tune1 | What's this tune called? | Scotland the Brave | Highland Laddie | The Black Bear | Mairi's Wedding | scotland-the-brave.ogg
+tune1 | What's this tune called? | Amazing Grace | Loch Lomond | Auld Lang Syne | Ye Banks and Braes | amazing-grace.ogg
+tune2 | What's this tune called? | The Skye Boat Song | Loch Lomond | The Rowan Tree | Ye Banks and Braes | the-skye-boat-song.ogg
+tune3 | What's this tune called? | The Black Bear | The Campbells Are Coming | Highland Laddie | Teribus | the-black-bear.ogg
+tune2 | What's this tune called? | Cock o' the North | The Black Bear | Highland Laddie | The Irish Washerwoman | cock-o-the-north.ogg
+tune3 | What's this tune called? | The Barren Rocks of Aden | Teribus | The Rowan Tree | The Earl of Mansfield | the-barren-rocks-of-aden.ogg
+tune2 | What's this tune called? | The Green Hills of Tyrol | The Skye Boat Song | Amazing Grace | The Rowan Tree | the-green-hills-of-tyrol.ogg
+tune2 | What's this tune called? | Mairi's Wedding | Teribus | Scotland the Brave | The Black Bear | mairi-s-wedding.ogg
+tune2 | What's this tune called? | The Bluebells of Scotland | Highland Laddie | Auld Lang Syne | The Rowan Tree | the-bluebells-of-scotland.ogg
+tune3 | What's this tune called? | The Rowan Tree | Loch Lomond | The Skye Boat Song | The Bluebells of Scotland | the-rowan-tree.ogg
+tune3 | What's this tune called? | Teribus | The Barren Rocks of Aden | The Black Bear | Highland Laddie | teribus.ogg
+tune3 | What's this tune called? | The Earl of Mansfield | The Barren Rocks of Aden | Teribus | Scotland the Brave | the-earl-of-mansfield.ogg
+tune3 | What's this tune called? | Blue Bonnets over the Border | Cock o' the North | The Campbells Are Coming | The Irish Washerwoman | blue-bonnets-over-the-border.ogg
+
+# Turn It Up
+tune1 | What's this tune called? | Auld Lang Syne | The Skye Boat Song | Loch Lomond | Amazing Grace | auld-lang-syne.ogg
+tune1 | What's this tune called? | Twinkle Twinkle Little Star | Baa Baa Black Sheep | Row Your Boat | London Bridge | twinkle-twinkle-little-star.ogg
+tune1 | What's this tune called? | Happy Birthday | For He's a Jolly Good Fellow | Auld Lang Syne | Jingle Bells | happy-birthday.ogg
+tune1 | What's this tune called? | Ode to Joy | Fur Elise | Eine kleine Nachtmusik | The Blue Danube | ode-to-joy.ogg
+tune1 | What's this tune called? | Fur Elise | Moonlight Sonata | Minuet in G | Clair de Lune | fur-elise.ogg
+tune1 | What's this tune called? | Jingle Bells | Deck the Halls | We Wish You a Merry Christmas | Frosty the Snowman | jingle-bells.ogg
+tune1 | What's this tune called? | Beethoven's Fifth | Ride of the Valkyries | The Imperial March | William Tell Overture | beethoven-s-fifth.ogg
+tune2 | What's this tune called? | Eine kleine Nachtmusik | Spring from The Four Seasons | Minuet in G | The Marriage of Figaro | eine-kleine-nachtmusik.ogg
+tune2 | What's this tune called? | William Tell Overture | The Can-Can | Light Cavalry | The Lone Prairie | william-tell-overture.ogg
+tune2 | What's this tune called? | In the Hall of the Mountain King | The Sorcerer's Apprentice | Swan Lake | Night on Bald Mountain | in-the-hall-of-the-mountain-king.ogg
+tune2 | What's this tune called? | Swan Lake | The Nutcracker | Romeo and Juliet | Fur Elise | swan-lake.ogg
+tune1 | What's this tune called? | The Can-Can | William Tell Overture | Radetzky March | Flight of the Bumblebee | the-can-can.ogg
+tune2 | What's this tune called? | Ride of the Valkyries | Beethoven's Fifth | Mars from The Planets | 1812 Overture | ride-of-the-valkyries.ogg
+tune2 | What's this tune called? | Toccata and Fugue in D minor | Phantom of the Opera | Moonlight Sonata | Funeral March | toccata-and-fugue-in-d-minor.ogg
+tune1 | What's this tune called? | Here Comes the Bride | Pomp and Circumstance | Wedding March | Canon in D | here-comes-the-bride.ogg
+tune2 | What's this tune called? | Brahms' Lullaby | Rock-a-bye Baby | Twinkle Twinkle Little Star | Silent Night | brahms-lullaby.ogg
+tune1 | What's this tune called? | The Blue Danube | The Skaters' Waltz | Swan Lake | Tales from the Vienna Woods | the-blue-danube.ogg
+tune3 | What's this tune called? | New World Symphony | The Planets | Finlandia | Morning Mood | new-world-symphony.ogg
+tune1 | What's this tune called? | Spring from The Four Seasons | Minuet in G | Eine kleine Nachtmusik | Canon in D | spring-from-the-four-seasons.ogg
+tune2 | What's this tune called? | Also sprach Zarathustra | The Planets | Star Wars | Ride of the Valkyries | also-sprach-zarathustra.ogg
+tune2 | What's this tune called? | Minuet in G | Fur Elise | Canon in D | Eine kleine Nachtmusik | minuet-in-g.ogg
+tune2 | What's this tune called? | The Entertainer | Maple Leaf Rag | Chopsticks | Heart and Soul | the-entertainer.ogg
+tune2 | What's this tune called? | La donna e mobile | O Sole Mio | Nessun Dorma | Funiculi Funicula | la-donna-e-mobile.ogg
+tune1 | What's this tune called? | Mary Had a Little Lamb | London Bridge | Three Blind Mice | Old MacDonald | mary-had-a-little-lamb.ogg
+tune1 | What's this tune called? | London Bridge | Mary Had a Little Lamb | Pop Goes the Weasel | Row Your Boat | london-bridge.ogg
+tune1 | What's this tune called? | Row Your Boat | Frere Jacques | Three Blind Mice | Pop Goes the Weasel | row-your-boat.ogg
+tune1 | What's this tune called? | Frere Jacques | Alouette | Row Your Boat | London Bridge | frere-jacques.ogg
+tune1 | What's this tune called? | Yankee Doodle | Dixie | Turkey in the Straw | Oh! Susanna | yankee-doodle.ogg
+tune1 | What's this tune called? | When the Saints Go Marching In | Down by the Riverside | This Little Light of Mine | Oh! Susanna | when-the-saints-go-marching-in.ogg
+tune1 | What's this tune called? | Pop Goes the Weasel | Hickory Dickory Dock | Old MacDonald | Three Blind Mice | pop-goes-the-weasel.ogg
+tune1 | What's this tune called? | Old MacDonald Had a Farm | Mary Had a Little Lamb | The Wheels on the Bus | Bingo | old-macdonald-had-a-farm.ogg
+tune1 | What's this tune called? | Silent Night | Away in a Manger | Brahms' Lullaby | O Holy Night | silent-night.ogg
+tune1 | What's this tune called? | Deck the Halls | Jingle Bells | Joy to the World | Good King Wenceslas | deck-the-halls.ogg
+tune1 | What's this tune called? | We Wish You a Merry Christmas | Deck the Halls | Jingle Bells | The Twelve Days of Christmas | we-wish-you-a-merry-christmas.ogg
+tune2 | What's this tune called? | Joy to the World | Hark! The Herald Angels Sing | O Come All Ye Faithful | Deck the Halls | joy-to-the-world.ogg
+tune2 | What's this tune called? | Carol of the Bells | Silver Bells | Sleigh Ride | Dance of the Sugar Plum Fairy | carol-of-the-bells.ogg
+tune2 | What's this tune called? | O Christmas Tree | Silent Night | Away in a Manger | The Holly and the Ivy | o-christmas-tree.ogg
+tune1 | What's this tune called? | The Star-Spangled Banner | America the Beautiful | God Save the King | Hail to the Chief | the-star-spangled-banner.ogg
+tune1 | What's this tune called? | God Save the King | Rule Britannia | Land of Hope and Glory | O Canada | god-save-the-king.ogg
+tune2 | What's this tune called? | La Marseillaise | The Star-Spangled Banner | Rule Britannia | The Can-Can | la-marseillaise.ogg
+tune2 | What's this tune called? | Greensleeves | Scarborough Fair | Danny Boy | The Skye Boat Song | greensleeves.ogg
+tune2 | What's this tune called? | Oh! Susanna | Yankee Doodle | Camptown Races | Turkey in the Straw | oh-susanna.ogg
+tune1 | What's this tune called? | Drunken Sailor | Whiskey in the Jar | Blow the Man Down | The Wellerman | drunken-sailor.ogg
+tune2 | What's this tune called? | My Bonnie Lies over the Ocean | Danny Boy | Molly Malone | Loch Lomond | my-bonnie-lies-over-the-ocean.ogg
+tune2 | What's this tune called? | Take Me Out to the Ball Game | Bicycle Built for Two | In the Good Old Summertime | The Sidewalks of New York | take-me-out-to-the-ball-game.ogg
+tune2 | What's this tune called? | Danny Boy | Greensleeves | Molly Malone | The Minstrel Boy | danny-boy.ogg
+tune2 | What's this tune called? | Loch Lomond | The Skye Boat Song | Danny Boy | Amazing Grace | loch-lomond.ogg
+tune2 | What's this tune called? | The Irish Washerwoman | Drunken Sailor | Cock o' the North | The Kesh Jig | the-irish-washerwoman.ogg
+tune2 | What's this tune called? | Turkey in the Straw | Yankee Doodle | Oh! Susanna | Dixie | turkey-in-the-straw.ogg
+tune2 | What's this tune called? | Canon in D | Air on the G String | Spring from The Four Seasons | Moonlight Sonata | canon-in-d.ogg
+
+# True North
+tune1 | What's this tune called? | O Canada | The Maple Leaf Forever | God Save the King | Land of Hope and Glory | o-canada.ogg
+tune2 | What's this tune called? | Alouette | Frere Jacques | Sur le Pont d'Avignon | Au Clair de la Lune | alouette.ogg
+
+# Level Up
+tune1 | Which game made this Russian folk tune famous? | Tetris | Super Mario Bros. | Pac-Man | Frogger | tetris.ogg

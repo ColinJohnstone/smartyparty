@@ -1,0 +1,331 @@
+# Higher or Lower: the numbers the game compares.
+# A heading starts a topic: [Title | more word | less word | unit | how far apart two numbers must be]
+# The last part is either x1.2 (at least 1.2 times as big) or +10 (at least 10 more).
+# Under it, one per line: name | number     A topic needs at least eight lines.
+
+[How tall is it? | Taller | Shorter | m | x1.08]
+Burj Khalifa | 828
+Merdeka 118 | 679
+Shanghai Tower | 632
+CN Tower | 553
+Taipei 101 | 508
+Petronas Towers | 452
+Eiffel Tower | 330
+The Shard | 310
+Gateway Arch | 192
+Space Needle | 184
+Washington Monument | 169
+Great Pyramid of Giza | 139
+London Eye | 135
+Big Ben's tower | 96
+Leaning Tower of Pisa | 56
+Nelson's Column | 52
+Christ the Redeemer, without its base | 30
+
+[How high is the mountain? | Higher | Lower | m | x1.05]
+Mount Everest | 8849
+Aconcagua | 6961
+Denali | 6190
+Mount Kilimanjaro | 5895
+Mont Blanc | 4806
+The Matterhorn | 4478
+Mount Robson | 3954
+Mount Fuji | 3776
+Mount Olympus, Greece | 2918
+Ben Nevis | 1345
+Mount Vesuvius | 1281
+Snowdon | 1085
+Scafell Pike | 978
+Arthur's Seat | 251
+
+[How long is the river? | Longer | Shorter | km | x1.12]
+The Nile | 6650
+The Congo | 4700
+The Mississippi | 3766
+The Volga | 3530
+The Danube | 2850
+The Colorado | 2330
+The Rhine | 1230
+The Loire | 1006
+The Seine | 777
+The Thames | 346
+The Tay | 188
+
+[How big is the country? | Bigger | Smaller | thousand square km | x1.08]
+Russia | 17098
+Canada | 9985
+Brazil | 8516
+Australia | 7692
+India | 3287
+Argentina | 2780
+Algeria | 2382
+Mexico | 1964
+South Africa | 1221
+Egypt | 1002
+Spain | 506
+Sweden | 450
+Japan | 378
+Italy | 301
+New Zealand | 268
+United Kingdom | 244
+Iceland | 103
+Ireland | 70
+Switzerland | 41
+Jamaica | 11
+
+[How many people live there? | More | Fewer | million | x1.12]
+India | 1460
+United States | 347
+Indonesia | 286
+Nigeria | 238
+Brazil | 213
+Russia | 144
+Japan | 123
+Germany | 84
+United Kingdom | 70
+Italy | 59
+Canada | 41
+Australia | 27
+Netherlands | 18
+Sweden | 11
+New Zealand | 5
+Iceland | 0.4
+
+[How many people live there? (2021 census) | More | Fewer | people | x1.08]
+Toronto | 2794356
+Montreal | 1762949
+Calgary | 1306784
+Ottawa | 1017449
+Winnipeg | 749607
+Vancouver | 662248
+Hamilton, Ontario | 569353
+Halifax | 439819
+Saskatoon | 266141
+Regina | 226404
+Kingston, Ontario | 132485
+St. John's | 110525
+Victoria, BC | 91867
+Aurora, Ontario | 62057
+Charlottetown | 38809
+Whitehorse | 28201
+
+[How fast can it go? | Faster | Slower | km/h | x1.12]
+A peregrine falcon, diving | 320
+A cheetah | 104
+A pronghorn antelope | 88
+A greyhound | 70
+A grizzly bear | 56
+A pet cat | 48
+Usain Bolt | 44
+A gentoo penguin, swimming | 36
+A house mouse | 13
+A giant tortoise | 0.3
+
+[How fast is it? | Faster | Slower | km/h | x1.12]
+The Space Station in orbit | 27600
+Concorde | 2180
+Sound, at sea level | 1235
+A jumbo jet, cruising | 900
+The fastest badminton smash | 565
+A Japanese bullet train | 320
+The fastest tennis serve | 263
+A skydiver, belly down | 195
+The fastest baseball pitch | 170
+A raindrop | 32
+A person walking | 5
+
+[How much does it weigh? | Heavier | Lighter | kg | x1.4]
+A blue whale | 140000
+An African elephant | 6000
+A white rhino | 2300
+A giraffe | 1200
+A horse | 500
+A lion | 190
+A giant panda | 110
+An emperor penguin | 30
+A bald eagle | 5
+A guinea pig | 1
+A robin | 0.02
+
+[Roughly how long does it live? | Longer | Not as long | years | x1.4]
+A Greenland shark | 270
+A bowhead whale | 200
+A giant tortoise | 130
+An elephant | 65
+A horse | 28
+A pet cat | 15
+A rabbit | 9
+A guinea pig | 6
+A hamster | 2.5
+
+[How wide is it? | Wider | Narrower | km | x1.03]
+The Sun | 1391000
+Jupiter | 139820
+Saturn | 116460
+Uranus | 50724
+Neptune | 49244
+Earth | 12742
+Venus | 12104
+Mars | 6779
+Ganymede | 5268
+Mercury | 4879
+The Moon | 3474
+Pluto | 2377
+Ceres | 940
+
+[How long is the film? | Longer | Shorter | minutes | x1.05]
+Return of the King | 201
+Titanic | 194
+Avengers: Endgame | 181
+The Godfather | 175
+Avatar | 162
+The first Harry Potter film | 152
+Forrest Gump | 142
+The Matrix | 136
+Jurassic Park | 127
+Star Wars, the first one | 121
+Barbie | 114
+Home Alone | 103
+Shrek | 90
+Toy Story | 81
+Bambi | 70
+
+[How long is it? | Longer | Shorter | m | x1.08]
+A marathon | 42195
+A Canadian football field, end to end | 137
+An American football field, end to end | 110
+An Olympic swimming pool | 50
+An NHL rink | 61
+A basketball court | 28
+A tennis court | 23.8
+A cricket pitch | 20.1
+A bowling lane, to the head pin | 18.3
+A badminton court | 13.4
+A squash court | 9.75
+A full-size snooker table | 3.6
+A table tennis table | 2.74
+
+[How many are there? | More | Fewer | | x1.05]
+Minutes in a day | 1440
+Days in a leap year | 366
+Points in a perfect game of bowling | 300
+Bones in an adult's body | 206
+Members of the United Nations | 193
+Hours in a week | 168
+Known elements | 118
+Tiles in English Scrabble | 100
+Keys on a piano | 88
+Squares on a chessboard | 64
+Countries in Africa | 54
+US states | 50
+Teeth in a dog's mouth | 42
+Dominoes in a double-six set | 28
+Letters in the English alphabet | 26
+Balls on a snooker table | 22
+Holes on a golf course | 18
+Canadian provinces and territories | 13
+Notes on a bagpipe chanter | 9
+Strings on a violin | 4
+
+[At what temperature does it melt? | Hotter | Cooler | degrees C | x1.05]
+Tungsten | 3422
+Platinum | 1768
+Iron | 1538
+Copper | 1085
+Silver | 962
+Aluminium | 660
+Zinc | 420
+Lead | 327
+Tin | 232
+Beeswax | 63
+Chocolate | 34
+
+[How long is the bridge? | Longer | Shorter | m | x1.1]
+Confederation Bridge, PEI | 12900
+Oresund Bridge | 7845
+Akashi Kaikyo Bridge | 3911
+Golden Gate Bridge | 2737
+Forth Bridge | 2467
+Humber Bridge | 2220
+Brooklyn Bridge | 1834
+Sydney Harbour Bridge | 1149
+Tower Bridge | 244
+Capilano Suspension Bridge | 140
+Rialto Bridge, Venice | 48
+
+[How deep is it? | Deeper | Shallower | m | x1.1]
+The Mariana Trench | 10935
+The wreck of the Titanic | 3800
+Lake Baikal | 1642
+Lake Tanganyika | 1470
+Great Slave Lake | 614
+Lake Superior | 406
+Loch Morar | 310
+Lake Michigan | 281
+Lake Ontario | 244
+Loch Ness | 230
+Lake Erie | 64
+An Olympic diving pool | 5
+
+[How many episodes were made? | More | Fewer | episodes | x1.05]
+The Big Bang Theory | 279
+M*A*S*H | 256
+Friends | 236
+The Office, US | 201
+Seinfeld | 180
+The Fresh Prince of Bel-Air | 148
+Lost | 121
+Schitt's Creek | 80
+Game of Thrones | 73
+Breaking Bad | 62
+Stranger Things | 42
+Mr. Bean | 15
+Fawlty Towers | 12
+
+[How loud is it? | Louder | Quieter | decibels | +10]
+A rocket launch, close up | 180
+A jet taking off | 140
+An ambulance siren | 120
+A set of bagpipes | 108
+A lawnmower | 90
+A vacuum cleaner | 75
+Two people chatting | 60
+A quiet library | 40
+A whisper | 30
+
+[What's its atomic number? | Higher | Lower | | x1.05]
+Hydrogen | 1
+Helium | 2
+Carbon | 6
+Oxygen | 8
+Sodium | 11
+Chlorine | 17
+Calcium | 20
+Iron | 26
+Copper | 29
+Silver | 47
+Tin | 50
+Gold | 79
+Lead | 82
+Uranium | 92
+Plutonium | 94
+
+[How far is it from Toronto? | Further | Nearer | km, as the crow flies | x1.05]
+Sydney, Australia | 15570
+Cape Town | 13100
+Mumbai | 12490
+Tokyo | 10350
+Cairo | 9210
+Rio de Janeiro | 8270
+Rome | 7080
+Paris | 6000
+Edinburgh | 5340
+Vancouver | 3360
+Mexico City | 3260
+Calgary | 2710
+Miami | 1990
+Halifax | 1260
+Chicago | 700
+New York | 550
+Ottawa | 350
+Niagara Falls | 67

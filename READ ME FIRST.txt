@@ -1,0 +1,199 @@
+SMARTY PARTY
+An original party quiz for 1 to 8 players.
+(It used to be called The Know-It-Alps. The folder and the save file still use that name,
+so updating is a straight copy and nobody loses their profile.)
+
+INSTALL ON A HOMEBREW-READY SWITCH
+1. Download the latest love-nx release (the .nro file) from
+   https://github.com/retronx-team/love-nx/releases
+2. Copy this whole "know-it-alps" folder into the "switch" folder on your SD card.
+3. Put the love-nx .nro file inside it, right next to main.lua.
+4. Open the Homebrew Menu with full memory: hold R while launching any installed
+   game. Then start the .nro from the know-it-alps folder.
+
+TRY IT ON A COMPUTER
+Install LOVE 11.5 from https://love2d.org and drag this folder onto it.
+Arrow keys choose and answer. Enter confirms, Backspace goes back, Escape pauses.
+For the menus, the I, J, K and L keys act as the top, left, bottom and right buttons.
+A second player joins with E and answers with W, A, S and D.
+
+CONTROLS
+Press any button on the title screen and the Switch's own controller screen opens, for
+up to 8 controllers. Everyone connected is then seated on "Who's playing?".
+To change controllers later, press plus or minus on the title, players or menu screen,
+or pick Controllers in the pause menu or Options.
+Either stick or the d-pad moves around the menus.
+One Joy-Con held sideways works, and the buttons are set up for you.
+Playing on your own with the Joy-Cons attached to the console works too: just press a
+button and go. (The Switch's controller screen refuses attached Joy-Cons, so the game
+skips it.) To add people, slide them off first, then press plus or minus.
+This needs love-nx version 11.5-nx1. With any other version the game uses its own
+controllers screen instead.
+
+TOUCH SCREEN
+In handheld mode you can play the whole game by touch. Tap the title screen to join, then tap
+whatever you want: menus, answers, puzzles and buttons. Drag to scroll a long list or slide a
+flag, and tap your own character for the emojis. The button in the top left corner pauses.
+Taps count for whoever joined by tapping. If nobody did, they count for the only person
+playing, or for whoever's turn it is. When several people answer at once, one can use the
+screen and everyone else needs a controller: tap an empty place on "Who's playing?" to join
+that way. You can switch between buttons and taps whenever you like.
+
+UPDATING
+Your profiles, stats and settings are now kept outside the game folder, in
+switch/know-it-alps-saves.txt on the SD card. Once that file is there, you can delete
+the whole know-it-alps folder and copy in a new one. Keep the love-nx .nro and any
+question packs you made.
+Coming from an earlier version: copy the new files over the old folder WITHOUT deleting
+it first, then start the game once. That moves your profiles to the new file.
+
+THE GAMES
+The Big Show: five rounds for 2 to 8 players or two teams. Fill your box to win.
+Party Night: three, five or seven different games in a row for 2 to 8 players, on one
+scoreboard. First place in each game gets 10 party points, then 7, 5, 4, 3, 2 and 1. The last
+game counts double, and the best at the end is party champion. Choose "Last place picks" to
+let whoever's behind choose what's next. It mixes Hot Potato, Wager, Picture This, Step Up,
+Boss Battle, Timeline and Higher or Lower, plus Blackout, Buzzer Battle and Brain Race when
+everyone has a controller of their own.
+Boss Battle: 1 to 8 players on one team against a giant monster. Everyone answers at once, or
+takes turns if you share a controller. Right answers hit it, and faster ones hit harder. Wrong
+ones let it hit you, and you lose a heart. Every fourth question it winds up for a big attack
+that costs two. If the whole team gets one right, everybody hits half as hard again. Three
+right in a row gives a heart to whoever needs it most. Out of hearts, you're knocked out, and
+your next right answer gets you up again. You lose if everyone's down at once (with five or
+more players, three quarters of you). There are five monsters and three strengths, and the
+game remembers which ones you've beaten.
+Buzzer Battle: twelve questions for 2 to 8 players with a controller each. The question appears
+one word at a time. Press any button to buzz, then you have six seconds to pick the answer.
+It's worth 300 points at the first word and 100 by the last. Get it wrong and you lose 100 and
+you're locked out of that question, but it carries on for everyone else. The last three
+count double.
+Timeline: eight rounds for 1 to 8 players. Four things that happened, one on each button. Press
+them in order, earliest first, and press one again to take it back. The last one fills itself
+in. You get 50 for each one in the right place, and up to 200 more for all four if you're
+quick. The last round counts double.
+Higher or Lower: you can see the first number, so is the next one higher or lower? A right
+answer is worth 100, then 200, 300, 400 and 500 as your streak grows, and a miss starts it
+again. 1 to 8 players. On your own you have three lives and a best score to beat.
+Hot Potato: a bomb goes round 2 to 8 players. Answer right to pass it on. A wrong answer
+keeps it with you, and the fuse is still burning. Nobody knows how long it is. Whoever's
+holding it when it blows loses a life, and the last one standing wins. You can share
+controllers. Choose one to three lives and a short, normal or long fuse.
+Wager: eight questions for 2 to 8 players, starting on 1,000 points each. You see the
+category, then bet a tenth, a quarter, half or all of your points, then answer. Bets stay
+secret until they're all in. Drop below 100 and you're topped back up to it.
+Picture This: twelve pictures and tunes for 1 to 8 players. Quick answers score more, and
+the last three count double.
+Brain Race: puzzles instead of questions, for 2 to 8 players with a controller each.
+Everybody has their own panel and goes at their own speed. Each round is 25 seconds of one
+of 18 games, like Odd One Out, Cup Shuffle, Heavyweight, Quick Sums, Mirror Image and Tangled. Pick
+Junior, Classic, Sharp or Genius for yourself: points are the same on all four, so kids and
+adults can race each other. Three right in a row makes the next ones harder and worth more.
+The first to 60, 100 or 150 points wins on the spot.
+Brain Test: one player, five kinds of puzzle, a score, a grade from E to S and a best to
+beat, kept for each profile.
+Step Up: pick a category and +1, +2 or +3. Get it right and you climb that many steps.
+Get it wrong and you fall just as many, and nowhere is safe. The first player to reach
+the top wins on the spot. Before you start, choose to play until that happens or for a set
+number of rounds, and how tall the climb is.
+When it isn't your turn, guess along on your own controller. Nobody sees your guess until the
+answer, and it doesn't change the player's go. Three right in a row takes you up a step. A
+wrong guess, or no guess, starts you again.
+Blackout: everyone answers at once while the lights go out behind you.
+Three Strikes: one player (you choose who, if there are more of you), endless questions, three wrong and you're out.
+
+PROFILES
+On the "Who's playing?" screen, press up to make a profile and down to edit yours. Left
+and right swap between profiles. Press the right button when you're ready, and once more
+when everybody is.
+Player stats, on the main menu, shows each profile's wins, best streak, average speed,
+best and worst categories, and what's left to unlock.
+Profiles, stats and settings are saved between games.
+You can be a character or a person. Under "You are", choose "A person" to open the people
+maker: 12 skin tones, 6 face shapes, 22 hairstyles, 14 hair colours, eye shapes and colours,
+eyebrows, noses, mouths, cheeks and 12 outfits. "Surprise me" mixes up a whole new look.
+There are 36 characters, all in pixel art, and each has a victory move of its own. To use a
+different one, change Victory move from Signature. There are colours, headwear, eyes, facial hair, extras, effects,
+victory moves, buzzer sounds and emoji sets.
+Win 5 games to unlock the Crown, 10 for the Rainbow colour, and get 150 answers right
+for the Gold colour.
+
+COMPUTER PLAYERS
+On the "Who's playing?" screen, press the top button to add up to seven, and pick Easy,
+Medium or Hard. They play everything but Three Strikes and Brain Test. If somebody
+joins and there's no room, a computer gives up its seat.
+
+THE HOST
+A host reads out rounds, categories, winners and players' names. Choose Max or Holly, or
+switch the voice off, in Options. The host knows about 700 first names. Anyone else is
+called by their character, like "The Raccoon". The voices are computer-made.
+They turn up on screen when they talk, with the words beside them.
+
+EMOJIS
+Hold ZL or ZR and a wheel of eight emojis opens around your character. Point the stick at
+one and let go to send it. Let go with the stick in the middle to send nothing. On a
+Joy-Con held sideways, use SL or SR. It works any time your character is on the screen, and
+you can't answer by accident while it's open. Pick one of six emoji sets in your profile.
+On a computer, hold R and use the arrows, F with W, A, S and D, or a controller's trigger.
+
+PICTURES AND TUNES
+Pictures turn up in The Warm-Up, Your Pick and the smaller games: animals, food, flags,
+maps, country shapes, constellations, gadgets, and emojis that spell out a film or a word.
+Some start as a shadow or a blur and get clearer as the clock runs. There are 66 old tunes
+to name as well, 13 of them on the pipes. Set how often they come up with Pictures in
+Options, or "Pictures and tunes" in "Set up the show". Tunes stay out if the sound's off.
+
+DISPLAY
+The game draws at 1080p on a TV and 720p in handheld, and changes over when you dock.
+If it ever feels slow, set Resolution to 720p in Options. On a computer, F11 fills
+the screen.
+
+PAUSING
+Press plus or minus in any game. You can read how to play it, change the music and effects,
+set up controllers or leave. Leaving asks you first.
+
+RUMBLE
+Controllers shake a little when you answer and more when you get it wrong. Turn it off in
+Options.
+
+PACE
+Each question shows its category first, then the question, then the answers and the
+clock. If that's too slow or too quick, change Pace in Options.
+
+QUESTIONS
+There are about 5,250 questions in 18 categories, 745 of them pictures and tunes. The game remembers what each profile
+has been asked, so it picks something new to everyone playing whenever it can. A repeat
+is possible but rare, and it'll be an old one. Guests share one memory, so use profiles.
+Challenge in Options sets the difficulty: Family, Mixed or Expert. On Mixed, Step Up's
++1, +2 and +3 are always easy, medium and hard.
+
+MUSIC
+The menus, each round, the final and the winner all have their own music, with three versions
+of each (two for the winner) that take turns. Each round's is
+faster than the last, and the final's speeds up with every race. Set music and effects
+volume separately in Options.
+
+SCORING
+Every 1,500 points earns a square for your box, in the colour of the category you
+scored on. If you already have that colour, your square waits for a new one. You can
+hold up to 4 squares before the final round. (Quick shows and shared controllers need
+fewer points for each square.)
+The final round is six races, one for each category. First to 5 right takes the
+square, or first to 3 when three or more players take turns. If you already have it,
+you get 300 points instead. The first full box wins. If nobody fills theirs, the most
+squares wins, and points settle a tie.
+Faster right answers score more in The Warm-Up, Your Pick and The Square Race.
+After the winner, press the right button again to see the awards.
+
+CHOOSING CATEGORIES
+Categories, on the main menu, switches any category off for good, or whole question packs.
+At least six categories stay on, because The Big Show needs them.
+In "Set up the show", change Categories to "We'll choose". Each square can be a
+category, a whole question pack, or one category from one pack. Anything you leave
+blank is picked at random. The game remembers your choices.
+
+ADD QUESTIONS
+See "HOW TO ADD QUESTIONS.md" in the packs folder.
+Timeline and Higher or Lower have their own lists, timeline.txt and higher.txt in the facts
+folder. The top of each file explains how to add to it. Your family's birthdays, first cars or
+holidays make a good Timeline theme.

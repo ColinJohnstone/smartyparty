@@ -1,0 +1,816 @@
+name: Bigger Box 2
+
+# Reel Talk
+1 | Which film has a clownfish searching for his son? | Finding Nemo | The Little Mermaid | Moana | Shark Tale
+1 | Which superhero has a web and swings through New York? | Spider-Man | Batman | Thor | Ant-Man
+1 | Which film features Elsa and Anna? | Frozen | Brave | Tangled | Moana
+1 | Which green ogre lives in a swamp? | Shrek | The Grinch | Hulk | Yoda
+1 | What does E.T. want to phone? | Home | School | The police | His mum
+1 | Which giant ape climbs the Empire State Building? | King Kong | Godzilla | Mighty Joe | Caesar
+1 | Which snack is most linked with going to the cinema? | Popcorn | Sushi | Soup | Toast
+1 | Which spy is known as 007? | James Bond | Jason Bourne | Ethan Hunt | Austin Powers
+1 | Which film has little yellow helpers in dungarees? | Despicable Me | Monsters, Inc. | Up | Cars
+2 | Which pirate film series is based on a Disney ride? | Pirates of the Caribbean | The Goonies | Hook | Cutthroat Island
+2 | Which film has the line "I'll be back"? | The Terminator | RoboCop | Predator | Die Hard
+2 | Which archaeologist carries a whip and wears a fedora? | Indiana Jones | Allan Quatermain | Rick O'Connell | Nathan Drake
+2 | Which film follows a boy who sees dead people? | The Sixth Sense | The Others | Poltergeist | Signs
+2 | What is the name of Han Solo's ship? | Millennium Falcon | X-wing | Death Star | Enterprise
+2 | Which film stars Sylvester Stallone as a Philadelphia boxer? | Rocky | Raging Bull | Creed II | Cinderella Man
+2 | Who is the captain of the Enterprise in the original Star Trek? | Kirk | Picard | Janeway | Sisko
+2 | Which film is set in the dream layers of a team led by Cobb? | Inception | The Matrix | Tenet | Shutter Island
+2 | Which nanny flies in with an umbrella? | Mary Poppins | Nanny McPhee | Maria | Mrs. Doubtfire
+2 | Which 1994 film has Tim Robbins escape through a tunnel? | The Shawshank Redemption | The Great Escape | The Green Mile | Papillon
+2 | Which TV show has contestants vote each other off an island? | Survivor | The Amazing Race | Big Brother | The Apprentice
+3 | Who directed Chinatown? | Roman Polanski | Robert Altman | Sidney Lumet | Martin Scorsese
+2 | Who directed Close Encounters of the Third Kind? | Steven Spielberg | George Lucas | Ridley Scott | John Carpenter
+2 | Which film won Best Picture for 1994, beating Pulp Fiction? | Forrest Gump | Braveheart | Quiz Show | Speed
+1 | Who directed Taxi Driver and Goodfellas? | Martin Scorsese | Brian De Palma | Michael Mann | Oliver Stone
+2 | Who directed Blade Runner and Gladiator? | Ridley Scott | James Cameron | David Fincher | Peter Weir
+1 | Who directed Lady Bird and Barbie? | Greta Gerwig | Sofia Coppola | Emerald Fennell | Kathryn Bigelow
+2 | Who was the first woman to win the Best Director Oscar? | Kathryn Bigelow | Jane Campion | Chloe Zhao | Sofia Coppola
+1 | Which actor played Gollum through motion capture? | Andy Serkis | Doug Jones | Toby Kebbell | Hugo Weaving
+1 | Which film has the robot HAL 9000? | 2001: A Space Odyssey | Alien | WarGames | Moon
+1 | Which TV comedy bar did Sam Malone run in Boston? | Cheers | Moe's | MacLaren's | Paddy's Pub
+list | Which of these are Disney or Pixar villains? | Ursula, Scar, Jafar, Maleficent, Gaston, Cruella de Vil, Hades, Captain Hook | Voldemort, Sauron, Lord Farquaad, Joker, Megamind, Gru
+list | Which of these are superheroes in Marvel films? | Thor, Hulk, Iron Man, Black Widow, Hawkeye, Doctor Strange, Falcon, Ant-Man | Superman, Batman, Aquaman, Cyborg, Hellboy, Green Lantern
+list | Which of these are horror films? | Scream, Halloween, The Shining, Psycho, Carrie, Hereditary, The Exorcist, Saw | Grease, Up, Gandhi, Clueless, Speed, Elf
+list | Which of these are Harry Potter film cast members? | Daniel Radcliffe, Emma Watson, Rupert Grint, Maggie Smith, Alan Rickman, Robbie Coltrane, Tom Felton, Ralph Fiennes | Ian McKellen, Orlando Bloom, Elijah Wood, Sean Astin, Liv Tyler, Viggo Mortensen
+number | In what year was E.T. released? | 1982 | 1970 | 1995 | 
+number | How many Oscars did The Return of the King win? | 11 | 3 | 20 | 
+number | In what year did Toy Story come out? | 1995 | 1985 | 2005 | 
+number | How many main films are there in the Skywalker saga of Star Wars? | 9 | 3 | 15 | 
+number | In what year was Avatar released? | 2009 | 2000 | 2018 | 
+number | In what year did Jurassic Park come out? | 1993 | 1980 | 2005 | 
+number | How many friends are in the main cast of Friends? | 6 | 3 | 12 | 
+dash | Buzz Lightyear is a... ranger | Space | Forest
+dash | Woody is a... | Cowboy | Pirate
+dash | Shrek's best friend is a... | Donkey | Cat
+dash | Simba's father is... | Mufasa | Scar
+dash | Simba's wicked uncle is... | Scar | Zazu
+dash | Bambi is a... | Deer | Rabbit
+dash | Dumbo is an... | Elephant | Eagle
+dash | Baloo is a... | Bear | Panther
+dash | Ratatouille's Remy is a... | Rat | Mouse
+dash | WALL-E is a... | Robot | Dog
+dash | Moana is set in... | Polynesia | Scandinavia
+dash | Brave is set in... | Scotland | Ireland
+dash | Coco is about the Day of the... | Dead | Kings
+dash | Chewbacca is a... | Wookiee | Droid
+dash | R2-D2 is a... | Droid | Clone
+dash | Yoda is... | Green | Blue
+dash | Darth Vader's lightsaber is... | Red | Green
+dash | Iron Man's real name is... | Tony Stark | Steve Rogers
+dash | Captain America's real name is... | Steve Rogers | Tony Stark
+dash | Superman comes from... | Krypton | Asgard
+dash | Thor comes from... | Asgard | Krypton
+dash | Batman's butler is... | Alfred | Jarvis
+dash | Wonder Woman's weapon is a golden... | Lasso | Sword
+dash | Who played Wolverine? | Hugh Jackman | Russell Crowe
+dash | Who played Iron Man? | Robert Downey Jr. | Chris Evans
+dash | Who played Rose in Titanic? | Kate Winslet | Claire Danes
+dash | Who played Hermione? | Emma Watson | Emma Stone
+dash | Who played Dumbledore first? | Richard Harris | Michael Gambon
+dash | The Matrix pill that shows the truth is... | Red | Blue
+dash | In Jurassic Park, dinosaur DNA came from insects in... | Amber | Ice
+dash | The ship in Alien is the... | Nostromo | Discovery
+dash | The boat in Jaws is the... | Orca | Dolphin
+dash | Ghostbusters fight ghosts in... | New York | Chicago
+dash | The Godfather is about a... family | Mafia | Royal
+dash | The Sopranos live in... | New Jersey | Chicago
+dash | Breaking Bad's Walter White taught... | Chemistry | History
+dash | Doctor Who travels in the... | TARDIS | Enterprise
+dash | The TARDIS looks like a police... | Box | Car
+dash | Mr. Bean is played by... | Rowan Atkinson | John Cleese
+dash | Fawlty Towers is a... | Hotel | Prison
+dash | The Simpsons' neighbour is Ned... | Flanders | Skinner
+dash | Bart Simpson's sister is... | Lisa | Marge
+dash | SpongeBob lives in a... | Pineapple | Coconut
+dash | Scooby-Doo is a... | Great Dane | Bulldog
+dash | The Flintstones live in... | Bedrock | Springfield
+dash | Tom in Tom and Jerry is a... | Cat | Mouse
+dash | Bugs Bunny likes... | Carrots | Cheese
+dash | A film's score is its... | Music | Budget
+dash | A "gaffer" is in charge of... | Lighting | Make-up
+dash | A prequel is set... the original | Before | After
+dash | Home Alone's Kevin is left behind at... | Christmas | Easter
+dash | The Grinch steals... | Christmas | Halloween
+dash | Paddington lives with the... family | Brown | Green
+dash | Kung Fu Panda's hero is... | Po | Bo
+dash | Toothless is a... | Dragon | Shark
+dash | In Inside Out, Joy and Sadness are... | Emotions | Sisters
+dash | The Lego Movie's hero is... | Emmet | Benny
+dash | Paw Patrol's leader is... | Ryder | Chase
+dash | Bluey is an Australian... | Dog | Koala
+dash | Peppa is a... | Pig | Rabbit
+
+# Turn It Up
+1 | How many members were in the Beatles? | Four | Three | Five | Six
+1 | Which instrument do you hit with sticks? | Drums | Flute | Harp | Violin
+1 | What do singers sing into on stage? | Microphone | Speaker | Amplifier | Headphones
+1 | Which instrument has a bow and four strings and sits under the chin? | Violin | Guitar | Harp | Banjo
+1 | Who sang Baby One More Time? | Britney Spears | Christina Aguilera | Madonna | Kylie Minogue
+1 | Which boy band had Harry Styles? | One Direction | Westlife | Backstreet Boys | BTS
+1 | Which girl group had Posh, Scary, Sporty, Baby and Ginger? | Spice Girls | Destiny's Child | Girls Aloud | TLC
+1 | Who sang Umbrella and Diamonds? | Rihanna | Beyonce | Shakira | Katy Perry
+1 | Which song is sung with a cake and candles? | Happy Birthday | Jingle Bells | Auld Lang Syne | Silent Night
+2 | Which band sang Yellow and Fix You? | Coldplay | Radiohead | Keane | Snow Patrol
+2 | Who sang Thriller and Billie Jean? | Michael Jackson | Prince | Stevie Wonder | Lionel Richie
+2 | Which Irish band has Bono as its singer? | U2 | The Cranberries | The Corrs | Boyzone
+2 | Who sang Like a Virgin and Vogue? | Madonna | Cher | Cyndi Lauper | Janet Jackson
+2 | Which singer had a hit with Rocket Man? | Elton John | Billy Joel | David Bowie | Rod Stewart
+2 | Which singer had a hit with Piano Man? | Billy Joel | Elton John | Neil Diamond | Randy Newman
+2 | Who sang Hips Don't Lie? | Shakira | Jennifer Lopez | Rihanna | Gloria Estefan
+2 | Which Canadian sang Man! I Feel Like a Woman? | Shania Twain | Celine Dion | Alanis Morissette | Anne Murray
+2 | Which Canadian rapper sang Hotline Bling? | Drake | Kardinal Offishall | Tory Lanez | Maestro
+2 | Which Canadian sang Summer of '69? | Bryan Adams | Neil Young | Corey Hart | Tom Cochrane
+1 | Which singer recorded Jagged Little Pill? | Alanis Morissette | Sheryl Crow | Tori Amos | Fiona Apple
+1 | Which band had a hit with Smells Like Teen Spirit? | Nirvana | Pearl Jam | Soundgarden | Alice in Chains
+2 | Who composed The Marriage of Figaro? | Mozart | Rossini | Verdi | Haydn
+2 | Who composed the Ride of the Valkyries? | Wagner | Strauss | Brahms | Liszt
+2 | Who composed the Messiah, with its Hallelujah chorus? | Handel | Bach | Haydn | Purcell
+1 | Which singer led The Doors? | Jim Morrison | Van Morrison | Robert Plant | Roger Daltrey
+2 | Which band did Phil Collins drum for before leading it? | Genesis | Yes | The Police | Supertramp
+2 | Who had a hit with Fast Car in 1988? | Tracy Chapman | Suzanne Vega | Joan Armatrading | Sinead O'Connor
+1 | Which guitarist led the Experience? | Jimi Hendrix | Eric Clapton | Jeff Beck | Carlos Santana
+2 | Which jazz singer was known as Lady Day? | Billie Holiday | Ella Fitzgerald | Nina Simone | Sarah Vaughan
+list | Which of these are Beatles songs? | Yesterday, Help!, Let It Be, Hey Jude, Something, Come Together, Get Back, Blackbird | Angie, Waterloo, Imagine, Layla, Wild Horses, My Generation
+list | Which of these are Taylor Swift albums? | Fearless, Red, 1989, Reputation, Lover, Folklore, Evermore, Midnights | Lemonade, Sour, Teenage Dream, Loud, Bangerz, Rumours
+list | Which of these people were composers? | Mozart, Chopin, Verdi, Vivaldi, Handel, Debussy, Brahms, Schubert | Monet, Voltaire, Nureyev, Goethe, Rodin, Cezanne
+list | Which of these are played with the hands on keys or buttons? | Piano, Organ, Accordion, Harpsichord, Clavichord, Synthesizer, Celesta, Concertina | Harp, Cello, Trombone, Timpani, Tambourine, Banjo
+number | How many strings does a standard guitar have? | 6 | 3 | 14 | 
+number | In what year did the Beatles break up? | 1970 | 1960 | 1985 | 
+number | In what year did Queen release Bohemian Rhapsody? | 1975 | 1965 | 1988 | 
+number | In what year was the Woodstock festival? | 1969 | 1955 | 1980 | 
+number | How many symphonies did Mozart write, by the usual numbering? | 41 | 9 | 104 | 
+number | How many beats does a whole note last in 4/4 time? | 4 | 1 | 12 | 
+dash | The Beatles sang... | Hey Jude | Angie
+dash | The Rolling Stones sang... | Paint It Black | Penny Lane
+dash | Yellow Submarine is by... | The Beatles | The Kinks
+dash | Beat It is by... | Michael Jackson | Prince
+dash | Believe is by... | Cher | Madonna
+dash | I Will Always Love You was written by... | Dolly Parton | Whitney Houston
+dash | Nothing Compares 2 U was written by... | Prince | Sinead O'Connor
+dash | Roar is by... | Katy Perry | Pink
+dash | Bad Romance is by... | Lady Gaga | Kesha
+dash | Single Ladies is by... | Beyonce | Rihanna
+dash | Shape of You is by... | Ed Sheeran | Sam Smith
+dash | Uptown Funk features... | Bruno Mars | Justin Timberlake
+dash | Bad Guy is by... | Billie Eilish | Olivia Rodrigo
+dash | Blinding Lights is by... | The Weeknd | Post Malone
+dash | The Weeknd comes from... | Toronto | Atlanta
+dash | Gangnam Style is by... | Psy | BTS
+dash | Highway to Hell is by... | AC/DC | Kiss
+dash | Enter Sandman is by... | Metallica | Megadeth
+dash | Livin' on a Prayer is by... | Bon Jovi | Journey
+dash | Don't Stop Believin' is by... | Journey | Boston
+dash | Africa is by... | Toto | Asia
+dash | Take On Me is by... | A-ha | Duran Duran
+dash | The Final Countdown is by... | Europe | Scorpions
+dash | Eye of the Tiger is by... | Survivor | Foreigner
+dash | Heart of Gold is by... | Neil Young | Bob Dylan
+dash | American Woman was by Canada's... | The Guess Who | The Who
+dash | Barenaked Ladies are from... | Canada | Ireland
+dash | Nickelback are from... | Alberta | Texas
+dash | A trumpet is a... instrument | Brass | Woodwind
+dash | A clarinet is a... instrument | Woodwind | Brass
+dash | A flute is played... | Sideways | Upside down
+dash | Which is bigger? | Double bass | Cello
+dash | Which is higher? | Violin | Viola
+dash | A piano's pedals are pressed with the... | Feet | Knees
+dash | A minor key often sounds... | Sad | Cheerful
+dash | A sharp makes a note... | Higher | Lower
+dash | Treble clef is for... notes | Higher | Lower
+dash | A quartet has... | Four people | Five people
+dash | A soloist performs... | Alone | In a pair
+dash | Beethoven went... | Deaf | Blind
+dash | Mozart was born in... | Salzburg | Berlin
+dash | Reggae comes from... | Jamaica | Cuba
+dash | Flamenco comes from... | Spain | Mexico
+dash | Fado comes from... | Portugal | Brazil
+dash | The Grand Ole Opry is in... | Nashville | Memphis
+dash | Graceland was home to... | Elvis Presley | Johnny Cash
+dash | A DJ scratches... | Records | Drums
+dash | Karaoke comes from... | Japan | Korea
+dash | Ed Sheeran comes from... | England | Ireland
+dash | Bagpipes, organs and flutes all make sound with... | Air | Strings
+dash | A metronome keeps the... | Beat | Key
+dash | A harmonica is played with the... | Mouth | Feet
+dash | The banjo is big in... | Bluegrass | Opera
+dash | The steel drum comes from... | Trinidad | Hawaii
+dash | The didgeridoo comes from... | Australia | Africa
+dash | Yodelling is linked with the... | Alps | Andes
+dash | A lullaby is sung at... | Bedtime | Lunchtime
+dash | The National Anthem of the US is The Star-Spangled... | Banner | Shield
+
+# True North
+1 | What colours are on Canada's flag? | Red and white | Blue and white | Red and blue | Green and gold
+1 | Which large animal with antlers appears on the Canadian quarter? | Caribou | Moose | Elk | Bison
+1 | Which police force wears a red uniform and wide hats? | Mounties | Beefeaters | Rangers | Marines
+1 | Which country borders Canada to the south? | United States | Mexico | Greenland | Russia
+1 | Which ocean is on British Columbia's coast? | Pacific | Atlantic | Arctic | Indian
+1 | Which ocean is on Nova Scotia's coast? | Atlantic | Pacific | Arctic | Southern
+1 | Which big city is in Quebec and known for its bagels? | Montreal | Calgary | Halifax | Winnipeg
+2 | What is the capital of Nova Scotia? | Halifax | Sydney | Dartmouth | Truro
+2 | What is the capital of Alberta? | Edmonton | Calgary | Red Deer | Banff
+2 | What is the capital of British Columbia? | Victoria | Vancouver | Kelowna | Nanaimo
+2 | What is the capital of Ontario? | Toronto | Ottawa | Hamilton | London
+2 | Which is Canada's largest province by area? | Quebec | Ontario | British Columbia | Alberta
+2 | Which one-legged runner tried to cross Canada for cancer research? | Terry Fox | Rick Hansen | Steve Fonyo | Ben Johnson
+2 | Which Canadian hockey broadcast airs on Saturday nights? | Hockey Night in Canada | The Hockey Show | Face-Off | Coach's Corner
+2 | What is the capital of Nunavut? | Iqaluit | Yellowknife | Rankin Inlet | Alert
+1 | What is the capital of Prince Edward Island? | Charlottetown | Summerside | Fredericton | Moncton
+2 | What is the capital of New Brunswick? | Fredericton | Moncton | Saint John | Bathurst
+1 | Which explorer gave his name to the bay where he was set adrift in 1611? | Henry Hudson | John Cabot | Martin Frobisher | William Baffin
+3 | Which Canadian doctor served in China and is honoured there? | Norman Bethune | William Osler | Frederick Banting | Wilder Penfield
+1 | Which leader of the Metis was hanged in 1885? | Louis Riel | Gabriel Dumont | Big Bear | Poundmaker
+2 | Which prime minister brought home the Constitution in 1982? | Pierre Trudeau | Joe Clark | Brian Mulroney | Lester Pearson
+1 | Which park is Canada's oldest national park? | Banff | Jasper | Yoho | Waterton Lakes
+list | Which of these are Canadian provinces? | Ontario, Quebec, Alberta, Manitoba, Saskatchewan, Nova Scotia, New Brunswick, British Columbia | Yukon, Nunavut, Labrador, Vermont, Maine, Alaska
+list | Which of these are CFL teams? | Argonauts, Alouettes, Lions, Stampeders, Elks, Redblacks, Tiger-Cats, Roughriders | Seahawks, Bills, Packers, Raptors, Canucks, Whitecaps
+list | Which of these are Canadian cities? | Regina, Moncton, Kelowna, Sudbury, Laval, Brandon, Lethbridge, Gatineau | Spokane, Duluth, Buffalo, Bangor, Fargo, Anchorage
+list | Which of these are Canadian actors or comedians? | Jim Carrey, Mike Myers, Rachel McAdams, Seth Rogen, Sandra Oh, Eugene Levy, Martin Short, Michael Cera | Will Ferrell, Tina Fey, Steve Carell, Amy Poehler, Chris Pratt, Adam Sandler
+number | In what year was the CN Tower finished? | 1976 | 1960 | 1992 | 
+number | How many Great Lakes touch Ontario? | 4 | 1 | 9 | 
+number | How many points does a Canadian football team get for a "rouge"? | 1 | 0 | 7 | 
+number | How many cents is a Canadian quarter worth? | 25 | 5 | 60 | cents
+number | In what year did Vancouver host the Winter Olympics? | 2010 | 1996 | 2020 | 
+number | In what year did the loonie enter circulation? | 1987 | 1965 | 2005 | 
+dash | Vancouver is in... | British Columbia | Alberta
+dash | Calgary is in... | Alberta | Saskatchewan
+dash | Halifax is in... | Nova Scotia | New Brunswick
+dash | Saskatoon is in... | Saskatchewan | Manitoba
+dash | Moncton is in... | New Brunswick | Nova Scotia
+dash | Gander is in... | Newfoundland | Nova Scotia
+dash | Thunder Bay is on Lake... | Superior | Huron
+dash | Toronto is on Lake... | Ontario | Erie
+dash | Hamilton is on Lake... | Ontario | Huron
+dash | Which is farther west? | Vancouver | Calgary
+dash | Which is farther north? | Edmonton | Calgary
+dash | Which has more people? | Toronto | Montreal
+dash | Which has more people? | Alberta | Manitoba
+dash | The Canucks play in... | Vancouver | Edmonton
+dash | The Flames play in... | Calgary | Edmonton
+dash | The Jets play in... | Winnipeg | Ottawa
+dash | The Roughriders come from... | Saskatchewan | Manitoba
+dash | The Blue Bombers come from... | Winnipeg | Regina
+dash | The Tiger-Cats come from... | Hamilton | Toronto
+dash | Canadian football has... downs | Three | Four
+dash | Canada's money is made of... | Polymer | Cotton paper
+dash | The twenty-dollar bill is mostly... | Green | Purple
+dash | The five-dollar bill is mostly... | Blue | Red
+dash | The fifty-dollar bill is mostly... | Red | Green
+dash | The hundred-dollar bill is mostly... | Brown | Blue
+dash | A two-four is a case of... | Beer | Doughnuts
+dash | May two-four honours Queen... | Victoria | Elizabeth
+dash | Remembrance Day is in... | November | October
+dash | Family Day is in... | February | June
+dash | Boxing Day is on December... | 26 | 24
+dash | In Flanders Fields was written by John... | McCrae | Diefenbaker
+dash | The poppy is worn for... | Remembrance Day | Canada Day
+dash | The Group of Seven were... | Painters | Politicians
+dash | The Canadarm was built for the... | Space shuttle | CN Tower
+dash | Insulin was discovered in... | Toronto | Vancouver
+dash | Superman's co-creator Joe Shuster was born in... | Toronto | Chicago
+dash | The Alaska Highway starts in... | British Columbia | Yukon
+dash | The Bay of Fundy is known for its... | Tides | Coral
+dash | Niagara Falls is between Lake Erie and Lake... | Ontario | Huron
+dash | The Rockies run through Alberta and... | British Columbia | Quebec
+dash | Wood Buffalo is a national... | Park | Bank
+dash | Canada geese fly in a... | V | Circle
+dash | The Acadians mostly spoke... | French | German
+dash | Quebec's Bonhomme is a... | Snowman | Lumberjack
+dash | A chesterfield is an old Canadian word for a... | Sofa | Coat
+dash | Kraft Dinner is macaroni and... | Cheese | Tomato
+
+# On the Move
+1 | What do aeroplanes land on? | Runway | Railway | Motorway | Canal
+1 | How many wheels does a unicycle have? | One | Two | Three | Four
+1 | Which vehicle has a siren and carries people to hospital? | Ambulance | Fire engine | Tractor | Taxi
+1 | Which vehicle floats using hot air and a basket? | Balloon | Glider | Helicopter | Rocket
+1 | What colour means go on a traffic light? | Green | Red | Amber | Blue
+1 | Which vehicle puts out fires? | Fire engine | Ambulance | Bus | Crane
+1 | What do you call a boat driven by oars? | Rowing boat | Speedboat | Ferry | Tanker
+1 | What does a petrol car need to be filled with? | Fuel | Milk | Sand | Steam
+1 | Which aircraft has spinning blades on top? | Helicopter | Glider | Jet | Balloon
+1 | What do you wear in a car to stay safe? | Seat belt | Life jacket | Goggles | Cape
+2 | Which company makes the 747 and 787? | Boeing | Airbus | Embraer | Bombardier
+2 | Which company makes the A380? | Airbus | Boeing | Lockheed | Cessna
+2 | Which country is Toyota from? | Japan | South Korea | China | Germany
+2 | Which company makes the Beetle and the Golf? | Volkswagen | Fiat | Renault | Opel
+2 | Which carmaker is named after inventor Nikola? | Tesla | Rivian | Lucid | Polestar
+2 | What are Venice's traditional rowing boats called? | Gondolas | Junks | Punts | Dhows
+2 | Which side of the road do people drive on in Britain? | Left | Right | Either | The middle
+2 | What is the back of a ship called? | Stern | Bow | Starboard | Hull
+2 | What is the London Underground's nickname? | The Tube | The Metro | The Loop | The Subway
+2 | Which company makes the Civic? | Honda | Mazda | Nissan | Toyota
+2 | Which German city is home to BMW? | Munich | Stuttgart | Berlin | Cologne
+2 | What is the big race for 24 hours in France called? | Le Mans | Monaco | Daytona | Spa
+2 | Which country built the first public steam railway, opened in 1825? | England | France | United States | Germany
+2 | Which was Columbus's largest ship in 1492? | Santa Maria | Pinta | Nina | Golden Hind
+3 | What was the name of the first jet airliner to enter service? | De Havilland Comet | Boeing 707 | Douglas DC-8 | Concorde
+1 | What does ABS help stop your wheels doing? | Locking | Leaking | Overheating | Wobbling
+1 | What is a ship's kitchen called? | Galley | Bridge | Mess | Berth
+2 | Which country is the carmaker Skoda from? | Czech Republic | Poland | Slovakia | Austria
+1 | Which airline is the flag carrier of the Netherlands? | KLM | SAS | Lufthansa | Sabena
+2 | What do Colnago, Bianchi and Pinarello all make? | Bicycles | Cars | Yachts | Scooters
+list | Which of these are carmakers? | Honda, Ford, Volvo, Mazda, Peugeot, Skoda, Subaru, Audi | Boeing, Shimano, Trek, Ducati, Airbus, Cessna
+list | Which of these are kinds of boat or ship? | Yacht, Canoe, Ferry, Trawler, Tug, Schooner, Barge, Catamaran | Glider, Moped, Hatchback, Tram, Zeppelin, Sledge
+number | How many wheels does a typical car have on the ground? | 4 | 2 | 10 | 
+number | How many lights does a standard traffic signal have? | 3 | 1 | 8 | 
+number | In what year did Concorde last fly? | 2003 | 1985 | 2015 | 
+dash | Port on a ship means... | Left | Right
+dash | Starboard on a ship means... | Right | Left
+dash | A bicycle has... | Two wheels | Three wheels
+dash | A tandem is a bike for... | Two people | One person
+dash | BMW comes from... | Germany | Italy
+dash | Fiat comes from... | Italy | Spain
+dash | Renault comes from... | France | Germany
+dash | Honda comes from... | Japan | South Korea
+dash | Kawasaki makes... | Motorcycles | Cameras
+dash | Vespa makes... | Scooters | Boats
+dash | Rolls-Royce comes from... | Britain | Germany
+dash | Jeep comes from... | The United States | Japan
+dash | An electric car has no... | Exhaust pipe | Brakes
+dash | A hybrid car uses petrol and... | Electricity | Steam
+dash | A clutch is used to change... | Gears | Tyres
+dash | Motorcycle riders brake the front wheel with the... | Right hand | Left hand
+dash | On most bikes, the gear lever is worked by the... foot | Left | Right
+dash | A road bike's handlebars are usually... | Dropped | Flat
+dash | Clipless pedals... to your shoes | Clip in | Don't attach
+dash | Tubeless tyres have no inner... | Tube | Tread
+dash | A turbo trainer lets you cycle... | Indoors | Underwater
+dash | Carbon frames are chosen for being... | Light | Cheap
+dash | The Trans-Siberian Railway crosses... | Russia | Canada
+dash | The Flying Scotsman is a... | Train | Plane
+dash | The Eurostar goes under the... | English Channel | North Sea
+dash | San Francisco is famous for its... cars | Cable | Bumper
+dash | A tuk-tuk has... | Three wheels | Four wheels
+dash | A rickshaw was first pulled by... | People | Dogs
+dash | A catamaran has... | Two hulls | One hull
+dash | A kayak is usually paddled with a... paddle | Double-ended | Single-ended
+dash | Ships' speeds are measured in... | Knots | Links
+dash | The Cutty Sark is a... | Sailing ship | Submarine
+dash | The Queen Mary 2 is an ocean... | Liner | Tanker
+dash | The Spruce Goose was a huge... | Flying boat | Balloon
+dash | The Wright brothers were also... makers | Bicycle | Kite
+dash | The Wright Flyer first flew in... | North Carolina | Ohio
+dash | The Hindenburg was an... | Airship | Ocean liner
+dash | Wiley Post was the first to fly solo round the... | World | Moon
+dash | A glider has no... | Engine | Wings
+dash | A plane's tail fin helps it stay... | Straight | Warm
+dash | Air traffic is guided from a control... | Tower | Tunnel
+dash | Heathrow is in... | London | Manchester
+dash | Pearson Airport serves... | Toronto | Montreal
+dash | O'Hare Airport serves... | Chicago | Boston
+dash | Schiphol Airport serves... | Amsterdam | Copenhagen
+dash | The Panama Canal joins the Atlantic and the... | Pacific | Indian Ocean
+dash | A lock on a canal changes the water's... | Level | Colour
+dash | Spokes connect the hub to the... | Rim | Chain
+dash | A bike's chain needs... | Oil | Water
+dash | Drop bars are found on... | Road bikes | BMX bikes
+dash | A fixie has... | One gear | Twelve gears
+dash | Which tyre is usually wider? | Mountain bike | Road bike
+dash | Bianchi is famous for a... bike colour | Celeste green | Hot pink
+dash | Disc brakes squeeze a... | Rotor | Rim
+dash | Counter-steering is a skill for... | Motorcyclists | Swimmers
+dash | A motorcycle with a passenger pod has a... | Sidecar | Dinghy
+dash | A sport bike's rider leans... | Forward | Back
+dash | A chopper motorcycle has long front... | Forks | Lights
+dash | BMW's motorcycles are famous for... twin engines | Boxer | Wrestler
+dash | Aston Martin comes from... | Britain | Italy
+dash | Mercedes' badge is a three-pointed... | Star | Crown
+dash | Subaru's badge shows... | Stars | A lion
+dash | Peugeot's badge shows a... | Lion | Horse
+dash | A sedan usually has... doors | Four | Two
+dash | A convertible has a folding... | Roof | Bonnet
+dash | Hazard lights are usually... | Orange | Blue
+dash | A speedometer measures... | Speed | Distance
+dash | A lighthouse helps... | Ships | Planes
+dash | A tugboat... bigger ships | Pulls | Sinks
+dash | A hovercraft rides on a cushion of... | Air | Water
+dash | A submarine sees above water with a... | Periscope | Telescope
+dash | A monorail runs on... rail | One | Two
+dash | Trams get power from... wires | Overhead | Buried
+dash | Red-eye flights travel... | Overnight | At noon
+dash | A "layover" is time spent... | Between flights | In the cockpit
+dash | Which is usually faster? | Jet | Propeller plane
+dash | Air Canada's logo is a... | Maple leaf | Beaver
+dash | The Lancaster was a Second World War... | Bomber | Tank
+dash | The Spitfire was a... | Fighter plane | Warship
+
+# Out There
+1 | What do we call the path a planet takes around the Sun? | Orbit | Tail | Axis | Eclipse
+1 | What is the Moon mostly covered in? | Dust and rock | Cheese | Ice cream | Grass
+1 | What shape is Earth, roughly? | A ball | A cube | A disc | A cone
+1 | What vehicle takes people into space? | Rocket | Balloon | Jet ski | Hovercraft
+1 | What do we call a person who travels into space? | Astronaut | Archaeologist | Admiral | Acrobat
+2 | Which space agency is NASA's European counterpart? | ESA | CSA | JAXA | ISRO
+2 | What is at the centre of our solar system? | The Sun | Earth | Jupiter | A black hole
+2 | Which planet is named after the Roman god of the sea? | Neptune | Uranus | Saturn | Mercury
+2 | Which part of the Sun can you see during a total eclipse, like a glowing crown? | Corona | Core | Mantle | Crust
+2 | Which chimpanzee flew into space for NASA in 1961? | Ham | Enos | Koko | Bubbles
+2 | Which country landed Chandrayaan-3 on the Moon in 2023? | India | China | Japan | Israel
+2 | Who was the first American to orbit Earth? | John Glenn | Alan Shepard | Gus Grissom | Neil Armstrong
+2 | Which rocket sent astronauts to the Moon? | Saturn V | Atlas V | Titan II | Delta IV
+2 | Which rover landed on Mars in 2021? | Perseverance | Curiosity | Opportunity | Spirit
+2 | Which probe flew past Pluto in 2015? | New Horizons | Voyager 2 | Cassini | Juno
+1 | Which galaxy is heading towards ours and may merge with it? | Andromeda | Triangulum | Sombrero | Centaurus A
+1 | What do you call the boundary around a black hole? | Event horizon | Photosphere | Corona | Heliopause
+2 | Which space shuttle was lost during re-entry in 2003? | Columbia | Challenger | Discovery | Atlantis
+2 | What did Armstrong call the Apollo 11 landing site? | Tranquility Base | Clavius Base | Sea Base | Eagle Point
+2 | What is the largest asteroid, also a dwarf planet? | Ceres | Vesta | Pallas | Juno
+3 | What was the name of the first space shuttle to reach orbit? | Columbia | Enterprise | Challenger | Endeavour
+1 | Which space telescope is named after a NASA administrator? | James Webb | Hubble | Kepler | Chandra
+list | Which of these are space missions or spacecraft? | Apollo 11, Voyager, Cassini, Sputnik, Artemis, Hubble, New Horizons, Gemini 4 | Nautilus, Titanic, Mayflower, Bismarck, Spitfire, Concorde
+list | Which of these people have been to space? | Yuri Gagarin, Chris Hadfield, Sally Ride, Buzz Aldrin, Tim Peake, John Glenn, Roberta Bondar, William Shatner | Carl Sagan, Stephen Hawking, Elon Musk, Galileo, Neil deGrasse Tyson, George Lucas
+list | Which of these are moons? | Europa, Titan, Io, Ganymede, Callisto, Phobos, Triton, Enceladus | Vega, Halley, Ceres, Sirius, Mercury, Rigel
+number | How many moons does Mars have? | 2 | 0 | 9 | 
+number | In what year was the Hubble telescope launched? | 1990 | 1975 | 2005 | 
+number | How many Apollo missions landed on the Moon? | 6 | 2 | 14 | 
+number | How many days does the Moon take to go round Earth, to the nearest day? | 27 | 7 | 60 | days
+dash | The Sun is a... | Star | Planet
+dash | The Moon goes round the... | Earth | Mars
+dash | Which is bigger? | Earth | Mars
+dash | Which is bigger? | Saturn | Neptune
+dash | Which is closer to the Sun? | Venus | Earth
+dash | Which is closer to the Sun? | Jupiter | Saturn
+dash | Venus is covered in thick... | Clouds | Forests
+dash | Mercury has... | No moons | Two moons
+dash | Mars has... | Two moons | No moons
+dash | Titan is a moon of... | Saturn | Jupiter
+dash | Europa is a moon of... | Jupiter | Saturn
+dash | Jupiter is mostly made of... | Gas | Rock
+dash | Neptune is... | Blue | Orange
+dash | Earth's year is... than Mars' | Shorter | Longer
+dash | A day on Jupiter is... than on Earth | Shorter | Longer
+dash | A comet's tail points... the Sun | Away from | Towards
+dash | On the Moon you weigh... | Less | More
+dash | There is... sound in empty space | No | Loud
+dash | The first animal to orbit Earth was a... | Dog | Monkey
+dash | The dog Laika flew for the... | Soviet Union | United States
+dash | Astronauts sleep in... | Sleeping bags | Bunk beds
+dash | Houston is home to... control | Mission | Remote
+dash | The Eagle was a Moon... | Lander | Rover
+dash | The Moon's dark patches are called... | Seas | Forests
+dash | A thin, curved Moon is a... | Crescent | Gibbous
+dash | A solar eclipse happens when the Moon covers the... | Sun | Earth
+dash | Orion is known for his... | Belt | Shoes
+dash | The Big Dipper is part of the Great... | Bear | Dog
+dash | Leo is a... | Lion | Bull
+dash | Taurus is a... | Bull | Crab
+dash | Cancer is a... | Crab | Fish
+dash | The Southern Cross is best seen from... | Australia | Canada
+dash | The James Webb telescope sees mostly... | Infrared | X-rays
+dash | A supernova is an exploding... | Star | Planet
+dash | The Kennedy Space Center is in... | Florida | Texas
+dash | Baikonur's launch site is in... | Kazakhstan | Ukraine
+dash | Olympus Mons is a volcano on... | Mars | Venus
+dash | The space shuttle landed like a... | Plane | Balloon
+dash | Enterprise was a... space shuttle | Test | Record-breaking
+dash | Voyager carries a golden... | Record | Statue
+dash | A satellite dish points at the... | Sky | Ground
+dash | Weather satellites watch... | Clouds | Birds
+dash | The Moon always shows us the same... | Side | Colour
+dash | Stars twinkle because of Earth's... | Air | Spin
+dash | Space begins at about... km up, by one common rule | 100 | 1,000
+dash | Moon dust is said to smell like... | Gunpowder | Roses
+dash | Footprints on the Moon will last... | Millions of years | A few days
+dash | In free fall, a flame in space is... | Round | Spiky
+dash | Without gravity, astronauts get slightly... | Taller | Shorter
+dash | Astronauts exercise to protect their... | Bones and muscles | Hearing
+dash | The Sun rises in the... | East | West
+dash | The Sun will one day become a red... | Giant | Dwarf
+dash | Most meteors burn up in the... | Atmosphere | Ocean
+dash | The Perseids are a meteor shower in... | August | January
+dash | The Geminids are a meteor shower in... | December | July
+dash | Halley's Comet was last seen up close in... | 1986 | 2006
+dash | A pulsar is a spinning... star | Neutron | Giant
+dash | An exoplanet orbits another... | Star | Moon
+dash | Area 51 is in... | Nevada | Alaska
+
+# Word Nerds
+1 | What is the opposite of hot? | Cold | Warm | Dry | Loud
+1 | Which letter comes after Q? | R | P | S | T
+1 | How many vowels are in the English alphabet, not counting Y? | Five | Four | Six | Seven
+1 | What is the plural of child? | Children | Childs | Childes | Childrens
+1 | Which word means a baby cat? | Kitten | Puppy | Cub | Kid
+1 | Which word rhymes with "light"? | Kite | Late | Lamp | Lift
+1 | What is the last letter of the alphabet? | Z | X | Y | W
+1 | Which word is the opposite of "empty"? | Full | Hollow | Light | Open
+2 | What does "gracias" mean? | Thank you | Hello | Sorry | Goodbye
+2 | What does "arrivederci" mean? | Goodbye | Cheers | Please | Good morning
+2 | What is the Japanese word for "thank you"? | Arigato | Sayonara | Konnichiwa | Kampai
+2 | "As busy as a..." what? | Bee | Fox | Sloth | Clam
+2 | What does "RSVP" ask you to do? | Reply | Hurry | Pay | Dress up
+2 | What kind of word is "quickly"? | Adverb | Noun | Pronoun | Preposition
+2 | What does "por favor" mean? | Please | Thank you | Excuse me | Good luck
+2 | Which mark joins two words, as in "well-known"? | Hyphen | Comma | Apostrophe | Slash
+2 | What is a group of three related books or films called? | Trilogy | Duology | Anthology | Quartet
+2 | What do you call a comparison using "like" or "as"? | Simile | Metaphor | Rhyme | Riddle
+1 | What is the fear of spiders called? | Arachnophobia | Agoraphobia | Acrophobia | Aerophobia
+1 | What is the fear of heights called? | Acrophobia | Claustrophobia | Hydrophobia | Xenophobia
+2 | What is a "lexicographer"? | A dictionary maker | A map maker | A law maker | A clock maker
+1 | What is the Latin phrase for a personal account of your career? | Curriculum vitae | Magnum opus | Alma mater | Modus operandi
+1 | What does "bona fide" mean? | Genuine | Free | Secret | Broken
+2 | What is the fear of confined crowds or open public spaces called? | Agoraphobia | Arachnophobia | Acrophobia | Pyrophobia
+2 | Swapping first sounds, as in "a well-boiled icicle", is called what? | Spoonerism | Malapropism | Euphemism | Neologism
+2 | Which language gave English "ski", "slalom" and "fjord"? | Norwegian | Swedish | Icelandic | Finnish
+list | Which of these words came from French? | Ballet, Cafe, Menu, Bouquet, Depot, Souvenir, Boutique, Chauffeur | Robot, Piano, Sauna, Karate, Yoghurt, Tsunami
+list | Which of these are Latin-based languages? | French, Spanish, Italian, Portuguese, Romanian, Catalan, Galician, Sardinian | Hungarian, Basque, Polish, Finnish, Dutch, Danish
+list | Which of these are NATO alphabet words? | Alpha, Charlie, Foxtrot, Juliett, Kilo, Oscar, Sierra, Whiskey | Beta, Sugar, Mango, Apple, Queen, Nancy
+number | How many points is the letter K worth in English Scrabble? | 5 | 1 | 10 | points
+number | How many dots can be raised in one standard Braille cell? | 6 | 2 | 14 | dots
+number | How many letters are in the word "alphabet"? | 8 | 4 | 16 | letters
+dash | Which is spelled correctly? | Separate | Seperate
+dash | Which is spelled correctly? | Accommodate | Accomodate
+dash | Which is spelled correctly? | Rhythm | Rythm
+dash | Which is spelled correctly? | Weird | Wierd
+dash | Which is spelled correctly? | Receive | Recieve
+dash | Which is spelled correctly? | Occurred | Occured
+dash | Which is spelled correctly? | Calendar | Calender
+dash | A noun is a... | Naming word | Doing word
+dash | A verb is a... | Doing word | Describing word
+dash | An adjective... a noun | Describes | Replaces
+dash | A synonym means... | The same | The opposite
+dash | The plural of moose is... | Moose | Meese
+dash | The plural of sheep is... | Sheep | Sheeps
+dash | The plural of cactus can be... | Cacti | Cactae
+dash | A stationary bike is... | Not moving | Made of paper
+dash | Stationery means... | Paper and pens | Standing still
+dash | A dessert is... | Sweet | Sandy
+dash | To "desert" someone is to... | Leave them | Feed them
+dash | "It's" is short for... | It is | Its own
+dash | A piece of cake means it's... | Easy | Sweet
+dash | "Break the ice" means to... | Start talking | Go skating
+dash | "Spill the beans" means to... | Tell a secret | Cook badly
+dash | "Once in a blue moon" means... | Rarely | Often
+dash | "Hit the sack" means... | Go to bed | Lose your temper
+dash | "Bite the bullet" means to... | Face something hard | Go hunting
+dash | "Couch potato" means someone... | Lazy | Hungry
+dash | "Cold feet" means feeling... | Nervous | Tired
+dash | "Ciao" comes from... | Italian | French
+dash | "Hola" is... | Spanish | Polish
+dash | "Merci" is... | French | Greek
+dash | "Aloha" comes from... | Hawaii | Fiji
+dash | "Sushi" comes from... | Japanese | Chinese
+dash | "Loch" is... for lake | Scottish | Welsh
+dash | "Ben" in Scottish place names means... | Mountain | River
+dash | "Wee" in Scotland means... | Small | Very big
+dash | An anagram of "listen" is... | Silent | Lesson
+dash | An anagram of "earth" is... | Heart | Three
+dash | Braille is read with the... | Fingers | Eyes
+dash | SOS in Morse is three dots, three dashes, three... | Dots | Dashes
+dash | In the NATO alphabet, B is... | Bravo | Beta
+dash | In the NATO alphabet, T is... | Tango | Tiger
+dash | In the NATO alphabet, Z is... | Zulu | Zebra
+dash | "Pianissimo" and "piano" come from... | Italian | Spanish
+dash | "Yacht" and "cookie" come from... | Dutch | Danish
+dash | "Yoghurt" comes from... | Turkish | Greek
+dash | "Whisky" comes from... | Gaelic | Norse
+dash | "Safari" comes from... | Swahili | Zulu
+dash | "Umbrella" comes from a word for... | Shade | Rain
+dash | "Goodbye" began as "God be with..." | Ye | Me
+dash | "Pen" comes from a word for... | Feather | Ink
+dash | "Salary" is linked to the Latin word for... | Salt | Sweat
+dash | "Astronaut" means star... | Sailor | Hunter
+dash | "Television" mixes Greek and... | Latin | Arabic
+dash | The dot at the end of a sentence in Britain is a... | Full stop | Comma
+dash | A "lift" in Britain is an... in Canada | Elevator | Escalator
+dash | A "boot" on a British car is the... | Trunk | Hood
+dash | A British "biscuit" is a North American... | Cookie | Scone
+dash | British "crisps" are North American... | Chips | Fries
+dash | A British "nappy" is a North American... | Diaper | Napkin
+dash | A British "lorry" is a... | Truck | Train
+dash | "Colour" is spelled with a u in... | Canada | The United States
+dash | "Zed" is what Canadians call the letter... | Z | C
+dash | "Kick the bucket" means... | Die | Score a goal
+dash | "Raining cats and dogs" means raining... | Hard | Slightly
+dash | "Let the cat out of the bag" means to... | Reveal a secret | Lose a pet
+dash | "The ball is in your court" means it's your... | Turn | Fault
+dash | "Barking up the wrong tree" means being... | Mistaken | Noisy
+dash | "Costs an arm and a leg" means very... | Expensive | Painful
+dash | "A blessing in disguise" turns out... | Good | Bad
+dash | To "procrastinate" is to... | Put things off | Hurry
+dash | Someone "frugal" is careful with... | Money | Words
+dash | Something "transparent" is... | See-through | Heavy
+dash | An "ancient" thing is very... | Old | Large
+dash | A "nemesis" is a... | Rival | Cousin
+
+# Myths and Monsters
+1 | Which creature breathes fire in many legends? | Dragon | Mermaid | Fairy | Gnome
+1 | Which tiny creature takes teeth from under pillows? | Tooth fairy | Pixie | Goblin | Elf
+1 | Which man in red comes down the chimney? | Santa Claus | Zeus | Robin Hood | Merlin
+1 | What does a leprechaun keep at the end of the rainbow? | Pot of gold | Shoes | Cake | A dragon
+1 | What do witches ride in stories? | Broomsticks | Carpets | Dragons | Goats
+1 | Which tale has three bears and bowls of porridge? | Goldilocks | Rapunzel | Snow White | Thumbelina
+2 | Who was the wife of Zeus? | Hera | Athena | Aphrodite | Demeter
+2 | Who is the Greek god of war? | Ares | Hermes | Apollo | Dionysus
+2 | Who is the Greek goddess of wisdom? | Athena | Hera | Artemis | Persephone
+2 | Who was King Arthur's queen? | Guinevere | Morgan le Fay | Isolde | Elaine
+2 | What was King Arthur's castle called? | Camelot | Avalon | Tintagel | Lyonesse
+2 | Which half-man, half-bull lived in a maze? | Minotaur | Centaur | Satyr | Cyclops
+2 | Which Greek goddess was a hunter linked with the Moon? | Artemis | Hestia | Hera | Demeter
+2 | Which god of music and light was twin to Artemis? | Apollo | Hermes | Ares | Hephaestus
+2 | Which giant did David defeat with a sling? | Goliath | Gog | Samson | Og
+2 | What did Theseus use to find his way out of the Labyrinth? | A ball of thread | A map | Breadcrumbs | A torch
+2 | Which sea monster shares its name with a spiced rum? | Kraken | Leviathan | Scylla | Hydra
+1 | Which hero cut off Medusa's head? | Perseus | Theseus | Heracles | Jason
+2 | Which hero went after the Golden Fleece? | Jason | Achilles | Odysseus | Ajax
+2 | Which Egyptian god has the head of a falcon? | Horus | Anubis | Set | Bastet
+1 | Which wizard advised King Arthur? | Merlin | Mordred | Gawain | Prospero
+2 | Who was the Greek god of fire and the forge? | Hephaestus | Hermes | Dionysus | Helios
+1 | Which monster grew two heads for each one cut off? | Hydra | Chimera | Gorgon | Harpy
+2 | What is the Norse rainbow bridge called? | Bifrost | Asgard | Vanaheim | Gjallarhorn
+2 | Which Hindu god is blue-skinned and plays the flute? | Krishna | Hanuman | Shiva | Brahma
+2 | Which monkey hero stars in China's Journey to the West? | Sun Wukong | Hanuman | Nezha | Zhu Bajie
+2 | Which Egyptian goddess has the head of a cat? | Bastet | Isis | Hathor | Nephthys
+3 | Which Inca god was the god of the Sun? | Inti | Viracocha | Supay | Pachamama
+list | Which of these are Norse gods or places? | Odin, Thor, Loki, Freya, Asgard, Valhalla, Baldur, Midgard | Hades, Olympus, Anubis, Avalon, Styx, Vulcan
+number | How many labours did Hercules complete? | 12 | 5 | 25 | labours
+number | How many thieves did Ali Baba face? | 40 | 10 | 100 | thieves
+dash | Zeus throws... | Thunderbolts | Fireballs
+dash | Zeus lived on Mount... | Olympus | Etna
+dash | Medusa's hair was made of... | Snakes | Spiders
+dash | Looking at Medusa turns you to... | Stone | Gold
+dash | Pegasus is a winged... | Horse | Lion
+dash | The phoenix rises from... | Ashes | The sea
+dash | The Sphinx asks... | Riddles | For money
+dash | Hercules had to do... labours | Twelve | Seven
+dash | Pandora opened a... | Box or jar | Door
+dash | Robin Hood's love was Maid... | Marian | Molly
+dash | Little John was really quite... | Big | Small
+dash | Excalibur is a... | Sword | Shield
+dash | The Holy Grail is a... | Cup | Crown
+dash | Lancelot was a... | Knight | Wizard
+dash | Nessie is said to live in a... | Lake | Cave
+dash | Bigfoot is also called... | Sasquatch | Nessie
+dash | The chupacabra is said to attack... | Goats | Ships
+dash | The Kraken is a monster of the... | Sea | Desert
+dash | Banshees are known for... | Wailing | Dancing
+dash | Selkies turn from people into... | Seals | Wolves
+dash | Trolls in Norse tales turn to stone in... | Sunlight | Rain
+dash | A genie comes out of a... | Lamp | Book
+dash | Aladdin's story comes from the... Nights | Arabian | Persian Gulf
+dash | Ali Baba faced forty... | Thieves | Camels
+dash | Dracula fears... | Garlic | Pepper
+dash | Vampires can't be seen in... | Mirrors | Moonlight
+dash | A werewolf is killed with a... bullet | Silver | Gold
+dash | Frankenstein is the name of the... | Scientist | Monster
+dash | A zombie story often has the undead eating... | Brains | Bread
+dash | Odin gave up an... for wisdom | Eye | Ear
+dash | Thor's day gave us... | Thursday | Tuesday
+dash | Odin, or Woden, gave us... | Wednesday | Friday
+dash | Ragnarok is the... of the gods | Doom | Birthday
+dash | Venus was the Roman goddess of... | Love | War
+dash | Jupiter was the Roman version of... | Zeus | Hades
+dash | Cupid shoots... | Arrows | Stones
+dash | Romulus and Remus were raised by a... | Wolf | Bear
+dash | Ra is the Egyptian god of the... | Sun | Moon
+dash | The Trojan War started over... | Helen | Hera
+dash | Osiris was the Egyptian god of the... | Dead | Sky
+dash | Isis was the wife of... | Osiris | Ra
+dash | Hermes wore winged... | Sandals | Gloves
+dash | Hera was queen of the... | Gods | Amazons
+dash | The Amazons were warrior... | Women | Children
+dash | Theseus came from... | Athens | Sparta
+dash | Paris gave a golden... to Aphrodite | Apple | Ring
+dash | The Trojan hero killed by Achilles was... | Hector | Ajax
+dash | Odysseus was king of... | Ithaca | Crete
+dash | The Minotaur's maze was on... | Crete | Cyprus
+dash | Echo could only... others' words | Repeat | Forget
+dash | Tantalus could never reach his... | Food and drink | Bed
+dash | Baldur was killed with... | Mistletoe | An axe
+dash | Freya's chariot was pulled by... | Cats | Bears
+dash | Odin had two pet... | Ravens | Owls
+dash | The Valkyries chose the... | Slain | Kings
+dash | Friday is named after a Norse... | Goddess | Giant
+dash | Loch Ness is home to a legendary... | Monster | Mermaid
+dash | The Loveland Frogman is from... | Ohio | Ontario
+dash | Mothman was seen in... Virginia | West | East
+dash | The Bermuda Triangle is said to swallow... | Ships and planes | Islands
+dash | Atlantis is a legendary sunken... | City or island | Ship
+dash | El Dorado was a legend of... | Gold | Ice
+dash | Prester John was a legendary... | King | Pirate
+dash | The Pied Piper came from... | Hamelin | Bremen
+dash | The Pied Piper first led away the... | Rats | Cats
+dash | The Tooth Fairy leaves... | Money | Toothpaste
+dash | The Headless Horseman haunts Sleepy... | Hollow | Valley
+dash | Rumpelstiltskin spun straw into... | Gold | Silk
+dash | A basilisk can kill with its... | Look | Tail
+dash | A will-o'-the-wisp is a ghostly... | Light | Voice
+dash | The Wendigo comes from... stories | Algonquian | Greek
+
+# Logged In
+1 | What do you type on? | Keyboard | Monitor | Webcam | Router
+1 | Which fruit is the name of a tech company? | Apple | Banana | Orange | Mango
+1 | What do you use to take a photo of yourself with a phone? | Front camera | Torch | Speaker | Charger
+1 | What secret word helps you log in? | Password | Username | Hashtag | Emoji
+1 | What do you plug into a phone when the battery is low? | Charger | Headphones | Mouse | Printer
+1 | What do you call a computer you can fold and carry? | Laptop | Server | Mainframe | Tower
+2 | Which company makes Windows? | Microsoft | Apple | IBM | Intel
+2 | Which company makes the Galaxy phones? | Samsung | Sony | LG | Huawei
+2 | What was Twitter renamed in 2023? | X | Y | Threads | Chirp
+2 | Which bird was Twitter's logo? | Blue bird | Red robin | Yellow canary | Black crow
+2 | What is the @ sign called in English? | At sign | Hash | Ampersand | Asterisk
+2 | What is a small text file that websites leave in your browser? | Cookie | Biscuit | Crumb | Token
+2 | What sign starts a hashtag? | # | @ | & | *
+2 | Which company makes the ThinkPad laptop today? | Lenovo | IBM | Dell | Acer
+2 | Which company owns Instagram and WhatsApp? | Meta | Alphabet | Microsoft | ByteDance
+2 | Which short-video app did ByteDance launch outside China? | TikTok | Snapchat | Vine | Twitch
+2 | What does "AI" stand for? | Artificial intelligence | Automatic internet | Advanced input | Assisted info
+2 | What does "SMS" send? | Text messages | Voice calls | Parcels | Payments
+2 | Which streaming site is best known for watching people play games? | Twitch | Vimeo | Hulu | Etsy
+2 | What does HTML stand for? | HyperText Markup Language | High Text Machine Link | Home Tool Mail List | Hyper Transfer Mail Line
+1 | What does "phishing" try to do? | Trick you into giving details | Speed up a PC | Fix a virus | Find lost files
+1 | What does VPN stand for? | Virtual private network | Verified public node | Visual page name | Virtual phone number
+1 | What does 2FA stand for? | Two-factor authentication | Two-file archive | Second fast access | Two-folder account
+1 | Which number system uses only 0 and 1? | Binary | Decimal | Hexadecimal | Octal
+2 | Who co-founded Google with Larry Page? | Sergey Brin | Eric Schmidt | Jack Dorsey | Sundar Pichai
+1 | Which language shares its name with a large snake? | Python | Cobra | Java | Ruby
+2 | Which company did Gordon Moore help found? | Intel | AMD | Texas Instruments | Motorola
+2 | Which 1981 computer set the standard for office PCs? | IBM PC | Apple Lisa | Commodore PET | ZX81
+3 | Which method lets two strangers agree a secret key over an open line? | Diffie-Hellman | Caesar cipher | Morse | Enigma
+2 | What does "OCR" software do? | Reads text in images | Speeds up video | Cools a processor | Blocks adverts
+1 | Which British mathematician led work on breaking Enigma? | Alan Turing | Bertrand Russell | G. H. Hardy | Roger Penrose
+3 | In security, what is the "zero" in "zero-day" about? | Days to fix it | Cost to buy it | Files affected | Users at risk
+list | Which of these are social media apps? | Instagram, TikTok, Snapchat, Reddit, Facebook, Pinterest, LinkedIn, Threads | Excel, Photoshop, Dropbox, PayPal, Shazam, Waze
+number | In what year was Wikipedia launched? | 2001 | 1993 | 2010 | 
+number | In what year was Amazon founded? | 1994 | 1985 | 2004 | 
+number | In what year was Netflix founded? | 1997 | 1985 | 2010 | 
+dash | Mark Zuckerberg co-founded... | Facebook | Twitter
+dash | Jeff Bezos founded... | Amazon | eBay
+dash | Amazon started by selling... | Books | Shoes
+dash | The iPad is a... | Tablet | Laptop
+dash | The Kindle is for... | Reading | Gaming
+dash | Siri works on... | Apple devices | Amazon devices
+dash | Alexa works on... | Amazon devices | Apple devices
+dash | Gmail is made by... | Google | Microsoft
+dash | Outlook is made by... | Microsoft | Google
+dash | Photoshop edits... | Pictures | Music
+dash | Excel makes... | Spreadsheets | Slides
+dash | PowerPoint makes... | Slides | Spreadsheets
+dash | Spotify is for... | Music | Maps
+dash | Netflix first rented... | DVDs | Books
+dash | Uber gets you a... | Ride | Haircut
+dash | Airbnb gets you a... | Place to stay | Flight
+dash | Lenovo comes from... | China | Taiwan
+dash | BlackBerry comes from... | Canada | Ireland
+dash | Which holds more? | A gigabyte | A megabyte
+dash | Which holds more? | A terabyte | A gigabyte
+dash | Which is faster? | Fibre internet | Dial-up
+dash | Which came first? | CD | DVD
+dash | Which came first? | Floppy disk | USB stick
+dash | Ctrl+V means... | Paste | Move
+dash | Ctrl+P means... | Print | Paste
+dash | Malware is... software | Harmful | Helpful
+dash | The safest password is... | Long and unique | Your pet's name
+dash | A selfie is a photo of... | Yourself | Your lunch
+dash | LOL means laughing... | Out loud | On line
+dash | BRB means be right... | Back | Better
+dash | FAQ stands for frequently asked... | Questions | Quotes
+dash | GPS helps you find your... | Location | Password
+dash | A QR code is made of... | Squares | Circles
+dash | An emoji is a small... | Picture | Song
+dash | A GIF often... | Moves | Rings
+dash | The cloud stores data in... | Data centres | The sky
+dash | A 3D printer builds in... | Layers | Blocks of ink
+dash | Silicon Valley is in... | California | Texas
+dash | The first computer mouse was made mostly of... | Wood | Glass
+dash | Ctrl+S means... | Save | Send
+dash | Ctrl+F means... | Find | Font
+dash | Ctrl+A means... | Select all | Add
+dash | Ctrl+X means... | Cut | Exit
+dash | The Esc key is usually at the top... | Left | Right
+dash | The space bar is at the... | Bottom | Top
+dash | A mouse wheel lets you... | Scroll | Print
+dash | A webcam sends... | Video | Smells
+dash | A router sends out... | Wi-Fi | Hot air
+dash | A Mac is made by... | Apple | Dell
+dash | Microsoft's search engine is... | Bing | Ask
+dash | Google's web browser is... | Chrome | Edge
+dash | Apple's web browser is... | Safari | Opera
+dash | Zoom is mainly for... | Video calls | Photo editing
+dash | Slack is mainly for... | Work chat | Banking
+dash | PayPal is for... | Payments | Podcasts
+dash | Wikipedia is written by... | Volunteers | Robots
+dash | Two-step sign-in is... than a password alone | Safer | Riskier
+dash | A strong password should be... | Hard to guess | The same everywhere
+dash | Public Wi-Fi is usually... than home Wi-Fi | Less safe | Safer
+dash | A fingerprint reader checks your... | Finger | Voice
+dash | Touch ID checks your... | Fingerprint | Voice
+dash | Biometrics measure your... | Body | Internet speed
+dash | Encryption makes data... | Unreadable without a key | Louder
+dash | Ransomware demands... | Money | Applause
+dash | A "bug" in software is a... | Mistake | Spy
+dash | A "patch" for software is a... | Fix | Sticker
+dash | Open source software lets you see the... | Code | Office
+dash | A pixel is a tiny... | Dot of colour | Battery
+dash | JPEG files are usually... | Photos | Songs
+dash | MP3 files are usually... | Songs | Photos
+dash | A floppy disk held... than a USB stick | Less | More
+dash | The Raspberry Pi is a tiny... | Computer | Oven
+dash | Commodore made the... | C64 | PlayStation
+dash | The ZX Spectrum came from... | Britain | Japan
+dash | ENIAC was an early... | Computer | Phone
+dash | Emoji began in... | Japan | Mexico
+dash | The save icon is usually a... | Floppy disk | Padlock

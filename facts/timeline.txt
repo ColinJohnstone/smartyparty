@@ -1,0 +1,408 @@
+# Timeline: what the game asks you to put in order.
+# A heading in square brackets starts a theme. Under it, one thing per line: year | what happened
+# Years before the year 1 are negative, so -44 is 44 BC. A theme needs at least eight lines.
+
+[Inventions]
+1455 | Gutenberg prints his Bible
+1783 | People fly in a hot-air balloon
+1800 | The first electric battery
+1826 | The oldest surviving photograph
+1846 | The saxophone is patented
+1876 | The telephone is patented
+1886 | Karl Benz patents his car
+1895 | X-rays are discovered
+1903 | The Wright brothers fly
+1928 | Penicillin is discovered
+1938 | Biro patents the ballpoint pen
+1947 | The transistor is invented
+1957 | Bubble wrap is invented
+1973 | The first handheld mobile phone call
+1989 | The World Wide Web is proposed
+
+[Computers and the internet]
+1946 | ENIAC computer is unveiled
+1975 | Microsoft is founded
+1981 | The IBM PC goes on sale
+1984 | Apple launches the Macintosh
+1991 | The first website goes live
+1994 | Amazon is founded
+1998 | Google is founded
+2001 | Wikipedia begins
+2004 | Facebook launches
+2005 | The first YouTube video
+2007 | The first iPhone
+2010 | Instagram launches
+2015 | The Apple Watch goes on sale
+2022 | ChatGPT is released
+
+[Space]
+1957 | Sputnik goes into orbit
+1961 | Yuri Gagarin orbits the Earth
+1965 | The first spacewalk
+1969 | People walk on the Moon
+1971 | The first space station
+1976 | Viking 1 lands on Mars
+1981 | The first Space Shuttle flight
+1990 | Hubble is launched
+1998 | The first piece of the ISS is launched
+2004 | The Opportunity rover lands on Mars
+2012 | The Curiosity rover lands on Mars
+2015 | New Horizons flies past Pluto
+2021 | The Webb telescope is launched
+2026 | Artemis II flies round the Moon
+
+[Films]
+1939 | The Wizard of Oz
+1942 | Casablanca
+1960 | Psycho
+1965 | The Sound of Music
+1972 | The Godfather
+1975 | Jaws
+1977 | Star Wars
+1982 | E.T.
+1985 | Back to the Future
+1990 | Home Alone
+1993 | Jurassic Park
+1997 | Titanic
+1999 | The Matrix
+2003 | Pirates of the Caribbean
+2009 | Avatar
+2012 | The Avengers
+2018 | Black Panther
+2023 | Barbie
+
+[Animated films]
+1937 | Snow White
+1942 | Bambi
+1950 | Cinderella
+1961 | One Hundred and One Dalmatians
+1967 | The Jungle Book
+1989 | The Little Mermaid
+1992 | Aladdin
+1994 | The Lion King
+1995 | Toy Story
+2001 | Shrek
+2003 | Finding Nemo
+2007 | Ratatouille
+2010 | Despicable Me
+2013 | Frozen
+2016 | Moana
+2021 | Encanto
+
+[Video games]
+1972 | Pong
+1978 | Space Invaders
+1980 | Pac-Man
+1985 | Super Mario Bros.
+1991 | Sonic the Hedgehog
+1993 | Doom
+1996 | Tomb Raider
+2000 | The Sims
+2001 | Halo
+2004 | World of Warcraft
+2006 | Wii Sports
+2009 | Angry Birds
+2013 | Grand Theft Auto V
+2016 | Pokemon Go
+2020 | Animal Crossing: New Horizons
+2022 | Elden Ring
+
+[Games consoles go on sale]
+1977 | Atari 2600
+1983 | Famicom, later the NES
+1989 | Game Boy
+1994 | PlayStation
+1996 | Nintendo 64
+1998 | Dreamcast
+2000 | PlayStation 2
+2001 | Xbox
+2004 | Nintendo DS
+2006 | Wii
+2011 | Nintendo 3DS
+2013 | PlayStation 4
+2017 | Nintendo Switch
+2020 | PlayStation 5
+2025 | Nintendo Switch 2
+
+[Canada]
+1608 | Quebec City is founded
+1867 | Confederation
+1885 | The Pacific Railway's last spike
+1896 | Gold is found in the Klondike
+1912 | The first Calgary Stampede
+1917 | The Halifax Explosion
+1921 | Insulin is discovered in Toronto
+1949 | Newfoundland joins Canada
+1965 | The maple leaf flag flies
+1972 | The Summit Series
+1976 | The CN Tower opens
+1980 | Terry Fox starts his run
+1987 | The loonie is introduced
+1999 | Nunavut is created
+2010 | The Vancouver Winter Olympics
+2019 | The Raptors win the NBA title
+
+[Scotland]
+1297 | The Battle of Stirling Bridge
+1314 | The Battle of Bannockburn
+1451 | Glasgow University is founded
+1513 | The Battle of Flodden
+1603 | The Union of the Crowns
+1707 | The Acts of Union
+1746 | The Battle of Culloden
+1759 | Robert Burns is born
+1890 | The Forth Bridge opens
+1933 | The Loch Ness Monster craze begins
+1947 | The first Edinburgh Festival
+1996 | Dolly the sheep is born
+1999 | The Scottish Parliament returns
+2014 | The independence referendum
+
+[World history]
+-2560 | The Great Pyramid is built
+-776 | The first ancient Olympics
+-44 | Julius Caesar is assassinated
+79 | Vesuvius buries Pompeii
+476 | The Western Roman Empire falls
+800 | Charlemagne is crowned emperor
+1066 | The Battle of Hastings
+1215 | Magna Carta
+1347 | The Black Death reaches Europe
+1492 | Columbus reaches the Americas
+1588 | The Spanish Armada
+1666 | The Great Fire of London
+1776 | US independence is declared
+1789 | The French Revolution begins
+1815 | The Battle of Waterloo
+1865 | The American Civil War ends
+
+[The 1900s]
+1901 | Queen Victoria dies
+1912 | The Titanic sinks
+1914 | The First World War begins
+1917 | The Russian Revolution
+1922 | Tutankhamun's tomb is found
+1929 | The Wall Street Crash
+1941 | The attack on Pearl Harbor
+1945 | The Second World War ends
+1953 | Everest is climbed
+1961 | The Berlin Wall goes up
+1969 | The Woodstock festival
+1974 | Richard Nixon resigns
+1986 | The Chernobyl disaster
+1990 | Nelson Mandela is freed
+1997 | Hong Kong returns to China
+
+[Landmarks]
+1173 | Work starts on the Tower of Pisa
+1653 | The Taj Mahal is finished
+1859 | Big Ben first chimes
+1886 | The Statue of Liberty is unveiled
+1889 | The Eiffel Tower opens
+1894 | Tower Bridge opens
+1914 | The Panama Canal opens
+1931 | The Empire State Building opens
+1937 | The Golden Gate Bridge opens
+1941 | Mount Rushmore is finished
+1962 | Seattle's Space Needle opens
+1973 | The Sydney Opera House opens
+1994 | The Channel Tunnel opens
+2000 | The London Eye opens to the public
+2010 | The Burj Khalifa opens
+
+[Songs]
+1956 | Heartbreak Hotel, Elvis Presley
+1963 | She Loves You, The Beatles
+1971 | Imagine, John Lennon
+1975 | Bohemian Rhapsody, Queen
+1977 | Stayin' Alive, Bee Gees
+1982 | The album Thriller, Michael Jackson
+1984 | Like a Virgin, Madonna
+1987 | Never Gonna Give You Up, Rick Astley
+1991 | Smells Like Teen Spirit, Nirvana
+1995 | Wonderwall, Oasis
+1998 | Baby One More Time, Britney Spears
+2003 | Crazy in Love, Beyonce
+2008 | Poker Face, Lady Gaga
+2012 | Gangnam Style, Psy
+2017 | Despacito, Luis Fonsi
+2020 | Watermelon Sugar gets to number 1
+
+[Books]
+1605 | Don Quixote, part one
+1719 | Robinson Crusoe
+1813 | Pride and Prejudice
+1818 | Frankenstein
+1843 | A Christmas Carol
+1851 | Moby-Dick
+1865 | Alice's Adventures in Wonderland
+1883 | Treasure Island
+1897 | Dracula
+1908 | Anne of Green Gables
+1925 | The Great Gatsby
+1937 | The Hobbit
+1949 | Nineteen Eighty-Four
+1960 | To Kill a Mockingbird
+1969 | The Very Hungry Caterpillar
+1997 | The first Harry Potter book
+2008 | The Hunger Games
+
+[TV shows begin]
+1960 | Coronation Street
+1963 | Doctor Who
+1966 | Star Trek
+1969 | Sesame Street
+1975 | Saturday Night Live
+1989 | The Simpsons gets its own show
+1994 | Friends
+1997 | South Park
+1999 | SpongeBob SquarePants
+2004 | Lost
+2008 | Breaking Bad
+2011 | Game of Thrones
+2016 | Stranger Things
+2019 | The Mandalorian
+2021 | Squid Game
+
+[Toys and games]
+1935 | Parker Brothers sell Monopoly
+1948 | Scrabble gets its name
+1952 | Mr. Potato Head
+1959 | Barbie
+1966 | Twister
+1968 | Hot Wheels
+1971 | Uno
+1974 | Rubik invents his cube
+1993 | Beanie Babies
+1996 | Tamagotchi
+1998 | Furby
+2001 | Bratz dolls
+2017 | The fidget spinner craze
+
+[Food and drink]
+1837 | Lea & Perrins sauce goes on sale
+1876 | Heinz ketchup
+1886 | Coca-Cola
+1894 | Corn flakes are invented
+1912 | Oreo
+1928 | Dubble Bubble gum
+1935 | Kit Kat, as Chocolate Crisp
+1941 | M&M's
+1958 | Instant noodles
+1964 | Nutella and the first Tim Hortons
+1971 | The first Starbucks
+1982 | Diet Coke
+1987 | Red Bull goes on sale in Austria
+
+[Sport]
+1860 | Golf's first Open Championship
+1877 | The first Wimbledon
+1893 | The Stanley Cup is first awarded
+1896 | The first modern Olympics
+1903 | The first Tour de France
+1924 | The first Winter Olympics
+1930 | The first football World Cup
+1936 | Jesse Owens wins four golds
+1950 | Formula 1's first championship
+1954 | Bannister's four-minute mile
+1967 | The first Super Bowl
+1978 | The first Ironman triathlon
+1980 | The Miracle on Ice
+1992 | The Dream Team plays the Olympics
+2009 | Bolt runs 100 metres in 9.58
+2016 | Leicester City win the league
+
+[Canadian prime ministers take office]
+1867 | John A. Macdonald
+1896 | Wilfrid Laurier
+1911 | Robert Borden
+1921 | Mackenzie King, first time
+1948 | Louis St. Laurent
+1957 | John Diefenbaker
+1963 | Lester B. Pearson
+1968 | Pierre Trudeau
+1984 | Brian Mulroney
+1993 | Jean Chretien
+2006 | Stephen Harper
+2015 | Justin Trudeau
+2025 | Mark Carney
+
+[US presidents take office]
+1789 | George Washington
+1801 | Thomas Jefferson
+1829 | Andrew Jackson
+1861 | Abraham Lincoln
+1901 | Theodore Roosevelt
+1933 | Franklin D. Roosevelt
+1953 | Dwight D. Eisenhower
+1961 | John F. Kennedy
+1969 | Richard Nixon
+1977 | Jimmy Carter
+1981 | Ronald Reagan
+1993 | Bill Clinton
+2009 | Barack Obama
+2021 | Joe Biden
+
+[Famous people are born]
+-356 | Alexander the Great
+-100 | Julius Caesar
+-69 | Cleopatra
+1412 | Joan of Arc
+1452 | Leonardo da Vinci
+1564 | William Shakespeare
+1756 | Mozart
+1769 | Napoleon Bonaparte
+1809 | Charles Darwin
+1853 | Vincent van Gogh
+1867 | Marie Curie
+1879 | Albert Einstein
+1889 | Charlie Chaplin
+1926 | Queen Elizabeth II
+1935 | Elvis Presley
+1942 | Stephen Hawking
+1958 | Michael Jackson
+1989 | Taylor Swift
+
+[Comic characters first appear]
+1929 | Popeye
+1938 | Superman
+1939 | Batman
+1941 | Wonder Woman
+1950 | Charlie Brown
+1961 | The Fantastic Four
+1966 | Black Panther
+1974 | Wolverine
+1978 | Garfield
+1984 | Teenage Mutant Ninja Turtles
+1991 | Deadpool
+
+[Getting around]
+1825 | The Stockton and Darlington Railway
+1863 | The London Underground opens
+1869 | The Suez Canal opens
+1908 | The Ford Model T
+1927 | Lindbergh flies the Atlantic alone
+1947 | A plane breaks the sound barrier
+1952 | The first jet airliner service
+1964 | Japan's bullet train
+1970 | The jumbo jet enters service
+1976 | Concorde starts flying passengers
+1997 | The Toyota Prius goes on sale
+2003 | Concorde's last flight
+2008 | Tesla's first car
+
+[Science]
+1543 | Copernicus puts the Sun in the middle
+1687 | Newton publishes his Principia
+1796 | The first smallpox vaccination
+1859 | On the Origin of Species
+1869 | Mendeleev's periodic table
+1898 | Radium is discovered
+1905 | Einstein's special relativity
+1930 | Pluto is discovered
+1953 | The double helix of DNA
+1967 | The first human heart transplant
+1978 | The first test-tube baby
+2003 | The human genome is mapped
+2012 | The Higgs boson is found
+2019 | The first picture of a black hole

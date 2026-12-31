@@ -1,0 +1,712 @@
+name: Picture This
+
+# Wild Things
+picture1 | What animal is this? | Elephant | Donkey | Sheep | Goat | elephant.png | mystery
+picture1 | What animal is this? | Giraffe | Pig | Llama | Camel | giraffe.png | mystery
+picture1 | What animal is this? | Kangaroo | Goat | Deer | Cow | kangaroo.png | mystery
+picture1 | What animal is this? | Zebra | Wild boar | Camel | Rhinoceros | zebra.png | pixels
+picture2 | What animal is this? | Rhinoceros | Donkey | Gorilla | Hippopotamus | rhinoceros.png | mystery
+picture2 | What animal is this? | Hippopotamus | Kangaroo | Sheep | Cow | hippopotamus.png | mystery
+picture1 | What animal is this? | Camel | Giraffe | Wild boar | Bison | camel.png | mystery
+picture2 | What animal is this? | Llama | Donkey | Cow | Wild boar | llama.png | mystery
+picture2 | What animal is this? | Leopard | Cheetah cub | Tiger | Lynx | leopard.png | pixels
+picture1 | What animal is this? | Tiger | Cow | Hippopotamus | Wild boar | tiger.png | pixels
+picture2 | What animal is this? | Gorilla | Elephant | Goat | Kangaroo | gorilla.png | mystery
+picture2 | What animal is this? | Orangutan | Giraffe | Camel | Llama | orangutan.png | mystery
+picture2 | What animal is this? | Sloth | Wild boar | Elephant | Donkey | sloth.png | mystery
+picture2 | What animal is this? | Bison | Gorilla | Donkey | Pig | bison.png | mystery
+picture2 | What animal is this? | Moose | Camel | Goat | Llama | moose.png | mystery
+picture2 | What animal is this? | Donkey | Cow | Tiger | Deer | donkey.png | mystery
+picture2 | What animal is this? | Deer | Elephant | Horse | Kangaroo | deer.png | mystery
+picture2 | What animal is this? | Goat | Moose | Cow | Leopard | goat.png | mystery
+picture1 | What animal is this? | Sheep | Bison | Goat | Kangaroo | sheep.png | mystery
+picture1 | What animal is this? | Pig | Leopard | Gorilla | Llama | pig.png | mystery
+picture2 | What animal is this? | Wild boar | Deer | Tiger | Elephant | wild-boar.png | mystery
+picture1 | What animal is this? | Cow | Kangaroo | Sheep | Zebra | cow.png | mystery
+picture1 | What animal is this? | Horse | Sloth | Zebra | Tiger | horse.png | mystery
+picture2 | What animal is this? | Otter | Rat | Hedgehog | Skunk | otter.png | mystery
+picture2 | What animal is this? | Skunk | Otter | Badger | Hedgehog | skunk.png | mystery
+picture2 | What animal is this? | Hedgehog | Otter | Beaver | Badger | hedgehog.png | mystery
+picture1 | What animal is this? | Bat | Rat | Monkey | Otter | bat.png | mystery
+picture2 | What animal is this? | Badger | Bat | Chipmunk | Hedgehog | badger.png | mystery
+picture2 | What animal is this? | Chipmunk | Skunk | Badger | Hedgehog | chipmunk.png | mystery
+picture1 | What animal is this? | Rabbit | Otter | Rat | Beaver | rabbit.png | mystery
+picture2 | What animal is this? | Rat | Skunk | Hedgehog | Monkey | rat.png | mystery
+picture2 | What animal is this? | Beaver | Skunk | Otter | Rat | beaver.png | mystery
+picture1 | What animal is this? | Monkey | Rat | Beaver | Skunk | monkey.png | mystery
+picture1 | What reptile or dinosaur is this? | Crocodile | Brontosaurus | Lizard | T. rex | crocodile.png | mystery
+picture1 | What reptile or dinosaur is this? | Tortoise | Brontosaurus | Lizard | Snake | tortoise.png | mystery
+picture2 | What reptile or dinosaur is this? | Lizard | Tortoise | T. rex | Snake | lizard.png | mystery
+picture1 | What reptile or dinosaur is this? | Snake | T. rex | Crocodile | Tortoise | snake.png | mystery
+picture1 | What reptile or dinosaur is this? | T. rex | Snake | Tortoise | Crocodile | t-rex.png | mystery
+picture2 | What reptile or dinosaur is this? | Brontosaurus | Lizard | T. rex | Crocodile | brontosaurus.png | mystery
+picture1 | Which sea creature is this? | Whale | Pufferfish | Octopus | Shrimp | whale.png | mystery
+picture1 | Which sea creature is this? | Dolphin | Jellyfish | Sea snail shell | Shark | dolphin.png | mystery
+picture1 | Which sea creature is this? | Shark | Whale | Octopus | Pufferfish | shark.png | mystery
+picture1 | Which sea creature is this? | Octopus | Squid | Crab | Whale | octopus.png | mystery
+picture2 | Which sea creature is this? | Pufferfish | Jellyfish | Lobster | Crab | pufferfish.png | pixels
+picture1 | Which sea creature is this? | Crab | Shrimp | Dolphin | Jellyfish | crab.png | mystery
+picture2 | Which sea creature is this? | Lobster | Dolphin | Octopus | Jellyfish | lobster.png | mystery
+picture2 | Which sea creature is this? | Shrimp | Whale | Jellyfish | Crab | shrimp.png | mystery
+picture2 | Which sea creature is this? | Squid | Crab | Jellyfish | Shrimp | squid.png | mystery
+picture2 | Which sea creature is this? | Seal | Shark | Jellyfish | Shrimp | seal.png | mystery
+picture2 | Which sea creature is this? | Jellyfish | Seal | Shark | Lobster | jellyfish.png | mystery
+picture3 | Which sea creature is this? | Sea snail shell | Shark | Jellyfish | Pufferfish | sea-snail-shell.png | pixels
+picture1 | What bird is this? | Parrot | Owl | Dodo | Goose | parrot.png | mystery
+picture2 | What bird is this? | Peacock | Owl | Swan | Rooster | peacock.png | pixels
+picture1 | What bird is this? | Flamingo | Owl | Penguin | Turkey | flamingo.png | mystery
+picture1 | What bird is this? | Swan | Dodo | Peacock | Penguin | swan.png | mystery
+picture1 | What bird is this? | Owl | Parrot | Peacock | Dodo | owl.png | mystery
+picture2 | What bird is this? | Eagle | Parrot | Rooster | Owl | eagle.png | mystery
+picture1 | What bird is this? | Duck | Swan | Penguin | Owl | duck.png | mystery
+picture1 | What bird is this? | Penguin | Duck | Dodo | Turkey | penguin.png | mystery
+picture2 | What bird is this? | Turkey | Owl | Rooster | Flamingo | turkey.png | pixels
+picture2 | What bird is this? | Rooster | Peacock | Flamingo | Swan | rooster.png | mystery
+picture2 | What bird is this? | Dodo | Penguin | Turkey | Peacock | dodo.png | mystery
+picture2 | What bird is this? | Goose | Owl | Swan | Rooster | goose.png | mystery
+picture1 | What creepy-crawly is this? | Butterfly | Bee | Ladybug | Cricket | butterfly.png | mystery
+picture1 | What creepy-crawly is this? | Bee | Mosquito | Ant | Ladybug | bee.png | pixels
+picture1 | What creepy-crawly is this? | Ladybug | Butterfly | Cockroach | Bee | ladybug.png | pixels
+picture2 | What creepy-crawly is this? | Cricket | Spider | Snail | Cockroach | cricket.png | mystery
+picture2 | What creepy-crawly is this? | Scorpion | Ladybug | Bee | Cockroach | scorpion.png | mystery
+picture1 | What creepy-crawly is this? | Spider | Ladybug | Ant | Cockroach | spider.png | mystery
+picture1 | What creepy-crawly is this? | Snail | Cockroach | Ladybug | Scorpion | snail.png | mystery
+picture2 | What creepy-crawly is this? | Mosquito | Butterfly | Cockroach | Cricket | mosquito.png | mystery
+picture2 | What creepy-crawly is this? | Ant | Spider | Scorpion | Butterfly | ant.png | mystery
+picture2 | What creepy-crawly is this? | Cockroach | Butterfly | Bee | Cricket | cockroach.png | mystery
+
+# Second Helpings
+picture1 | What food is this? | Pineapple | Avocado | Grapes | Strawberry | pineapple.png | mystery
+picture1 | What food is this? | Watermelon | Mango | Avocado | Pear | watermelon.png | pixels
+picture1 | What food is this? | Avocado | Coconut | Peach | Strawberry | avocado.png | pixels
+picture2 | What food is this? | Mango | Pineapple | Avocado | Strawberry | mango.png | pixels
+picture2 | What food is this? | Kiwi fruit | Strawberry | Watermelon | Coconut | kiwi-fruit.png | pixels
+picture1 | What food is this? | Grapes | Watermelon | Cherries | Pineapple | grapes.png | mystery
+picture1 | What food is this? | Strawberry | Coconut | Pear | Pineapple | strawberry.png | mystery
+picture1 | What food is this? | Cherries | Pear | Strawberry | Lemon | cherries.png | mystery
+picture2 | What food is this? | Coconut | Pear | Pineapple | Watermelon | coconut.png | pixels
+picture2 | What food is this? | Peach | Watermelon | Lemon | Pear | peach.png | pixels
+picture2 | What food is this? | Pear | Kiwi fruit | Strawberry | Grapes | pear.png | mystery
+picture1 | What food is this? | Lemon | Strawberry | Peach | Cherries | lemon.png | pixels
+picture1 | What vegetable or plant is this? | Carrot | Olive | Ginger | Bell pepper | carrot.png | mystery
+picture1 | What vegetable or plant is this? | Broccoli | Corn | Bell pepper | Potato | broccoli.png | mystery
+picture1 | What vegetable or plant is this? | Corn | Carrot | Garlic | Broccoli | corn.png | pixels
+picture1 | What vegetable or plant is this? | Eggplant | Olive | Carrot | Chilli pepper | eggplant.png | mystery
+picture2 | What vegetable or plant is this? | Chilli pepper | Broccoli | Olive | Potato | chilli-pepper.png | mystery
+picture2 | What vegetable or plant is this? | Garlic | Chilli pepper | Carrot | Onion | garlic.png | mystery
+picture2 | What vegetable or plant is this? | Onion | Chilli pepper | Corn | Eggplant | onion.png | pixels
+picture1 | What vegetable or plant is this? | Mushroom | Bell pepper | Corn | Garlic | mushroom.png | mystery
+picture2 | What vegetable or plant is this? | Olive | Ginger | Mushroom | Potato | olive.png | pixels
+picture2 | What vegetable or plant is this? | Bell pepper | Eggplant | Garlic | Onion | bell-pepper.png | pixels
+picture2 | What vegetable or plant is this? | Potato | Ginger | Chilli pepper | Eggplant | potato.png | pixels
+picture2 | What vegetable or plant is this? | Ginger | Potato | Onion | Eggplant | ginger.png | mystery
+picture1 | What food is this? | Croissant | Taco | Dumpling | Burrito | croissant.png | pixels
+picture1 | What food is this? | Pretzel | Cheese | Hot dog | Taco | pretzel.png | mystery
+picture2 | What food is this? | Bagel | Pancakes | Doughnut | Sushi | bagel.png | pixels
+picture2 | What food is this? | Baguette | Pretzel | Bagel | Fries | baguette.png | mystery
+picture2 | What food is this? | Waffle | Pizza | Baguette | Cupcake | waffle.png | pixels
+picture2 | What food is this? | Pancakes | Doughnut | Fries | Taco | pancakes.png | pixels
+picture1 | What food is this? | Pizza | Fortune cookie | Dumpling | Fondue | pizza.png | mystery
+picture1 | What food is this? | Taco | Ice cream | Doughnut | Paella | taco.png | pixels
+picture2 | What food is this? | Burrito | Hot dog | Honey | Cupcake | burrito.png | pixels
+picture1 | What food is this? | Fries | Hot dog | Bagel | Pretzel | fries.png | mystery
+picture1 | What food is this? | Burger | Burrito | Honey | Pretzel | burger.png | pixels
+picture1 | What food is this? | Hot dog | Paella | Burrito | Cheese | hot-dog.png | pixels
+picture2 | What food is this? | Sushi | Hot dog | Fries | Fondue | sushi.png | pixels
+picture2 | What food is this? | Dumpling | Cheese | Croissant | Fondue | dumpling.png | pixels
+picture2 | What food is this? | Fortune cookie | Waffle | Sushi | Cupcake | fortune-cookie.png | pixels
+picture1 | What food is this? | Cupcake | Pizza | Croissant | Burrito | cupcake.png | mystery
+picture1 | What food is this? | Doughnut | Taco | Waffle | Pretzel | doughnut.png | pixels
+picture1 | What food is this? | Ice cream | Fondue | Baguette | Fortune cookie | ice-cream.png | mystery
+picture1 | What food is this? | Popcorn | Baguette | Fondue | Ice cream | popcorn.png | pixels
+picture1 | What food is this? | Cheese | Fondue | Hot dog | Bagel | cheese.png | pixels
+picture2 | What food is this? | Honey | Paella | Pizza | Cupcake | honey.png | pixels
+picture2 | What food is this? | Fondue | Burrito | Pancakes | Croissant | fondue.png | pixels
+picture2 | What food is this? | Paella | Cupcake | Ice cream | Pretzel | paella.png | pixels
+
+# Turn It Up
+picture1 | What instrument is this? | Electric guitar | Saxophone | Accordion | Banjo | electric-guitar.png | mystery
+picture1 | What instrument is this? | Violin | Snare drum | Flute | Harp | violin.png | mystery
+picture1 | What instrument is this? | Trumpet | Flute | Harp | Saxophone | trumpet.png | mystery
+picture1 | What instrument is this? | Saxophone | Keyboard | Accordion | Violin | saxophone.png | mystery
+picture2 | What instrument is this? | Accordion | Keyboard | Maracas | Trumpet | accordion.png | mystery
+picture2 | What instrument is this? | Banjo | Djembe | Maracas | Saxophone | banjo.png | mystery
+picture1 | What instrument is this? | Snare drum | Maracas | Electric guitar | Keyboard | snare-drum.png | pixels
+picture1 | What instrument is this? | Keyboard | Flute | Harp | Maracas | keyboard.png | pixels
+picture3 | What instrument is this? | Djembe | Banjo | Keyboard | Maracas | djembe.png | mystery
+picture2 | What instrument is this? | Flute | Maracas | Saxophone | Violin | flute.png | mystery
+picture2 | What instrument is this? | Harp | Maracas | Violin | Saxophone | harp.png | mystery
+picture2 | What instrument is this? | Maracas | Saxophone | Snare drum | Violin | maracas.png | mystery
+picture1 | Which song or act is this? | Rocket Man | Space Oddity | Starman | Fly Me to the Moon | title-rocket-man.png
+picture1 | Which song or act is this? | Purple Rain | Blue Moon | Umbrella | Purple Haze | title-purple-rain.png
+picture1 | Which song or act is this? | Ring of Fire | Single Ladies | Burning Love | Light My Fire | title-ring-of-fire.png
+picture2 | Which song or act is this? | Yellow Submarine | Yellow | Octopus's Garden | Under Pressure | title-yellow-submarine.png
+picture1 | Which song or act is this? | Eye of the Tiger | Roar | Tiger Feet | Brown Eyed Girl | title-eye-of-the-tiger.png
+picture2 | Which song or act is this? | Gorillaz | The Monkees | Arctic Monkeys | Snow Patrol | title-gorillaz.png
+picture2 | Which song or act is this? | Queen | Prince | Heart | King Crimson | title-queen.png
+picture1 | Which song or act is this? | Umbrella | Singin' in the Rain | Purple Rain | Raindrops | title-umbrella.png
+picture1 | Which song or act is this? | Piano Man | Tiny Dancer | Rocket Man | Let It Be | title-piano-man.png
+picture1 | Which song or act is this? | Red Hot Chili Peppers | Simply Red | Salt-N-Pepa | Hot Chocolate | title-red-hot-chili-peppers.png
+picture2 | Which song or act is this? | The Rolling Stones | Stone Roses | Rock Band | Queens of the Stone Age | title-the-rolling-stones.png
+picture2 | Which song or act is this? | Snoop Dogg | Cat Stevens | Pitbull | Wolfmother | title-snoop-dogg.png
+
+# Game On
+picture1 | Which sport or game uses this? | Basketball | Field hockey | Darts | Dice games | basketball.png | pixels
+picture1 | Which sport or game uses this? | American football | Rugby | Baseball | Australian rules | american-football.png | pixels
+picture2 | Which sport or game uses this? | Rugby | American football | Soccer | Volleyball | rugby.png | pixels
+picture1 | Which sport or game uses this? | Baseball | Lacrosse | Ice hockey | Archery | baseball.png | pixels
+picture1 | Which sport or game uses this? | Tennis | Basketball | Cricket | Skateboarding | tennis.png | pixels
+picture2 | Which sport or game uses this? | Volleyball | Water polo | Handball | Netball | volleyball.png | pixels
+picture1 | Which sport or game uses this? | Pool | Rugby | American football | Karate | pool.png | pixels
+picture1 | Which sport or game uses this? | Table tennis | Lacrosse | Darts | Boxing | table-tennis.png | pixels
+picture1 | Which sport or game uses this? | Badminton | Squash | Tennis | Lacrosse | badminton.png | mystery
+picture1 | Which sport or game uses this? | Ice hockey | Lacrosse | Field hockey | Curling | ice-hockey.png | mystery
+picture2 | Which sport or game uses this? | Field hockey | Ice hockey | Shinty | Golf | field-hockey.png | mystery
+picture2 | Which sport or game uses this? | Lacrosse | Badminton | Fishing | Squash | lacrosse.png | mystery
+picture2 | Which sport or game uses this? | Cricket | Baseball | Croquet | Rounders | cricket-2.png | mystery
+picture2 | Which sport or game uses this? | Curling | Bowls | Shuffleboard | Ice hockey | curling.png | mystery
+picture1 | Which sport or game uses this? | Boxing | Baseball | Fencing | Ice hockey | boxing.png | mystery
+picture2 | Which sport or game uses this? | Karate | Fencing | Boxing | Wrestling | karate.png | pixels
+picture2 | Which sport or game uses this? | Figure skating | Ice hockey | Skiing | Roller derby | figure-skating.png | mystery
+picture1 | Which sport or game uses this? | Skateboarding | Snowboarding | Surfing | Rollerblading | skateboarding.png | mystery
+picture1 | Which sport or game uses this? | Darts | Archery | Shooting | Bowls | darts.png | pixels
+picture1 | Which sport or game uses this? | Chess | Draughts | Ludo | Backgammon | chess.png | mystery
+picture1 | Which sport or game uses this? | Bowling | Curling | Skittles | Croquet | bowling.png | mystery
+picture1 | Which sport or game uses this? | Skiing | Snowboarding | Ice skating | Sledding | skiing.png | mystery
+picture2 | Which sport or game uses this? | Diving | Surfing | Rowing | Water polo | diving.png | mystery
+picture1 | Which sport or game uses this? | Archery | Darts | Fencing | Fishing | archery.png | mystery
+picture2 | Which sport or game uses this? | Mahjong | Dominoes | Rummy | Go | mahjong.png | pixels
+picture1 | Which sport or game uses this? | Fishing | Archery | Rowing | Sailing | fishing.png | mystery
+picture2 | Which sport or game uses this? | Dice games | Dominoes | Marbles | Jacks | dice-games.png | pixels
+
+# On the Move
+picture1 | What is this? | Helicopter | Cruise ship | Delivery van | Steam engine | helicopter.png | mystery
+picture1 | What is this? | Steam engine | Sailing boat | Motorcycle | Parachute | steam-engine.png | mystery
+picture1 | What is this? | Tractor | Steam engine | Bicycle | Speedboat | tractor.png | mystery
+picture1 | What is this? | Motorcycle | Fire engine | Tuk-tuk | Delivery van | motorcycle.png | mystery
+picture2 | What is this? | Scooter | Tuk-tuk | Anchor | Tram | scooter.png | mystery
+picture2 | What is this? | Tuk-tuk | Pickup truck | Delivery van | Hanging railway | tuk-tuk.png | mystery
+picture1 | What is this? | Bicycle | Tractor | Canoe | Pickup truck | bicycle.png | mystery
+picture1 | What is this? | Sailing boat | Anchor | Speedboat | Ambulance | sailing-boat.png | mystery
+picture2 | What is this? | Canoe | Speedboat | Tuk-tuk | Anchor | canoe.png | mystery
+picture2 | What is this? | Cruise ship | Anchor | Speedboat | Canoe | cruise-ship.png | mystery
+picture1 | What is this? | Ambulance | Cruise ship | Cable car | Bicycle | ambulance.png | pixels
+picture1 | What is this? | Fire engine | Cruise ship | Scooter | Speedboat | fire-engine.png | pixels
+picture1 | What is this? | Racing car | Anchor | Canoe | Hanging railway | racing-car.png | mystery
+picture2 | What is this? | Cable car | Delivery van | Bicycle | Parachute | cable-car.png | pixels
+picture2 | What is this? | Parachute | Speedboat | Motorcycle | Anchor | parachute.png | mystery
+picture2 | What is this? | Pickup truck | Helicopter | Tram | Racing car | pickup-truck.png | mystery
+picture2 | What is this? | Delivery van | Helicopter | Speedboat | Steam engine | delivery-van.png | mystery
+picture1 | What is this? | Anchor | Delivery van | Racing car | Speedboat | anchor.png | mystery
+picture2 | What is this? | Speedboat | Hanging railway | Motorcycle | Pickup truck | speedboat.png | mystery
+picture3 | What is this? | Hanging railway | Tractor | Tuk-tuk | Wheel | hanging-railway.png | mystery
+picture2 | What is this? | Tram | Anchor | Parachute | Cable car | tram.png | pixels
+picture2 | What is this? | Wheel | Racing car | Canoe | Sailing boat | wheel.png | mystery
+
+# Out There
+picture1 | What is this? | Rocket | Telescope | Dish antenna | Saturn | rocket.png | mystery
+picture1 | What is this? | Satellite | Comet | Telescope | Flying saucer | satellite.png | mystery
+picture1 | What is this? | Saturn | Flying saucer | Comet | Rocket | saturn.png | mystery
+picture2 | What is this? | Comet | Satellite | Telescope | Rocket | comet.png | pixels
+picture1 | What is this? | Telescope | Saturn | Satellite | Rocket | telescope.png | mystery
+picture1 | What is this? | Flying saucer | Rocket | Satellite | Telescope | flying-saucer.png | mystery
+picture2 | What is this? | Dish antenna | Satellite | Rocket | Saturn | dish-antenna.png | mystery
+picture1 | Which constellation is this? | Orion | Canis Major | Gemini | Sagittarius | stars-orion.png
+picture1 | Which constellation is this? | Ursa Major | Pegasus | Ursa Minor | Gemini | stars-ursa-major.png
+picture2 | Which constellation is this? | Ursa Minor | Lyra | Aquila | Canis Major | stars-ursa-minor.png
+picture2 | Which constellation is this? | Cassiopeia | Orion | Cygnus | Triangulum | stars-cassiopeia.png
+picture2 | Which constellation is this? | Leo | Gemini | Triangulum | Taurus | stars-leo.png
+picture2 | Which constellation is this? | Scorpius | Gemini | Ursa Major | Cassiopeia | stars-scorpius.png
+picture2 | Which constellation is this? | Cygnus | Pegasus | Lyra | Southern Cross | stars-cygnus.png
+picture3 | Which constellation is this? | Gemini | Bootes | Leo | Lyra | stars-gemini.png
+picture2 | Which constellation is this? | Taurus | Corona Borealis | Bootes | Ursa Minor | stars-taurus.png
+picture1 | Which constellation is this? | Southern Cross | Scorpius | Gemini | Pegasus | stars-southern-cross.png
+picture3 | Which constellation is this? | Pegasus | Cassiopeia | Cygnus | Taurus | stars-pegasus.png
+picture3 | Which constellation is this? | Lyra | Scorpius | Gemini | Andromeda | stars-lyra.png
+picture3 | Which constellation is this? | Aquila | Southern Cross | Taurus | Lyra | stars-aquila.png
+picture2 | Which constellation is this? | Draco | Andromeda | Cassiopeia | Cepheus | stars-draco.png
+picture3 | Which constellation is this? | Bootes | Andromeda | Gemini | Southern Cross | stars-bootes.png
+picture3 | Which constellation is this? | Corona Borealis | Scorpius | Gemini | Taurus | stars-corona-borealis.png
+picture3 | Which constellation is this? | Canis Major | Leo | Ursa Minor | Bootes | stars-canis-major.png
+picture3 | Which constellation is this? | Andromeda | Ursa Minor | Bootes | Canis Major | stars-andromeda.png
+picture3 | Which constellation is this? | Triangulum | Ursa Minor | Canis Major | Ursa Major | stars-triangulum.png
+picture3 | Which constellation is this? | Cepheus | Orion | Sagittarius | Triangulum | stars-cepheus.png
+picture3 | Which constellation is this? | Sagittarius | Southern Cross | Andromeda | Taurus | stars-sagittarius.png
+picture3 | Which constellation is this? | Virgo | Draco | Triangulum | Ursa Minor | stars-virgo.png
+
+# Lab Notes
+picture1 | What is this? | Microscope | Petri dish | Pill | Stethoscope | microscope.png | mystery
+picture1 | What is this? | Test tube | Light bulb | Syringe | DNA | test-tube.png | pixels
+picture1 | What is this? | DNA | Syringe | Light bulb | Test tube | dna.png | mystery
+picture1 | What is this? | Magnet | Bone | Light bulb | Thermometer | magnet.png | mystery
+picture2 | What is this? | Stethoscope | Pill | Magnet | Bone | stethoscope.png | mystery
+picture2 | What is this? | Thermometer | Alembic | Microscope | Pill | thermometer.png | pixels
+picture2 | What is this? | Petri dish | Bandage | Alembic | Bone | petri-dish.png | pixels
+picture3 | What is this? | Alembic | Light bulb | DNA | Bone | alembic.png | mystery
+picture2 | What is this? | Syringe | Magnet | Bandage | Bone | syringe.png | mystery
+picture1 | What is this? | Bone | Bandage | Magnet | Syringe | bone.png | mystery
+picture1 | What is this? | Light bulb | Magnet | Syringe | Bone | light-bulb.png | mystery
+picture2 | What is this? | Bandage | Bone | DNA | Magnet | bandage.png | pixels
+picture2 | What is this? | Pill | Bandage | Light bulb | Thermometer | pill.png | pixels
+picture2 | Which part of the body is this? | Heart | Brain | Tooth | Ear | heart.png | pixels
+picture2 | Which part of the body is this? | Lungs | Tooth | Brain | Heart | lungs.png | pixels
+picture1 | Which part of the body is this? | Brain | Lungs | Heart | Ear | brain.png | pixels
+picture1 | Which part of the body is this? | Tooth | Lungs | Eye | Brain | tooth.png | mystery
+picture1 | Which part of the body is this? | Ear | Heart | Brain | Lungs | ear.png | mystery
+picture1 | Which part of the body is this? | Eye | Heart | Tooth | Lungs | eye.png | pixels
+
+# Way Back When
+picture1 | What is this from history? | Castle | Candle | Oil lamp | Temple | castle.png | mystery
+picture2 | What is this from history? | Dagger | Shield | Amphora | Hourglass | dagger.png | mystery
+picture2 | What is this from history? | Crossed swords | Axe | Top hat | Castle | crossed-swords.png | mystery
+picture1 | What is this from history? | Shield | Dagger | Amphora | Compass | shield.png | pixels
+picture3 | What is this from history? | Amphora | Axe | Crown | Oil lamp | amphora.png | mystery
+picture2 | What is this from history? | Boomerang | Dagger | Temple | Candle | boomerang.png | mystery
+picture1 | What is this from history? | Crown | Axe | Oil lamp | Boomerang | crown.png | mystery
+picture1 | What is this from history? | Hourglass | Candle | Axe | Shield | hourglass.png | mystery
+picture2 | What is this from history? | Scroll | Oil lamp | Dagger | Hourglass | scroll.png | pixels
+picture2 | What is this from history? | Candle | Dagger | Castle | Oil lamp | candle.png | mystery
+picture2 | What is this from history? | Compass | Oil lamp | Scroll | Candle | compass.png | pixels
+picture1 | What is this from history? | Axe | Scroll | Candle | Hourglass | axe.png | mystery
+picture2 | What is this from history? | Temple | Crossed swords | Shield | Top hat | temple.png | mystery
+picture2 | What is this from history? | Oil lamp | Dagger | Shield | Crossed swords | oil-lamp.png | pixels
+picture1 | What is this from history? | Top hat | Oil lamp | Crossed swords | Amphora | top-hat.png | mystery
+picture2 | What old gadget is this? | Pager | Fax machine | Film strip | Telephone | pager.png | pixels
+picture2 | What old gadget is this? | Fax machine | Telephone | Pager | Film strip | fax-machine.png | pixels
+picture1 | What old gadget is this? | Videotape | Radio | Telephone | Fax machine | videotape.png | pixels
+picture2 | What old gadget is this? | Radio | Telephone | Videotape | Fax machine | radio.png | pixels
+picture1 | What old gadget is this? | Telephone | Fax machine | Videotape | Pager | telephone.png | mystery
+picture2 | What old gadget is this? | Film strip | Pager | Fax machine | Telephone | film-strip.png | pixels
+
+# Wide World
+picture1 | Which landmark or place is this? | Statue of Liberty | Christ the Redeemer | Colossus of Rhodes | Nelson's Column | statue-of-liberty.png | mystery
+picture3 | Which landmark or place is this? | Tokyo Tower | Eiffel Tower | CN Tower | Blackpool Tower | tokyo-tower.png | mystery
+picture2 | Which landmark or place is this? | Easter Island statue | Stonehenge | The Sphinx | Mount Rushmore | easter-island-statue.png | mystery
+picture2 | Which landmark or place is this? | Mount Fuji | Kilimanjaro | Vesuvius | Mount Etna | mount-fuji.png | pixels
+picture2 | Which landmark or place is this? | Japanese castle | Chinese temple | Thai palace | Korean gate | japanese-castle.png | mystery
+picture1 | Which country's flag is this? | Canada | Brazil | Singapore | Greece | flag-canada.png
+picture1 | Which country's flag is this? | United States | Jamaica | Portugal | Belgium | flag-united-states.png
+picture1 | Which country's flag is this? | United Kingdom | Chile | Germany | Indonesia | flag-united-kingdom.png
+picture1 | Which country's flag is this? | France | Sweden | New Zealand | Netherlands | flag-france.png
+picture1 | Which country's flag is this? | Germany | Canada | Brazil | Jamaica | flag-germany.png
+picture1 | Which country's flag is this? | Italy | Jamaica | South Africa | Lebanon | flag-italy.png
+picture1 | Which country's flag is this? | Japan | Denmark | Cuba | Peru | flag-japan.png
+picture1 | Which country's flag is this? | Brazil | Chile | Austria | Colombia | flag-brazil.png
+picture1 | Which country's flag is this? | Australia | Egypt | Morocco | Japan | flag-australia.png
+picture1 | Which country's flag is this? | China | Saudi Arabia | Portugal | Czechia | flag-china.png
+picture1 | Which country's flag is this? | Spain | New Zealand | Germany | Cuba | flag-spain.png
+picture1 | Which country's flag is this? | Ireland | Nigeria | Pakistan | Indonesia | flag-ireland.png
+picture1 | Which country's flag is this? | Switzerland | United Kingdom | Netherlands | Bangladesh | flag-switzerland.png
+picture1 | Which country's flag is this? | Sweden | Spain | Netherlands | Ukraine | flag-sweden.png
+picture1 | Which country's flag is this? | India | Spain | Morocco | Argentina | flag-india.png
+picture1 | Which country's flag is this? | Mexico | Peru | Israel | Nigeria | flag-mexico.png
+picture1 | Which country's flag is this? | Greece | France | Poland | Argentina | flag-greece.png
+picture1 | Which country's flag is this? | Jamaica | Austria | South Korea | Colombia | flag-jamaica.png
+picture1 | Which country's flag is this? | South Africa | Belgium | Nigeria | Turkey | flag-south-africa.png
+picture1 | Which country's flag is this? | South Korea | Iceland | Colombia | South Africa | flag-south-korea.png
+picture1 | Which country's flag is this? | Turkey | Ukraine | New Zealand | Jamaica | flag-turkey.png
+picture2 | Which country's flag is this? | Norway | Czechia | Denmark | Latvia | flag-norway.png
+picture2 | Which country's flag is this? | Denmark | Germany | Norway | Netherlands | flag-denmark.png
+picture2 | Which country's flag is this? | Finland | Lithuania | Estonia | Latvia | flag-finland.png
+picture2 | Which country's flag is this? | Iceland | Sweden | Netherlands | Belgium | flag-iceland.png
+picture2 | Which country's flag is this? | Netherlands | Belgium | Denmark | Switzerland | flag-netherlands.png
+picture2 | Which country's flag is this? | Belgium | Netherlands | United Kingdom | France | flag-belgium.png
+picture2 | Which country's flag is this? | Austria | Slovenia | Czechia | Hungary | flag-austria.png
+picture2 | Which country's flag is this? | Poland | Austria | Lithuania | Czechia | flag-poland.png
+picture2 | Which country's flag is this? | Portugal | Italy | Morocco | Spain | flag-portugal.png
+picture2 | Which country's flag is this? | Russia | Myanmar | Mongolia | Bhutan | flag-russia.png
+picture2 | Which country's flag is this? | Ukraine | Slovakia | Latvia | Lithuania | flag-ukraine.png
+picture2 | Which country's flag is this? | Argentina | Brazil | Chile | Venezuela | flag-argentina.png
+picture2 | Which country's flag is this? | Chile | Peru | Bolivia | Brazil | flag-chile.png
+picture2 | Which country's flag is this? | Colombia | Venezuela | Ecuador | Costa Rica | flag-colombia.png
+picture2 | Which country's flag is this? | Peru | Bolivia | Panama | Colombia | flag-peru.png
+picture2 | Which country's flag is this? | Cuba | Bahamas | Belize | Panama | flag-cuba.png
+picture2 | Which country's flag is this? | Egypt | Jordan | Kuwait | Lebanon | flag-egypt.png
+picture2 | Which country's flag is this? | Kenya | Seychelles | Mozambique | Ethiopia | flag-kenya.png
+picture2 | Which country's flag is this? | Nigeria | Tunisia | Ethiopia | Algeria | flag-nigeria.png
+picture2 | Which country's flag is this? | Israel | Cyprus | Kuwait | Egypt | flag-israel.png
+picture2 | Which country's flag is this? | Saudi Arabia | Lebanon | Kuwait | Oman | flag-saudi-arabia.png
+picture2 | Which country's flag is this? | New Zealand | Singapore | Australia | Philippines | flag-new-zealand.png
+picture2 | Which country's flag is this? | Pakistan | Turkmenistan | Nepal | Kuwait | flag-pakistan.png
+picture2 | Which country's flag is this? | Thailand | Vietnam | Singapore | Philippines | flag-thailand.png
+picture2 | Which country's flag is this? | Vietnam | Malaysia | Thailand | Singapore | flag-vietnam.png
+picture2 | Which country's flag is this? | Philippines | Laos | Malaysia | Indonesia | flag-philippines.png
+picture2 | Which country's flag is this? | Malaysia | Thailand | Vietnam | Singapore | flag-malaysia.png
+picture2 | Which country's flag is this? | Singapore | Laos | Cambodia | Malaysia | flag-singapore.png
+picture2 | Which country's flag is this? | Indonesia | Singapore | Laos | Vietnam | flag-indonesia.png
+picture2 | Which country's flag is this? | Nepal | Sri Lanka | India | Bhutan | flag-nepal.png
+picture2 | Which country's flag is this? | Croatia | Czechia | Slovenia | Slovakia | flag-croatia.png
+picture2 | Which country's flag is this? | Czechia | Slovakia | Hungary | Germany | flag-czechia.png
+picture2 | Which country's flag is this? | Hungary | Slovakia | Slovenia | Romania | flag-hungary.png
+picture2 | Which country's flag is this? | Romania | Bulgaria | Serbia | Slovakia | flag-romania.png
+picture2 | Which country's flag is this? | Morocco | Spain | Algeria | Ireland | flag-morocco.png
+picture2 | Which country's flag is this? | Ghana | Ethiopia | Cameroon | Morocco | flag-ghana.png
+picture2 | Which country's flag is this? | Uruguay | Paraguay | Suriname | Chile | flag-uruguay.png
+picture2 | Which country's flag is this? | Lebanon | Turkey | Kuwait | Jordan | flag-lebanon.png
+picture2 | Which country's flag is this? | Barbados | Guyana | Venezuela | Colombia | flag-barbados.png
+picture2 | Which country's flag is this? | Bangladesh | Nepal | Thailand | Myanmar | flag-bangladesh.png
+picture3 | Which country's flag is this? | Sri Lanka | Singapore | Maldives | Cambodia | flag-sri-lanka.png
+picture3 | Which country's flag is this? | Bhutan | India | Pakistan | Nepal | flag-bhutan.png
+picture3 | Which country's flag is this? | Mongolia | Laos | Myanmar | Kazakhstan | flag-mongolia.png
+picture3 | Which country's flag is this? | Kazakhstan | Azerbaijan | Turkmenistan | Pakistan | flag-kazakhstan.png
+picture3 | Which country's flag is this? | Cambodia | Thailand | Philippines | Myanmar | flag-cambodia.png
+picture3 | Which country's flag is this? | Laos | Cambodia | Singapore | Bangladesh | flag-laos.png
+picture3 | Which country's flag is this? | Myanmar | Cambodia | India | Laos | flag-myanmar.png
+picture3 | Which country's flag is this? | Mozambique | Eswatini | Lesotho | Madagascar | flag-mozambique.png
+picture3 | Which country's flag is this? | Angola | Mozambique | Zambia | Zimbabwe | flag-angola.png
+picture3 | Which country's flag is this? | Uganda | Ethiopia | Kenya | Cameroon | flag-uganda.png
+picture3 | Which country's flag is this? | Zambia | Zimbabwe | Botswana | Rwanda | flag-zambia.png
+picture3 | Which country's flag is this? | Zimbabwe | Lesotho | Eswatini | Namibia | flag-zimbabwe.png
+picture3 | Which country's flag is this? | Botswana | Zimbabwe | Namibia | Zambia | flag-botswana.png
+picture3 | Which country's flag is this? | Namibia | Zimbabwe | Angola | Eswatini | flag-namibia.png
+picture3 | Which country's flag is this? | Ethiopia | Kenya | Oman | Rwanda | flag-ethiopia.png
+picture3 | Which country's flag is this? | Algeria | Spain | Portugal | Malta | flag-algeria.png
+picture3 | Which country's flag is this? | Tunisia | Italy | Algeria | Greece | flag-tunisia.png
+picture3 | Which country's flag is this? | Senegal | Nigeria | Portugal | Spain | flag-senegal.png
+picture3 | Which country's flag is this? | Cameroon | Uganda | Nigeria | Kenya | flag-cameroon.png
+picture3 | Which country's flag is this? | Rwanda | Mozambique | Zimbabwe | Ethiopia | flag-rwanda.png
+picture3 | Which country's flag is this? | Madagascar | Botswana | Zambia | Zimbabwe | flag-madagascar.png
+picture3 | Which country's flag is this? | Seychelles | Rwanda | Maldives | Madagascar | flag-seychelles.png
+picture3 | Which country's flag is this? | Mauritius | Zimbabwe | Mozambique | Seychelles | flag-mauritius.png
+picture3 | Which country's flag is this? | Papua New Guinea | Fiji | Philippines | Singapore | flag-papua-new-guinea.png
+picture3 | Which country's flag is this? | Fiji | Papua New Guinea | New Zealand | Australia | flag-fiji.png
+picture3 | Which country's flag is this? | Trinidad and Tobago | Costa Rica | Guyana | Barbados | flag-trinidad-and-tobago.png
+picture3 | Which country's flag is this? | Bahamas | Belize | Costa Rica | Panama | flag-bahamas.png
+picture3 | Which country's flag is this? | Belize | Panama | Cuba | Jamaica | flag-belize.png
+picture2 | Which country's flag is this? | Panama | Cuba | Venezuela | Ecuador | flag-panama.png
+picture2 | Which country's flag is this? | Costa Rica | Ecuador | Jamaica | Colombia | flag-costa-rica.png
+picture3 | Which country's flag is this? | Guatemala | Costa Rica | Panama | Mexico | flag-guatemala.png
+picture3 | Which country's flag is this? | Bolivia | Brazil | Venezuela | Paraguay | flag-bolivia.png
+picture3 | Which country's flag is this? | Paraguay | Guyana | Argentina | Brazil | flag-paraguay.png
+picture2 | Which country's flag is this? | Venezuela | Costa Rica | Trinidad and Tobago | Guyana | flag-venezuela.png
+picture3 | Which country's flag is this? | Ecuador | Venezuela | Colombia | Guyana | flag-ecuador.png
+picture3 | Which country's flag is this? | Suriname | Trinidad and Tobago | Colombia | Venezuela | flag-suriname.png
+picture3 | Which country's flag is this? | Guyana | Suriname | Panama | Barbados | flag-guyana.png
+picture3 | Which country's flag is this? | Estonia | Latvia | Poland | Romania | flag-estonia.png
+picture3 | Which country's flag is this? | Latvia | Finland | Romania | Lithuania | flag-latvia.png
+picture3 | Which country's flag is this? | Lithuania | Poland | Latvia | Hungary | flag-lithuania.png
+picture3 | Which country's flag is this? | Slovakia | Croatia | Hungary | Czechia | flag-slovakia.png
+picture3 | Which country's flag is this? | Slovenia | Austria | Slovakia | Croatia | flag-slovenia.png
+picture3 | Which country's flag is this? | Bulgaria | Romania | Hungary | Greece | flag-bulgaria.png
+picture3 | Which country's flag is this? | Serbia | Albania | Bulgaria | Slovakia | flag-serbia.png
+picture3 | Which country's flag is this? | Albania | Bulgaria | Hungary | Serbia | flag-albania.png
+picture3 | Which country's flag is this? | Cyprus | Bulgaria | Jordan | Greece | flag-cyprus.png
+picture3 | Which country's flag is this? | Malta | Albania | North Macedonia | Croatia | flag-malta.png
+picture3 | Which country's flag is this? | Georgia | Turkmenistan | Azerbaijan | Lebanon | flag-georgia.png
+picture3 | Which country's flag is this? | Armenia | Turkmenistan | Kuwait | Azerbaijan | flag-armenia.png
+picture3 | Which country's flag is this? | Azerbaijan | Uzbekistan | Kuwait | Armenia | flag-azerbaijan.png
+picture3 | Which country's flag is this? | Qatar | Jordan | Azerbaijan | Oman | flag-qatar.png
+picture2 | Which country's flag is this? | Jordan | Saudi Arabia | Israel | Turkey | flag-jordan.png
+picture3 | Which country's flag is this? | Oman | Ethiopia | Qatar | Pakistan | flag-oman.png
+picture3 | Which country's flag is this? | Kuwait | Israel | Armenia | Qatar | flag-kuwait.png
+picture3 | Which country's flag is this? | Uzbekistan | Georgia | Azerbaijan | Turkmenistan | flag-uzbekistan.png
+picture3 | Which country's flag is this? | Turkmenistan | Turkey | Uzbekistan | Kazakhstan | flag-turkmenistan.png
+picture3 | Which country's flag is this? | Maldives | Singapore | Seychelles | Oman | flag-maldives.png
+picture3 | Which country's flag is this? | Eswatini | Namibia | South Africa | Botswana | flag-eswatini.png
+picture3 | Which country's flag is this? | Lesotho | Zambia | Eswatini | Botswana | flag-lesotho.png
+picture3 | Which country's flag is this? | North Macedonia | Greece | Bulgaria | Hungary | flag-north-macedonia.png
+picture1 | Which country has this shape? | Italy | Peru | Cuba | Vietnam | shape-italy.png
+picture1 | Which country has this shape? | Australia | Japan | Denmark | Ireland | shape-australia.png
+picture1 | Which country has this shape? | United Kingdom | Spain | Ireland | Afghanistan | shape-united-kingdom.png
+picture1 | Which country has this shape? | India | New Zealand | Brazil | Japan | shape-india.png
+picture1 | Which country has this shape? | Japan | Sri Lanka | Australia | Malawi | shape-japan.png
+picture1 | Which country has this shape? | Chile | Denmark | United Kingdom | Iceland | shape-chile.png
+picture1 | Which country has this shape? | United States | France | Mexico | Brazil | shape-united-states.png
+picture2 | Which country has this shape? | France | Thailand | Greece | Malawi | shape-france.png
+picture2 | Which country has this shape? | Spain | Egypt | Austria | Denmark | shape-spain.png
+picture2 | Which country has this shape? | Norway | Austria | Poland | Turkey | shape-norway.png
+picture2 | Which country has this shape? | New Zealand | Croatia | Brazil | Vietnam | shape-new-zealand.png
+picture2 | Which country has this shape? | South Africa | Germany | Brazil | Ireland | shape-south-africa.png
+picture2 | Which country has this shape? | Brazil | Papua New Guinea | Nepal | Denmark | shape-brazil.png
+picture2 | Which country has this shape? | Mexico | Madagascar | Finland | Germany | shape-mexico.png
+picture2 | Which country has this shape? | Greece | Portugal | Senegal | Nepal | shape-greece.png
+picture2 | Which country has this shape? | Turkey | Chile | Denmark | Greece | shape-turkey.png
+picture2 | Which country has this shape? | Egypt | Germany | India | Mexico | shape-egypt.png
+picture2 | Which country has this shape? | Madagascar | Spain | China | Peru | shape-madagascar.png
+picture2 | Which country has this shape? | Vietnam | Peru | Madagascar | India | shape-vietnam.png
+picture2 | Which country has this shape? | Cuba | Senegal | Turkey | Italy | shape-cuba.png
+picture2 | Which country has this shape? | Ireland | Denmark | Argentina | Croatia | shape-ireland.png
+picture2 | Which country has this shape? | Iceland | Turkey | Sweden | Austria | shape-iceland.png
+picture2 | Which country has this shape? | Portugal | New Zealand | Sweden | Ireland | shape-portugal.png
+picture2 | Which country has this shape? | Thailand | Norway | Egypt | Peru | shape-thailand.png
+picture2 | Which country has this shape? | Argentina | Spain | Papua New Guinea | Romania | shape-argentina.png
+picture2 | Which country has this shape? | China | Madagascar | Peru | Mozambique | shape-china.png
+picture2 | Which country has this shape? | Germany | India | Norway | Panama | shape-germany.png
+picture2 | Which country has this shape? | Sweden | South Africa | Italy | Mexico | shape-sweden.png
+picture2 | Which country has this shape? | Philippines | Norway | Spain | Chile | shape-philippines.png
+picture3 | Which country has this shape? | Croatia | Portugal | Madagascar | Romania | shape-croatia.png
+picture3 | Which country has this shape? | Sri Lanka | Peru | United States | Denmark | shape-sri-lanka.png
+picture2 | Which country has this shape? | Denmark | Croatia | Chile | Malawi | shape-denmark.png
+picture2 | Which country has this shape? | Finland | Mozambique | Poland | Cuba | shape-finland.png
+picture2 | Which country has this shape? | Poland | Australia | Brazil | Germany | shape-poland.png
+picture3 | Which country has this shape? | Peru | Brazil | Gambia | Chile | shape-peru.png
+picture3 | Which country has this shape? | Mozambique | Philippines | Mexico | United Kingdom | shape-mozambique.png
+picture3 | Which country has this shape? | Nepal | Peru | Germany | Poland | shape-nepal.png
+picture2 | Which country has this shape? | Panama | Denmark | New Zealand | Cuba | shape-panama.png
+picture3 | Which country has this shape? | Malawi | Ireland | Cuba | China | shape-malawi.png
+picture3 | Which country has this shape? | Austria | Japan | Mozambique | Cuba | shape-austria.png
+picture3 | Which country has this shape? | Romania | Croatia | Senegal | Japan | shape-romania.png
+picture3 | Which country has this shape? | Papua New Guinea | Thailand | Japan | Gambia | shape-papua-new-guinea.png
+picture3 | Which country has this shape? | Afghanistan | Spain | United States | Senegal | shape-afghanistan.png
+picture3 | Which country has this shape? | Senegal | China | Gambia | Croatia | shape-senegal.png
+picture3 | Which country has this shape? | Gambia | France | Papua New Guinea | Philippines | shape-gambia.png
+picture1 | Which country is lit up? | Canada | United States | Guatemala | Cuba | map-canada.png
+picture1 | Which country is lit up? | Brazil | Paraguay | Suriname | Guyana | map-brazil.png
+picture1 | Which country is lit up? | Egypt | Israel | Sudan | Saudi Arabia | map-egypt.png
+picture1 | Which country is lit up? | Spain | Ireland | Switzerland | France | map-spain.png
+picture1 | Which country is lit up? | Australia | New Zealand | Indonesia | Fiji | map-australia.png
+picture1 | Which country is lit up? | India | Sri Lanka | Myanmar | Pakistan | map-india.png
+picture1 | Which country is lit up? | Italy | Albania | Austria | Czechia | map-italy.png
+picture2 | Which country is lit up? | Mongolia | Myanmar | Laos | Bhutan | map-mongolia.png
+picture2 | Which country is lit up? | Peru | Venezuela | Ecuador | Bolivia | map-peru.png
+picture2 | Which country is lit up? | Libya | Malta | Greece | Algeria | map-libya.png
+picture2 | Which country is lit up? | Poland | Belarus | Slovakia | Czechia | map-poland.png
+picture2 | Which country is lit up? | Iran | Turkmenistan | Jordan | Oman | map-iran.png
+picture2 | Which country is lit up? | Kenya | Ethiopia | Mozambique | Tanzania | map-kenya.png
+picture2 | Which country is lit up? | Turkey | Armenia | Greece | Lebanon | map-turkey.png
+picture2 | Which country is lit up? | Saudi Arabia | Qatar | Kuwait | Jordan | map-saudi-arabia.png
+picture2 | Which country is lit up? | Argentina | Chile | Uruguay | Brazil | map-argentina.png
+picture2 | Which country is lit up? | Finland | Latvia | Poland | Norway | map-finland.png
+picture2 | Which country is lit up? | Algeria | Morocco | Mali | Niger | map-algeria.png
+picture2 | Which country is lit up? | Vietnam | Singapore | Laos | Malaysia | map-vietnam.png
+picture2 | Which country is lit up? | Cuba | Jamaica | Bahamas | Guatemala | map-cuba.png
+picture2 | Which country is lit up? | Portugal | Spain | France | Tunisia | map-portugal.png
+picture2 | Which country is lit up? | Austria | Italy | Slovenia | Croatia | map-austria.png
+picture2 | Which country is lit up? | Colombia | Costa Rica | Guyana | Suriname | map-colombia.png
+picture2 | Which country is lit up? | Nigeria | Ghana | Senegal | Algeria | map-nigeria.png
+picture2 | Which country is lit up? | Kazakhstan | Iran | Turkmenistan | Azerbaijan | map-kazakhstan.png
+picture2 | Which country is lit up? | Indonesia | Philippines | Cambodia | Laos | map-indonesia.png
+picture2 | Which country is lit up? | Greece | Romania | North Macedonia | Serbia | map-greece.png
+picture2 | Which country is lit up? | Ireland | France | Spain | Belgium | map-ireland.png
+picture2 | Which country is lit up? | Switzerland | Netherlands | Austria | Italy | map-switzerland.png
+picture3 | Which country is lit up? | Bolivia | Uruguay | Paraguay | Peru | map-bolivia.png
+picture3 | Which country is lit up? | Paraguay | Brazil | Uruguay | Guyana | map-paraguay.png
+picture3 | Which country is lit up? | Chad | Libya | Mali | Nigeria | map-chad.png
+picture3 | Which country is lit up? | Zambia | Zimbabwe | Tanzania | Botswana | map-zambia.png
+picture3 | Which country is lit up? | Laos | Thailand | Bangladesh | Cambodia | map-laos.png
+picture3 | Which country is lit up? | Hungary | Romania | Croatia | Slovakia | map-hungary.png
+picture3 | Which country is lit up? | Bulgaria | Albania | Hungary | North Macedonia | map-bulgaria.png
+picture3 | Which country is lit up? | Belarus | Estonia | Poland | Slovakia | map-belarus.png
+picture3 | Which country is lit up? | Uzbekistan | Georgia | Kazakhstan | Azerbaijan | map-uzbekistan.png
+picture3 | Which country is lit up? | Oman | Kuwait | India | Pakistan | map-oman.png
+picture3 | Which country is lit up? | Yemen | Oman | Ethiopia | Iran | map-yemen.png
+picture3 | Which country is lit up? | Sudan | Uganda | Niger | Egypt | map-sudan.png
+picture3 | Which country is lit up? | Ethiopia | Rwanda | Kenya | Uganda | map-ethiopia.png
+picture3 | Which country is lit up? | Tanzania | Seychelles | Rwanda | Kenya | map-tanzania.png
+picture3 | Which country is lit up? | Namibia | Angola | South Africa | Eswatini | map-namibia.png
+picture3 | Which country is lit up? | Botswana | Eswatini | Zambia | Zimbabwe | map-botswana.png
+picture3 | Which country is lit up? | Madagascar | Zimbabwe | Mauritius | Seychelles | map-madagascar.png
+picture3 | Which country is lit up? | Mali | Senegal | Algeria | Niger | map-mali.png
+picture3 | Which country is lit up? | Cameroon | Niger | Rwanda | Ghana | map-cameroon.png
+picture3 | Which country is lit up? | Ghana | Mali | Niger | Chad | map-ghana.png
+picture3 | Which country is lit up? | Ecuador | Venezuela | Jamaica | Colombia | map-ecuador.png
+picture3 | Which country is lit up? | Uruguay | Brazil | Chile | Paraguay | map-uruguay.png
+picture3 | Which country is lit up? | Honduras | Panama | Belize | Jamaica | map-honduras.png
+picture3 | Which country is lit up? | Nicaragua | Costa Rica | Honduras | Jamaica | map-nicaragua.png
+picture3 | Which country is lit up? | Latvia | Belarus | Romania | Sweden | map-latvia.png
+picture3 | Which country is lit up? | Czechia | Slovenia | Croatia | Slovakia | map-czechia.png
+picture3 | Which country is lit up? | Myanmar | Cambodia | Laos | India | map-myanmar.png
+picture3 | Which country is lit up? | Cambodia | Myanmar | Malaysia | Vietnam | map-cambodia.png
+picture3 | Which country is lit up? | Niger | Cameroon | Nigeria | Tunisia | map-niger.png
+picture1 | Which US state has this shape? | Texas | Georgia | California | Nevada | state-texas.png
+picture1 | Which US state has this shape? | Florida | Illinois | Louisiana | Nevada | state-florida.png
+picture1 | Which US state has this shape? | California | Idaho | Ohio | New York | state-california.png
+picture1 | Which US state has this shape? | Hawaii | New York | Virginia | Florida | state-hawaii.png
+picture1 | Which US state has this shape? | Alaska | Ohio | Kentucky | Maine | state-alaska.png
+picture2 | Which US state has this shape? | Michigan | New York | Utah | Kentucky | state-michigan.png
+picture2 | Which US state has this shape? | Louisiana | California | Michigan | Ohio | state-louisiana.png
+picture3 | Which US state has this shape? | Idaho | Georgia | New York | Utah | state-idaho.png
+picture2 | Which US state has this shape? | Oklahoma | Florida | Illinois | Virginia | state-oklahoma.png
+picture2 | Which US state has this shape? | New York | Nevada | Kentucky | California | state-new-york.png
+picture3 | Which US state has this shape? | Maine | Florida | Nevada | Utah | state-maine.png
+picture3 | Which US state has this shape? | Nevada | New York | Texas | Louisiana | state-nevada.png
+picture3 | Which US state has this shape? | Utah | Michigan | Georgia | Louisiana | state-utah.png
+picture3 | Which US state has this shape? | Minnesota | Texas | Idaho | California | state-minnesota.png
+picture3 | Which US state has this shape? | Maryland | California | New York | Virginia | state-maryland.png
+picture3 | Which US state has this shape? | Massachusetts | Georgia | California | Idaho | state-massachusetts.png
+picture3 | Which US state has this shape? | Virginia | Ohio | Nevada | Michigan | state-virginia.png
+picture3 | Which US state has this shape? | Washington | Florida | Louisiana | Texas | state-washington.png
+picture3 | Which US state has this shape? | Illinois | New York | Idaho | Louisiana | state-illinois.png
+picture3 | Which US state has this shape? | Tennessee | Utah | New York | California | state-tennessee.png
+
+# Myths and Monsters
+picture1 | What creature or character is this? | Dragon | Genie | Wizard | Ghost | dragon.png | mystery
+picture1 | What creature or character is this? | Unicorn | Tengu | Ghost | Genie | unicorn.png | mystery
+picture2 | What creature or character is this? | Troll | Vampire | Elf | Merman | troll.png | mystery
+picture1 | What creature or character is this? | Merman | Unicorn | Fairy | Dragon | merman.png | mystery
+picture1 | What creature or character is this? | Vampire | Ghost | Unicorn | Tengu | vampire.png | mystery
+picture2 | What creature or character is this? | Zombie | Jack-o'-lantern | Oni | Genie | zombie.png | pixels
+picture1 | What creature or character is this? | Ghost | Elf | Jack-o'-lantern | Merman | ghost.png | mystery
+picture2 | What creature or character is this? | Genie | Fairy | Elf | Zombie | genie.png | mystery
+picture1 | What creature or character is this? | Wizard | Alien | Jack-o'-lantern | Vampire | wizard.png | pixels
+picture2 | What creature or character is this? | Fairy | Vampire | Unicorn | Tengu | fairy.png | mystery
+picture2 | What creature or character is this? | Elf | Tengu | Alien | Troll | elf.png | pixels
+picture3 | What creature or character is this? | Oni | Tengu | Kappa | Goblin | oni.png | pixels
+picture3 | What creature or character is this? | Tengu | Oni | Kappa | Troll | tengu.png | pixels
+picture1 | What creature or character is this? | Alien | Jack-o'-lantern | Ghost | Troll | alien.png | pixels
+picture1 | What creature or character is this? | Jack-o'-lantern | Zombie | Wizard | Oni | jack-o-lantern.png | pixels
+
+# Logged In
+picture1 | What gadget is this? | Printer | MiniDisc | DVD | Keyboard | printer.png | pixels
+picture1 | What gadget is this? | Floppy disk | DVD | Battery | Keyboard | floppy-disk.png | pixels
+picture1 | What gadget is this? | Mouse | Plug | Watch | Battery | mouse.png | pixels
+picture1 | What gadget is this? | Battery | Floppy disk | DVD | MiniDisc | battery.png | pixels
+picture1 | What gadget is this? | Plug | Camera | Robot | Floppy disk | plug.png | mystery
+picture1 | What gadget is this? | Camera | Printer | MiniDisc | Phone | camera.png | pixels
+picture3 | What gadget is this? | MiniDisc | Laptop | Printer | Battery | minidisc.png | pixels
+picture1 | What gadget is this? | Keyboard | Plug | Phone | Abacus | keyboard-2.png | pixels
+picture1 | What gadget is this? | Robot | Camera | Battery | Phone | robot.png | mystery
+picture1 | What gadget is this? | Headphones | MiniDisc | Laptop | Mouse | headphones.png | mystery
+picture1 | What gadget is this? | Laptop | Robot | Floppy disk | MiniDisc | laptop.png | mystery
+picture1 | What gadget is this? | Phone | Robot | Keyboard | Laptop | phone.png | pixels
+picture1 | What gadget is this? | Watch | Battery | Phone | Floppy disk | watch.png | mystery
+picture2 | What gadget is this? | DVD | Watch | MiniDisc | Headphones | dvd.png | pixels
+picture2 | What gadget is this? | Abacus | Printer | Floppy disk | Headphones | abacus.png | mystery
+
+# Level Up
+picture1 | What is this? | Game controller | Remote control | TV aerial | Phone dock | game-controller.png | mystery
+picture1 | What is this? | Joystick | Gearstick | Microphone | Doorbell | joystick.png | mystery
+picture1 | What is this? | Space Invader | Creeper | Ghost | Metroid | space-invader.png | mystery
+picture1 | What is this? | Jigsaw piece | Tetris block | Lego brick | Game cartridge | jigsaw-piece.png | mystery
+picture1 | Which video game is this? | Angry Birds | Flappy Bird | Duck Hunt | Chicken Run | title-angry-birds.png
+picture1 | Which video game is this? | Minecraft | Terraria | Roblox | Tetris | title-minecraft.png
+picture1 | Which video game is this? | Candy Crush | Sugar Smash | Bejeweled | Cookie Clicker | title-candy-crush.png
+picture1 | Which video game is this? | Fruit Ninja | Cooking Mama | Shinobi | Overcooked | title-fruit-ninja.png
+picture1 | Which video game is this? | Frogger | Crossy Road | Croc | Battletoads | title-frogger.png
+picture1 | Which video game is this? | Plants vs. Zombies | Resident Evil | Stardew Valley | Pikmin | title-plants-vs-zombies.png
+picture2 | Which video game is this? | Donkey Kong | Rampage | Ape Escape | Crash Bandicoot | title-donkey-kong.png
+picture2 | Which video game is this? | Super Mario Bros. | Pikmin | Fable | Toad's Treasure Tracker | title-super-mario-bros.png
+picture1 | Which video game is this? | Duck Hunt | Angry Birds | Goose Game | Splatoon | title-duck-hunt.png
+picture2 | Which video game is this? | Rocket League | FIFA | Mario Kart | Wipeout | title-rocket-league.png
+picture1 | Which video game is this? | Guitar Hero | Rock Band | Parappa | Donkey Konga | title-guitar-hero.png
+picture2 | Which video game is this? | Animal Crossing | Frogger | Pokemon | Banjo-Kazooie | title-animal-crossing.png
+picture1 | Which video game is this? | Sonic the Hedgehog | Crash Bandicoot | Rayman | Ratchet & Clank | title-sonic-the-hedgehog.png
+picture2 | Which video game is this? | Overcooked | Cooking Mama | Diner Dash | Burnout | title-overcooked.png
+picture2 | Which video game is this? | Untitled Goose Game | Duck Hunt | Goat Simulator | Chicken Horse | title-untitled-goose-game.png
+picture2 | Which video game is this? | Tomb Raider | Resident Evil | Luigi's Mansion | Alan Wake | title-tomb-raider.png
+
+# Stage and Page
+picture1 | What is this? | Theatre masks | Carnival masks | Puppets | Face paint | theatre-masks.png | pixels
+picture1 | What is this? | Artist's palette | Tambourine | Dinner plate | Fan | artist-s-palette.png | mystery
+picture1 | What is this? | Ballet shoes | Clogs | Slippers | Tap shoes | ballet-shoes.png | mystery
+picture2 | What is this? | Feather | Leaf | Paintbrush | Fern | feather.png | mystery
+picture2 | What is this? | Paintbrush | Pencil | Chisel | Make-up brush | paintbrush.png | mystery
+picture1 | What is this? | Books | Bricks | Records | Boxes | books.png | pixels
+picture2 | What is this? | Ball of wool | Cricket ball | Candyfloss | Onion | ball-of-wool.png | pixels
+picture1 | What is this? | Circus tent | Castle | Beach hut | Umbrella | circus-tent.png | mystery
+picture1 | Which book is this? | Moby-Dick | Treasure Island | Jaws | The Old Man and the Sea | title-moby-dick.png
+picture1 | Which book is this? | Charlotte's Web | Animal Farm | Babe | Black Beauty | title-charlotte-s-web.png
+picture1 | Which book is this? | Alice in Wonderland | Peter Rabbit | Watership Down | The Time Machine | title-alice-in-wonderland.png
+picture1 | Which book is this? | Treasure Island | Robinson Crusoe | Lord of the Flies | Kidnapped | title-treasure-island.png
+picture1 | Which book is this? | Winnie-the-Pooh | Paddington | Goldilocks | The Jungle Book | title-winnie-the-pooh.png
+picture1 | Which book is this? | The Cat in the Hat | Puss in Boots | Fantastic Mr Fox | Old Possum's Cats | title-the-cat-in-the-hat.png
+picture2 | Which book is this? | James and the Giant Peach | Oliver Twist | Matilda | The Secret Garden | title-james-and-the-giant-peach.png
+picture1 | Which book is this? | Dracula | Frankenstein | Macbeth | Twilight | title-dracula.png
+picture1 | Which book is this? | Harry Potter | The Hobbit | Percy Jackson | The Worst Witch | title-harry-potter.png
+picture2 | Which book is this? | Green Eggs and Ham | Horton Hears a Who | Fox in Socks | The Lorax | title-green-eggs-and-ham.png
+picture2 | Which book is this? | The Lion the Witch and the Wardrobe | The Wizard of Oz | Wicked | The Lion King | title-the-lion-the-witch-and-the-w.png
+picture2 | Which book is this? | The Princess and the Pea | Sleeping Beauty | The Frog Prince | Rapunzel | title-the-princess-and-the-pea.png
+picture2 | Which book is this? | Romeo and Juliet | Hamlet | Othello | Pride and Prejudice | title-romeo-and-juliet.png
+picture1 | Which book is this? | The Three Little Pigs | Animal Farm | Peter and the Wolf | Babe | title-the-three-little-pigs.png
+picture1 | Which book is this? | The Very Hungry Caterpillar | James and the Giant Peach | The Gruffalo | Room on the Broom | title-the-very-hungry-caterpillar.png
+picture2 | Which book is this? | Jack and the Beanstalk | The Secret Garden | Hansel and Gretel | Tom Thumb | title-jack-and-the-beanstalk.png
+
+# Reel Talk
+picture1 | What is this? | Clapperboard | Whiteboard | Suitcase | Toolbox | clapperboard.png | mystery
+picture1 | What is this? | Film camera | Projector | Telescope | Radio | film-camera.png | mystery
+picture1 | What is this? | Television | Microwave | Computer | Oven | television.png | pixels
+picture2 | What is this? | Ticket | Envelope | Banknote | Bookmark | ticket.png | pixels
+picture1 | Which film is this? | The Lion King | Madagascar | Zootopia | The Jungle Book | title-the-lion-king.png
+picture1 | Which film is this? | Spider-Man | Ant-Man | Charlotte's Web | Arachnophobia | title-spider-man.png
+picture1 | Which film is this? | Batman | Dracula | Birdman | Superman | title-batman.png
+picture1 | Which film is this? | Star Wars | Star Trek | Gladiator | A Star Is Born | title-star-wars.png
+picture1 | Which film is this? | Finding Nemo | The Little Mermaid | Jaws | Shark Tale | title-finding-nemo.png
+picture1 | Which film is this? | Up | Home Alone | It | The Wizard of Oz | title-up.png
+picture1 | Which film is this? | Titanic | Frozen | Life of Pi | Poseidon | title-titanic.png
+picture1 | Which film is this? | Kung Fu Panda | The Karate Kid | Turning Red | Ip Man | title-kung-fu-panda.png
+picture1 | Which film is this? | Jurassic Park | Godzilla | Ice Age | King Kong | title-jurassic-park.png
+picture1 | Which film is this? | Ratatouille | Stuart Little | Flushed Away | Chef | title-ratatouille.png
+picture1 | Which film is this? | Jaws | The Meg | Finding Dory | Free Willy | title-jaws.png
+picture2 | Which film is this? | Charlie and the Chocolate Factory | Chocolat | Modern Times | Matilda | title-charlie-and-the-chocolate-fa.png
+picture2 | Which film is this? | Aladdin | Tarzan | The Jungle Book | Jumanji | title-aladdin.png
+picture2 | Which film is this? | Snow White | Tangled | Cinderella | Brave | title-snow-white.png
+picture2 | Which film is this? | The Wizard of Oz | Twister | Annie | Beethoven | title-the-wizard-of-oz.png
+picture2 | Which film is this? | Happy Feet | Mr. Popper's Penguins | Footloose | Madagascar | title-happy-feet.png
+picture2 | Which film is this? | Toy Story | Ted | Cowboys and Aliens | Lightyear | title-toy-story.png
+picture1 | Which film is this? | Frozen | Snow Dogs | Brave | Moana | title-frozen.png
+picture2 | Which film is this? | Rocky | Cliffhanger | The Rock | Creed | title-rocky.png
+picture2 | Which film is this? | Back to the Future | Fast & Furious | Speed | Tenet | title-back-to-the-future.png
+picture2 | Which film is this? | The Devil Wears Prada | Hellboy | Kinky Boots | Cruella | title-the-devil-wears-prada.png
+picture2 | Which film is this? | E.T. | Contact | Home Alone | Arrival | title-e-t.png
+picture2 | Which film is this? | Ghostbusters | Casper | Beetlejuice | Scream | title-ghostbusters.png
+picture2 | Which film is this? | Babe | Charlotte's Web | Shaun the Sheep | Chicken Run | title-babe.png
+picture2 | Which film is this? | Chicken Run | Hop | Rio | Babe | title-chicken-run.png
+picture1 | Which film is this? | Bee Movie | A Bug's Life | Antz | The Secret Life of Bees | title-bee-movie.png
+picture2 | Which film is this? | Sharknado | Jaws | Twister | Deep Blue Sea | title-sharknado.png
+picture2 | Which film is this? | Mary Poppins | Matilda | Singin' in the Rain | Hairspray | title-mary-poppins.png
+
+# Word Nerds
+picture1 | Which word do these make together? | Butterfly | Housefly | Buttercup | Dragonfly | word-butterfly.png
+picture1 | Which word do these make together? | Sunflower | Wallflower | Sunrise | Daisy | word-sunflower.png
+picture1 | Which word do these make together? | Starfish | Swordfish | Stardust | Goldfish | word-starfish.png
+picture1 | Which word do these make together? | Cowboy | Cowbell | Shepherd | Milkman | word-cowboy.png
+picture2 | Which word do these make together? | Honeymoon | Moonlight | Honeycomb | Beeswax | word-honeymoon.png
+picture1 | Which word do these make together? | Football | Footstep | Handball | Baseball | word-football.png
+picture2 | Which word do these make together? | Firefly | Fireball | Fruit fly | Hothouse | word-firefly.png
+picture2 | Which word do these make together? | Keyboard | Keyhole | Skateboard | Lockdown | word-keyboard.png
+picture1 | Which word do these make together? | Snowman | Iceman | Snowball | Snowflake | word-snowman.png
+picture1 | Which word do these make together? | Earring | Eardrum | Earwig | Earphone | word-earring.png
+picture1 | Which word do these make together? | Cupcake | Teacake | Cheesecake | Mugshot | word-cupcake.png
+picture1 | Which word do these make together? | Handbag | Handshake | Sandbag | Handstand | word-handbag.png
+picture2 | Which word do these make together? | Bookworm | Bookmark | Earthworm | Bookshelf | word-bookworm.png
+picture2 | Which word do these make together? | Eyeball | Eyelid | Eyebrow | Football | word-eyeball.png
+picture1 | Which word do these make together? | Horseshoe | Ponytail | Horseplay | Snowshoe | word-horseshoe.png
+picture1 | Which word do these make together? | Raincoat | Rainbow | Overcoat | Umbrella | word-raincoat.png
+picture1 | Which word do these make together? | Dragonfly | Snapdragon | Firefly | Horsefly | word-dragonfly.png
+picture1 | Which word do these make together? | Catfish | Kittiwake | Catwalk | Dogfish | word-catfish.png
+picture2 | Which word do these make together? | Rainbow | Raindrop | Crossbow | Rainfall | word-rainbow.png
+picture2 | Which word do these make together? | Toothbrush | Hairbrush | Toothpick | Paintbrush | word-toothbrush.png
+picture2 | Which word do these make together? | Ladybird | Lovebird | Blackbird | Housewife | word-ladybird.png
+picture2 | Which word do these make together? | Fireman | Fireplace | Hotshot | Snowman | word-fireman.png
+picture2 | Which word do these make together? | Moonlight | Sunlight | Nightshift | Moonwalk | word-moonlight.png
+picture1 | Which word do these make together? | Doorbell | Doorstep | Bluebell | Doorknob | word-doorbell.png
+picture2 | Which word do these make together? | Bedbug | Bedrock | Ladybug | Bedroom | word-bedbug.png
+picture1 | Which word do these make together? | Treehouse | Greenhouse | Lighthouse | Birdhouse | word-treehouse.png
+picture2 | Which word do these make together? | Goldfish | Goldmine | Starfish | Kingfisher | word-goldfish.png
+picture2 | Which word do these make together? | Kingfisher | Kingdom | Catfish | Crowbar | word-kingfisher.png
+picture2 | Which word do these make together? | Jellybean | Runner bean | Jellyfish | Seabed | word-jellybean.png
+picture2 | Which word do these make together? | Pancake | Hotpot | Eggcup | Cupcake | word-pancake.png
+picture2 | Which word do these make together? | Lipstick | Chopstick | Toothpick | Kiss | word-lipstick.png
+picture2 | Which word do these make together? | Eggplant | Eggshell | Houseplant | Hatchling | word-eggplant.png
+picture2 | Which word do these make together? | Carpet | Carpark | Hot dog | Cargo | word-carpet.png
+picture2 | Which word do these make together? | Bulldog | Oxford | Sheepdog | Cowherd | word-bulldog.png
+picture2 | Which word do these make together? | Sandcastle | Sandpaper | Desert | Newcastle | word-sandcastle.png
+picture2 | Which word do these make together? | Buttercup | Butterfly | Teacup | Buttermilk | word-buttercup.png
+
+# True North
+picture1 | Which province or territory is lit up? | Ontario | Alberta | Northwest Territories | Nunavut | prov-map-ontario.png
+picture2 | Which province or territory has this shape? | Ontario | Manitoba | Northwest Territories | New Brunswick | prov-shape-ontario.png
+picture1 | Which province or territory is lit up? | Quebec | Yukon | Nunavut | Ontario | prov-map-quebec.png
+picture2 | Which province or territory has this shape? | Quebec | Alberta | Saskatchewan | New Brunswick | prov-shape-quebec.png
+picture1 | Which province or territory is lit up? | British Columbia | Newfoundland and Labrador | Ontario | Alberta | prov-map-british-columbia.png
+picture2 | Which province or territory has this shape? | British Columbia | Prince Edward Island | New Brunswick | Quebec | prov-shape-british-columbia.png
+picture1 | Which province or territory is lit up? | Alberta | Yukon | New Brunswick | British Columbia | prov-map-alberta.png
+picture2 | Which province or territory has this shape? | Alberta | Nova Scotia | Prince Edward Island | British Columbia | prov-shape-alberta.png
+picture2 | Which province or territory is lit up? | Saskatchewan | Manitoba | Alberta | Yukon | prov-map-saskatchewan.png
+picture2 | Which province or territory has this shape? | Saskatchewan | Nova Scotia | Ontario | Northwest Territories | prov-shape-saskatchewan.png
+picture2 | Which province or territory is lit up? | Manitoba | Nunavut | Northwest Territories | British Columbia | prov-map-manitoba.png
+picture2 | Which province or territory has this shape? | Manitoba | New Brunswick | Newfoundland and Labrador | Yukon | prov-shape-manitoba.png
+picture2 | Which province or territory is lit up? | Nova Scotia | Quebec | Newfoundland and Labrador | Manitoba | prov-map-nova-scotia.png
+picture2 | Which province or territory has this shape? | Nova Scotia | New Brunswick | Yukon | Northwest Territories | prov-shape-nova-scotia.png
+picture2 | Which province or territory is lit up? | New Brunswick | Nova Scotia | Saskatchewan | Newfoundland and Labrador | prov-map-new-brunswick.png
+picture3 | Which province or territory has this shape? | New Brunswick | Newfoundland and Labrador | Nova Scotia | Northwest Territories | prov-shape-new-brunswick.png
+picture2 | Which province or territory is lit up? | Newfoundland and Labrador | Quebec | Yukon | Nunavut | prov-map-newfoundland-and-labrador.png
+picture2 | Which province or territory has this shape? | Newfoundland and Labrador | Prince Edward Island | Manitoba | Nunavut | prov-shape-newfoundland-and-labrador.png
+picture2 | Which province or territory is lit up? | Prince Edward Island | Newfoundland and Labrador | Nova Scotia | Northwest Territories | prov-map-prince-edward-island.png
+picture3 | Which province or territory has this shape? | Prince Edward Island | Ontario | Manitoba | Nunavut | prov-shape-prince-edward-island.png
+picture2 | Which province or territory is lit up? | Yukon | Saskatchewan | Prince Edward Island | Nova Scotia | prov-map-yukon.png
+picture2 | Which province or territory has this shape? | Yukon | Nunavut | Nova Scotia | Prince Edward Island | prov-shape-yukon.png
+picture2 | Which province or territory is lit up? | Northwest Territories | Manitoba | Saskatchewan | Prince Edward Island | prov-map-northwest-territories.png
+picture2 | Which province or territory has this shape? | Northwest Territories | Quebec | Alberta | Nunavut | prov-shape-northwest-territories.png
+picture2 | Which province or territory is lit up? | Nunavut | New Brunswick | Alberta | Newfoundland and Labrador | prov-map-nunavut.png
+picture2 | Which province or territory has this shape? | Nunavut | Nova Scotia | Ontario | New Brunswick | prov-shape-nunavut.png

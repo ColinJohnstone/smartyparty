@@ -1,0 +1,12 @@
+# The LOVE player sits next to main.lua on the Switch, but it is not part of the game
+*.nro
+
+# Written by the game if something breaks
+problem.txt
+know-it-alps-saves.txt
+
+__pycache__/
+.DS_Store
+Thumbs.db
+*.love
+*.zip

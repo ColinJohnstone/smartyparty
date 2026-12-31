@@ -1,0 +1,3 @@
+The host's lines were made with Kokoro, an open speech model released under the Apache 2.0
+licence (https://huggingface.co/hexgrad/Kokoro-82M). Max uses the voice am_michael and
+Holly uses af_heart. No real person was recorded for this game.

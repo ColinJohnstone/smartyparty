@@ -1,0 +1,500 @@
+name: Space, Words, Tech
+
+# On the Move
+1 | How many wheels does a tricycle have? | Three | Two | Four | Six
+1 | What do you call the driver of an aeroplane? | Pilot | Captain Hook | Conductor | Chauffeur
+1 | Which vehicle runs on rails? | Train | Bus | Ferry | Lorry
+1 | What colour means stop on a traffic light? | Red | Green | Amber | Blue
+1 | Which vehicle travels underwater? | Submarine | Hovercraft | Glider | Tram
+1 | What do you pedal? | Bicycle | Motorbike | Scooter taxi | Canoe
+1 | Which part of a car do you turn to steer? | Wheel | Gearstick | Clutch | Bonnet
+1 | Which company makes the Mustang? | Ford | Chevrolet | Dodge | Toyota
+1 | What powers a sailing boat? | Wind | Steam | Petrol | Coal
+1 | What do cyclists wear to protect their heads? | Helmet | Bonnet | Visor | Hood
+2 | Which country is the carmaker Volvo from? | Sweden | Germany | Norway | Denmark
+2 | Which company makes the 911 sports car? | Porsche | Ferrari | Lamborghini | Jaguar
+2 | Which Italian carmaker has a prancing horse badge? | Ferrari | Lamborghini | Maserati | Fiat
+2 | Which Italian carmaker has a raging bull badge? | Lamborghini | Ferrari | Alfa Romeo | Pagani
+2 | Which motorcycle maker is based in Milwaukee? | Harley-Davidson | Indian | Buell | Victory
+2 | Ducati motorcycles come from which country? | Italy | Spain | Austria | Japan
+2 | Which supersonic airliner flew from 1976 to 2003? | Concorde | Comet | Boeing 747 | Tupolev Tu-154
+2 | Which tunnel links England and France? | Channel Tunnel | Severn Tunnel | Mont Blanc Tunnel | Gotthard Tunnel
+2 | What are Japan's high-speed trains called? | Shinkansen | Maglev | TGV | Eurostar
+2 | Which car did Ford build on a moving assembly line from 1913? | Model T | Model A | Edsel | Thunderbird
+2 | What does the "E" in E-bike stand for? | Electric | Energy | Eco | Engine
+2 | Which side of the road do people drive on in Australia? | Left | Right | Either | The middle lane
+2 | Which carmaker makes the Corolla? | Toyota | Honda | Nissan | Mazda
+2 | Which city's underground railway is called the Tube? | London | Paris | New York | Berlin
+2 | Which motorcycle maker makes the Ninja? | Kawasaki | Suzuki | Yamaha | Honda
+2 | What part of a bicycle moves the chain between gears? | Derailleur | Crank | Headset | Stem
+2 | What do you call the left side of a ship when facing forward? | Port | Starboard | Stern | Bow
+2 | Which airline's name comes from Queensland and Northern Territory Aerial Services? | Qantas | Quasar | Ansett | Jetstar
+3 | In which year did the first Ford Model T go on sale? | 1908 | 1896 | 1921 | 1914
+1 | Who built the Benz Patent-Motorwagen, often called the first car? | Karl Benz | Gottlieb Daimler | Rudolf Diesel | Henry Ford
+2 | Which British motorcycle maker made the Bonneville? | Triumph | Norton | BSA | Royal Enfield
+2 | Which carmaker's logo of four rings stands for four merged companies? | Audi | BMW | Opel | Saab
+2 | What does BMW's first letter stand for? | Bavarian | Berlin | British | Benz
+1 | Which railway links Moscow with Vladivostok? | Trans-Siberian | Orient Express | Golden Eagle | Baikal-Amur
+2 | What is the longest rail tunnel in the world, in the Swiss Alps? | Gotthard Base Tunnel | Simplon Tunnel | Lotschberg Tunnel | Brenner Tunnel
+1 | Which company makes the Dura-Ace and Ultegra bike parts? | Shimano | SRAM | Campagnolo | Microshift
+2 | Which engineer built the Great Western Railway? | Isambard Kingdom Brunel | George Stephenson | Thomas Telford | Richard Trevithick
+2 | What was the name of Stephenson's prize-winning locomotive of 1829? | Rocket | Locomotion | Puffing Billy | Mallard
+3 | Which steam locomotive holds the world speed record? | Mallard | Flying Scotsman | Rocket | Big Boy
+2 | Which aircraft maker is based in Toulouse? | Airbus | Boeing | Embraer | Bombardier
+1 | Which Canadian company built the first snowmobiles sold as Ski-Doos? | Bombardier | Magna | Canadair | Arctic Cat
+2 | What is a motorcycle's "pillion"? | Passenger seat | Kickstand | Fuel tank | Front fork
+1 | What does ABS stand for on a car? | Anti-lock braking system | Air balance sensor | Automatic boost supply | Active body steering
+1 | Which carmaker produced the Beetle? | Volkswagen | Citroen | Renault | Trabant
+2 | Which French carmaker made the 2CV? | Citroen | Renault | Peugeot | Simca
+3 | Which bridge is the world's longest, at about 164 kilometres? | Danyang-Kunshan Grand Bridge | Hong Kong-Zhuhai-Macau | Akashi Kaikyo Bridge | Lake Pontchartrain Causeway
+2 | Which ocean liner was sunk by a U-boat in 1915? | Lusitania | Britannic | Olympic | Andrea Doria
+1 | Who made the first solo nonstop flight across the Atlantic? | Charles Lindbergh | Amelia Earhart | Alcock and Brown | Louis Bleriot
+3 | Who first flew across the English Channel in an aeroplane? | Louis Bleriot | Wilbur Wright | Santos-Dumont | Hubert Latham
+list | Which of these are motorcycle makers? | Ducati, Kawasaki, Triumph, KTM, Moto Guzzi, Aprilia, Royal Enfield, Indian | Seat, Saab, Skoda, Lotus, Bentley, Lada
+list | Which of these are Japanese carmakers? | Toyota, Honda, Mazda, Subaru, Nissan, Suzuki, Mitsubishi, Daihatsu | Hyundai, Kia, Volvo, Skoda, Geely, Seat
+list | Which of these are parts of a bicycle? | Saddle, Crank, Derailleur, Spoke, Pedal, Handlebar, Chainring, Bottom bracket | Carburettor, Radiator, Piston, Clutch, Alternator
+list | Which of these are aircraft? | Boeing 747, Airbus A380, Cessna 172, Concorde, Spitfire, Learjet, Avro Arrow, Twin Otter | Cutty Sark, Bugatti Veyron, Vespa, Eurostar, Zamboni
+list | Which of these are types of boat? | Canoe, Kayak, Catamaran, Schooner, Yacht, Punt, Gondola, Trawler | Tandem, Rickshaw, Sulky, Bobsleigh, Zeppelin
+list | Which of these cities have an underground or metro? | Paris, Tokyo, Madrid, Montreal, Moscow, Seoul, Lisbon, Budapest | Edinburgh, Halifax, Reykjavik, Dublin, Wellington
+list | Which of these are German carmakers? | BMW, Audi, Porsche, Volkswagen, Opel, Mercedes-Benz, Smart | Renault, Lancia, Volvo, Rover, Peugeot, Fiat
+number | In what year did Harley-Davidson start? | 1903 | 1880 | 1930 | 
+number | In what year did Ducati start as a company? | 1926 | 1900 | 1955 | 
+number | In what year did the Channel Tunnel open? | 1994 | 1980 | 2005 | 
+number | How many engines does a Boeing 747 have? | 4 | 1 | 8 | engines
+number | How fast did the steam engine Mallard go in its record run, in miles per hour? | 126 | 70 | 200 | mph
+number | How long is the Channel Tunnel, roughly, in kilometres? | 50 | 20 | 90 | km
+number | How long is the Gotthard Base Tunnel, in kilometres? | 57 | 25 | 100 | km
+number | How many litres are in a US gallon, to one decimal? | 3.8 | 1 | 9 | litres
+number | In what year did the Boeing 747 first carry passengers? | 1970 | 1955 | 1985 | 
+number | How long was the Wright brothers' first flight, in seconds? | 12 | 2 | 60 | seconds
+dash | A Vespa is a... | Scooter | Train
+dash | Which has a clutch pedal? | A manual car | An automatic car
+dash | A tandem bike seats... | Two | Three
+dash | Rolls-Royce is originally... | British | American
+dash | The Orient Express was a... | Train | Ship
+dash | Diesel engines have no... | Spark plugs | Pistons
+dash | Knots measure a ship's... | Speed | Weight
+dash | The front of a ship is the... | Bow | Stern
+dash | Tesla makes... cars | Electric | Diesel
+dash | Which is bigger? | Airbus A380 | Boeing 737
+dash | The TGV is a train in... | France | Spain
+dash | A biplane has... wings, one above the other | Two | Three
+dash | Drivers in Japan keep to the... | Left | Right
+dash | Carbon, steel and titanium are used for bike... | Frames | Tyres
+dash | Presta and Schrader are types of... | Valve | Gear
+dash | The Isle of Man TT is a race for... | Motorcycles | Yachts
+dash | A zeppelin is an... | Airship | Aeroplane
+dash | Kia comes from... | South Korea | Japan
+dash | The Suez Canal has... locks | No | Twelve
+dash | The Panama Canal has... | Locks | No locks
+dash | Hyundai comes from... | South Korea | China
+dash | A funicular climbs a... | Steep slope | Tall mast
+dash | The Mini was first built in... | Britain | Germany
+dash | Lada cars come from... | Russia | Poland
+dash | A rickshaw was first pulled by... | A person | A horse
+dash | Which came first? | The steam train | The car
+dash | Formula One cars have... wheels | Open | Covered
+dash | The black box on a plane is really... | Orange | Black
+dash | GPS relies on... | Satellites | Undersea cables
+dash | A Zamboni smooths... | Ice | Asphalt
+dash | The Trans-Canada Highway runs... | East to west | North to south
+dash | Which wheel drives most motorcycles? | Rear | Front
+
+# Out There
+1 | What is the name of the galaxy we live in? | Milky Way | Andromeda | Whirlpool | Sombrero
+1 | How many planets are in our solar system? | Eight | Nine | Seven | Ten
+1 | What does the Earth travel around? | The Sun | The Moon | Mars | Polaris
+1 | What do astronauts wear outside their ship? | Spacesuit | Wetsuit | Tuxedo | Raincoat
+1 | Which planet is closest to the Sun? | Mercury | Venus | Earth | Mars
+1 | What causes the Moon to shine? | Reflected sunlight | Its own fire | Volcanoes | Lightning
+1 | What is the American space agency called? | NASA | ESA | FBI | NOAA
+1 | What do we call a person who studies the stars? | Astronomer | Astrologer | Geologist | Navigator
+1 | What do we call a picture made by joining up stars? | Constellation | Galaxy | Orbit | Eclipse
+1 | Which planet do we live on? | Earth | Mars | Venus | Saturn
+2 | What was the first artificial satellite? | Sputnik 1 | Explorer 1 | Vostok 1 | Telstar
+2 | Who was the first woman in space? | Valentina Tereshkova | Sally Ride | Svetlana Savitskaya | Mae Jemison
+2 | Who made the first spacewalk? | Alexei Leonov | Ed White | Yuri Gagarin | Buzz Aldrin
+2 | What was the first dog to orbit Earth called? | Laika | Belka | Strelka | Muttnik II
+2 | Which planet has a storm called the Great Red Spot? | Jupiter | Saturn | Neptune | Mars
+2 | What is the largest moon in the solar system? | Ganymede | Titan | Callisto | The Moon
+2 | Which telescope launched in 1990 needed its mirror fixed in orbit? | Hubble | Kepler | James Webb | Spitzer
+2 | Which space telescope launched on Christmas Day 2021? | James Webb | Hubble | Euclid | Chandra
+2 | Which planet did NASA's Curiosity and Perseverance rovers go to? | Mars | Venus | Titan | Mercury
+2 | What name is given to a star that collapses so far that light can't escape? | Black hole | Red giant | White dwarf | Nebula
+2 | Which dwarf planet did New Horizons fly past in 2015? | Pluto | Ceres | Eris | Makemake
+2 | What is the brightest star in the night sky? | Sirius | Polaris | Vega | Betelgeuse
+2 | Which comet returns about every 76 years? | Halley's Comet | Hale-Bopp | Encke's Comet | Shoemaker-Levy 9
+2 | What does ISS stand for? | International Space Station | Inner Solar System | Interstellar Star Ship | Integrated Space Shuttle
+2 | Who was the second person to walk on the Moon? | Buzz Aldrin | Michael Collins | Alan Shepard | Pete Conrad
+2 | Which Canadian sang Space Oddity on the space station? | Chris Hadfield | David Saint-Jacques | Marc Garneau | Robert Thirsk
+2 | Which element fuels the Sun? | Hydrogen | Helium | Oxygen | Carbon
+1 | What is the closest star system to our Sun? | Alpha Centauri | Barnard's Star | Sirius | Wolf 359
+3 | Who was the last person to walk on the Moon? | Eugene Cernan | Harrison Schmitt | Alan Bean | John Young
+2 | Who stayed in lunar orbit while Armstrong and Aldrin landed? | Michael Collins | Jim Lovell | Frank Borman | Bill Anders
+1 | Which spacecraft is the farthest human-made object from Earth? | Voyager 1 | Voyager 2 | Pioneer 10 | New Horizons
+2 | Which is the only spacecraft to have flown past Uranus and Neptune? | Voyager 2 | Voyager 1 | Cassini | Pioneer 11
+2 | What was the first American space station? | Skylab | Mir | Salyut 1 | Freedom
+2 | Which Soviet station was the first modular one, launched in 1986? | Mir | Salyut 7 | Almaz | Zarya
+2 | Which spacecraft orbited Saturn from 2004 to 2017? | Cassini | Galileo | Juno | Magellan
+2 | Which probe orbiting Jupiter shares its name with the god's wife? | Juno | Europa Clipper | Galileo | Hera
+1 | Between which two planets is the main asteroid belt? | Mars and Jupiter | Earth and Mars | Jupiter and Saturn | Venus and Earth
+3 | Which moon of Saturn sprays water ice from its south pole? | Enceladus | Titan | Rhea | Mimas
+2 | Which moon is the most volcanic body in the solar system? | Io | Europa | Triton | Ganymede
+2 | What shape is the Milky Way? | Barred spiral | Elliptical | Irregular | Ring
+3 | What is the point in an orbit closest to the Sun called? | Perihelion | Aphelion | Apogee | Zenith
+2 | Which astronomer worked out that planets move in ellipses? | Johannes Kepler | Tycho Brahe | Copernicus | Galileo
+3 | Who discovered Uranus in 1781? | William Herschel | Charles Messier | Giovanni Cassini | Edmond Halley
+3 | Who discovered Pluto in 1930? | Clyde Tombaugh | Percival Lowell | Edwin Hubble | Gerard Kuiper
+1 | What are the northern lights also called? | Aurora borealis | Aurora australis | Zodiacal light | Airglow
+2 | Which constellation contains Betelgeuse and Rigel? | Orion | Taurus | Scorpius | Cygnus
+1 | Which star sits almost directly above the North Pole? | Polaris | Vega | Arcturus | Capella
+3 | What is the visible surface of the Sun called? | Photosphere | Corona | Chromosphere | Core
+2 | Who was the first American in space? | Alan Shepard | John Glenn | Gus Grissom | Scott Carpenter
+list | Which of these are constellations? | Orion, Leo, Cassiopeia, Ursa Major, Cygnus, Taurus, Pegasus, Lyra | Titan, Sirius, Big Ben, Juno, Halley, Apollo
+list | Which of these people have walked on the Moon? | Neil Armstrong, Buzz Aldrin, Pete Conrad, Alan Bean, Alan Shepard, John Young, Eugene Cernan, David Scott | Michael Collins, Jim Lovell, John Glenn, Yuri Gagarin, Sally Ride, Chris Hadfield
+list | Which of these are spacecraft or probes? | Voyager 1, Cassini, New Horizons, Rosetta, Juno, Galileo, Magellan, Pioneer 10 | Hindenburg, Mallard, Bluenose, Nautilus, Endurance
+list | Which of these are signs of the zodiac? | Aries, Virgo, Libra, Capricorn, Aquarius, Pisces, Gemini, Scorpio | Orion, Lyra, Draco, Pegasus, Hydra, Cygnus
+list | Which of these are moons of Jupiter or Saturn? | Io, Europa, Ganymede, Titan, Rhea, Callisto, Mimas, Iapetus | Phobos, Charon, Triton, Miranda, Ceres, Oberon
+list | Which of these people are astronauts or cosmonauts? | Mae Jemison, John Glenn, Yuri Gagarin, Roberta Bondar, Tim Peake, Scott Kelly, Sally Ride, Jeremy Hansen | Carl Sagan, Stephen Hawking, Edwin Hubble, Jules Verne, Brian Cox
+number | In what year was Sputnik 1 launched? | 1957 | 1945 | 1970 | 
+number | How many people walked on the Moon in the Apollo program? | 12 | 3 | 30 | people
+number | In what year did Yuri Gagarin orbit Earth? | 1961 | 1950 | 1972 | 
+number | In what year did Voyager 1 launch? | 1977 | 1965 | 1990 | 
+number | How many minutes does the space station take to go round Earth? | 90 | 30 | 240 | minutes
+number | How many Earth days does Mars take to go round the Sun? | 687 | 300 | 1200 | days
+number | How many hours long is a day on Jupiter, roughly? | 10 | 2 | 30 | hours
+number | In what year was Pluto reclassified as a dwarf planet? | 2006 | 1990 | 2018 | 
+number | In what year did humans last walk on the Moon before Artemis? | 1972 | 1960 | 1990 | 
+number | How many Earth years does Neptune take to go round the Sun? | 165 | 50 | 400 | years
+number | How many space shuttles flew in space? | 5 | 1 | 12 | shuttles
+dash | The Moon's gravity is... than Earth's | Weaker | Stronger
+dash | Which is hotter at the surface? | Venus | Mercury
+dash | A shooting star is really a... | Meteor | Star
+dash | The space rock that hits the ground is a... | Meteorite | Comet
+dash | Comets are mostly... | Ice and dust | Molten iron
+dash | Which planet is farther from the Sun? | Neptune | Uranus
+dash | The dark side of the Moon is really the... | Far side | Night side only
+dash | A light-year measures... | Distance | Time
+dash | Mir belonged to... | The Soviet Union | The US
+dash | Which planet is smaller? | Mercury | Mars
+dash | A solar eclipse needs a... Moon | New | Full
+dash | A lunar eclipse needs a... Moon | Full | New
+dash | Saturn's rings are mostly... | Ice | Lava
+dash | Astronauts on the ISS see about... sunrises a day | 16 | 4
+dash | Apollo 11 landed in the Sea of... | Tranquility | Serenity
+dash | Copernicus put the... at the centre | Sun | Earth
+dash | A waxing Moon is getting... | Bigger | Smaller
+dash | Olympus Mons is a... | Volcano | Crater
+dash | Titan has a thick... | Atmosphere | Coat of iron
+dash | The Kuiper Belt is beyond... | Neptune | Mars
+dash | Sally Ride was the first American... in space | Woman | Teacher
+dash | SpaceX was founded by... | Elon Musk | Jeff Bezos
+dash | Blue Origin was founded by... | Jeff Bezos | Richard Branson
+dash | A red star is... than a blue one | Cooler | Hotter
+dash | The Andromeda Galaxy is moving... us | Toward | Away from
+dash | Deimos is a moon of... | Mars | Jupiter
+dash | A day on Venus is longer than its... | Year | Month
+dash | Which is bigger? | The Sun | Jupiter
+dash | The first person in space was... | Soviet | American
+dash | Phobos means... | Fear | Love
+dash | Which moon has liquid methane lakes? | Titan | Europa
+dash | The Crab Nebula is what's left of a... | Supernova | Comet
+
+# Word Nerds
+1 | What do you call a word that means the opposite of another? | Antonym | Synonym | Homonym | Acronym
+1 | How many letters are in the English alphabet? | 26 | 24 | 28 | 25
+1 | Which letter comes after P? | Q | R | O | S
+1 | What is the plural of "mouse"? | Mice | Mouses | Meese | Mousen
+1 | Which word means "very big"? | Enormous | Tiny | Narrow | Shallow
+1 | What do you call a story about your own life? | Autobiography | Atlas | Almanac | Anthology
+1 | Which punctuation mark ends a question? | Question mark | Comma | Colon | Hyphen
+1 | Which of these letters is a vowel? | E | T | R | S
+1 | What do you call a book of words and their meanings? | Dictionary | Diary | Atlas | Novel
+1 | What does "bonjour" mean in French? | Hello | Goodbye | Thank you | Please
+2 | What do you call a word that reads the same backwards? | Palindrome | Anagram | Oxymoron | Pangram
+2 | Which language gave English the word "robot"? | Czech | German | Russian | Polish
+2 | Which language gave English the word "sauna"? | Finnish | Swedish | Turkish | Norwegian
+2 | Which language gave English the word "shampoo"? | Hindi | Arabic | Malay | Persian
+2 | Which language gave English the word "tsunami"? | Japanese | Chinese | Korean | Hawaiian
+2 | Which language gave English the word "kindergarten"? | German | Dutch | Danish | French
+2 | What is a word made from the first letters of other words, such as NASA? | Acronym | Synonym | Homophone | Suffix
+2 | What do you call words that sound the same but differ in meaning, such as "sea" and "see"? | Homophones | Synonyms | Antonyms | Anagrams
+2 | What is the most common letter in English writing? | E | A | T | S
+2 | What does "arachnophobia" mean? | Fear of spiders | Fear of heights | Fear of water | Fear of cats
+2 | What does "claustrophobia" mean? | Fear of tight spaces | Fear of open spaces | Fear of crowds | Fear of the dark
+2 | What do you call a person who collects stamps? | Philatelist | Numismatist | Lepidopterist | Archivist
+2 | What is the Italian word for "thank you"? | Grazie | Prego | Ciao | Scusi
+2 | Which phrase means "it's easy"? | Piece of cake | Under the weather | Bite the bullet | Hit the sack
+2 | If you "spill the beans", what do you do? | Reveal a secret | Make a mess | Cook dinner | Lose money
+2 | What does the Latin "carpe diem" mean? | Seize the day | Know yourself | Buyer beware | Time flies
+2 | "Brunch" blends which two words? | Breakfast and lunch | Brown and lunch | Bread and crunch | Brisk and munch
+2 | Which punctuation mark shows something belongs to someone? | Apostrophe | Semicolon | Ellipsis | Bracket
+2 | What do you call a sentence that uses every letter of the alphabet? | Pangram | Palindrome | Lipogram | Epigram
+3 | What is the dot over a lowercase i or j called? | Tittle | Serif | Cedilla | Umlaut
+1 | What is the "&" symbol called? | Ampersand | Asterisk | Octothorpe | Caret
+3 | What is another name for the "#" symbol? | Octothorpe | Ampersand | Pilcrow | Tilde
+3 | Which language does the word "ketchup" trace back to? | Southern Chinese | Spanish | Greek | Turkish
+2 | Which language gave English the word "algebra"? | Arabic | Greek | Latin | Sanskrit
+3 | Which language gave English "chocolate" and "tomato"? | Nahuatl | Quechua | Basque | Tagalog
+1 | Which language gave English the word "vodka"? | Russian | Finnish | Greek | Hungarian
+2 | Which language gave English the word "tattoo", for skin art? | Polynesian languages | Inuktitut | Swahili | Dutch
+3 | What does "sesquipedalian" describe? | Long words | Short walks | Old maps | Quiet people
+3 | What do you call a name that comes from a person, like "sandwich"? | Eponym | Toponym | Pseudonym | Retronym
+2 | What is the study of word origins called? | Etymology | Entomology | Phonetics | Philately
+1 | "Deafening silence" is an example of what? | Oxymoron | Simile | Onomatopoeia | Pun
+1 | "Buzz", "hiss" and "bang" are examples of what? | Onomatopoeia | Alliteration | Metaphor | Hyperbole
+2 | What does the Latin "et cetera" mean? | And the rest | In other words | For example | As before
+3 | What does "i.e." stand for in Latin? | Id est | Ibid eram | In exemplum | Ille ego
+1 | Which language has the most native speakers? | Mandarin Chinese | English | Spanish | Hindi
+3 | Esperanto was invented by a man from which modern country? | Poland | Switzerland | Italy | Sweden
+2 | What does a numismatist collect? | Coins | Butterflies | Books | Postcards
+2 | Which Canadian language gave English the word "kayak"? | Inuktitut | Cree | Mohawk | Ojibwe
+1 | What is the old word for "you", when speaking to one person? | Thou | Ye | Thine | Thy
+list | Which of these words are palindromes? | Level, Radar, Kayak, Civic, Madam, Racecar, Noon, Rotor | Mirror, Banana, Echo, Paper, Dreamer
+list | Which of these words came from Hindi or Urdu? | Shampoo, Bungalow, Pyjamas, Jungle, Loot, Bandana, Bangle, Juggernaut | Sauna, Tsunami, Kiosk, Fjord, Pretzel
+list | Which of these words came from Japanese? | Tsunami, Karaoke, Emoji, Origami, Karate, Tycoon, Futon, Haiku | Ketchup, Kowtow, Bamboo, Typhoon, Batik
+list | Which of these are parts of speech? | Noun, Verb, Adjective, Adverb, Pronoun, Preposition, Conjunction, Interjection | Vowel, Paragraph, Syllable, Rhyme, Comma
+list | Which of these are letters of the Greek alphabet? | Alpha, Beta, Gamma, Delta, Omega, Sigma, Theta, Epsilon | Aleph, Bravo, Cedilla, Gimel, Foxtrot
+list | Which of these are in the NATO phonetic alphabet? | Alfa, Bravo, Charlie, Echo, Foxtrot, Tango, Whiskey, Zulu | Apple, Omega, Roger, Sierra Nevada, Tiger, Zebra
+list | Which of these words came from Arabic? | Algebra, Alcohol, Coffee, Cotton, Safari, Alcove, Magazine, Sofa | Kimono, Yacht, Kindergarten, Fiasco, Troika
+list | Which of these languages come mainly from Latin? | French, Spanish, Italian, Portuguese, Romanian, Catalan, Galician, Occitan | German, Greek, Basque, Hungarian, Polish, Welsh
+number | How many Scrabble points is the letter Z worth in English? | 10 | 3 | 20 | points
+number | How many letters are in the Greek alphabet? | 24 | 15 | 35 | letters
+number | How many letters are in the word "supercalifragilisticexpialidocious"? | 34 | 20 | 45 | letters
+number | How many letters are in the Hawaiian alphabet, counting the okina? | 13 | 6 | 26 | letters
+number | How many official languages does the United Nations have? | 6 | 2 | 15 | languages
+number | How many vowels are in the word "onomatopoeia"? | 8 | 3 | 12 | vowels
+number | How many syllables are in the word "encyclopedia"? | 6 | 2 | 9 | syllables
+number | In what year was the first part of the Oxford English Dictionary published? | 1884 | 1750 | 1950 | 
+dash | "Adios" is Spanish for... | Goodbye | Thank you
+dash | A synonym of "happy" is... | Glad | Glum
+dash | The plural of "goose" is... | Geese | Gooses
+dash | "Bibliophile" means a lover of... | Books | Wine
+dash | A prefix goes at the... of a word | Start | End
+dash | Which is spelled correctly? | Necessary | Neccessary
+dash | Which is spelled right? | Definitely | Definately
+dash | Which spelling is right? | Separate | Seperate
+dash | Which one is spelled properly? | Embarrass | Embarass
+dash | "Gesundheit" is said after a... | Sneeze | Meal
+dash | A misanthrope dislikes... | People | Animals
+dash | "Nocturnal" means active at... | Night | Noon
+dash | "Danke" is... | German | Dutch
+dash | "Aloha" is... | Hawaiian | Maori
+dash | "Kia ora" is... | Maori | Samoan
+dash | "Slainte" is a toast in... | Gaelic | Welsh
+dash | "Break a leg" means... | Good luck | Be careful
+dash | "Under the weather" means... | Ill | Cold and wet
+dash | A verb is a... word | Doing | Describing
+dash | An adjective describes a... | Noun | Verb
+dash | "Their" shows... | Belonging | A place
+dash | A portmanteau is a... word | Blended | Rude
+dash | "Smog" blends smoke and... | Fog | Smell
+dash | "Ambidextrous" people use... | Both hands | Only the left hand
+dash | "Quid" is slang for a... | Pound | Dollar
+dash | "Schadenfreude" is joy at others'... | Misfortune | Success
+dash | A pseudonym is a false... | Name | Tooth
+dash | A cynophobe fears... | Dogs | Cats
+dash | "Vis-a-vis" comes from... | French | Latin
+dash | "Dinosaur" means terrible... | Lizard | Bird
+dash | "Hippopotamus" means river... | Horse | Pig
+dash | An octogenarian is in their... | Eighties | Sixties
+
+# Myths and Monsters
+1 | Which monster is said to live in a Scottish loch? | Nessie | Bigfoot | Kraken | Yeti
+1 | Which Greek god threw thunderbolts? | Zeus | Hades | Apollo | Hermes
+1 | Which Norse god carries a hammer? | Thor | Loki | Odin | Balder
+1 | Which creature has a horse's body and one horn? | Unicorn | Pegasus | Centaur | Griffin
+1 | What does a vampire drink? | Blood | Milk | Wine | Nectar
+1 | What does a dragon famously breathe? | Fire | Bubbles | Snow | Glitter
+1 | Who pulled the sword from the stone? | King Arthur | Merlin | Robin Hood | Beowulf
+1 | Which outlaw stole from the rich and gave to the poor? | Robin Hood | Dick Turpin | William Tell | Rob Roy
+1 | What is half woman, half fish? | Mermaid | Harpy | Sphinx | Banshee
+1 | What turns people into stone when they look at her? | Medusa | Athena | Medea | Circe
+2 | Which Greek hero killed the Minotaur? | Theseus | Perseus | Heracles | Jason
+2 | Who was the Greek god of the sea? | Poseidon | Triton | Oceanus | Hades
+2 | Who was the Roman god of war? | Mars | Mercury | Vulcan | Jupiter
+2 | Who was the Greek goddess of love? | Aphrodite | Hera | Artemis | Athena
+2 | What did Pandora open? | A jar or box | A door | A book | A tomb
+2 | Who flew too close to the Sun? | Icarus | Daedalus | Phaethon | Orpheus
+2 | Which three-headed dog guards the underworld? | Cerberus | Fenrir | Argos | Orthrus
+2 | Which Greek warrior was weak only at his heel? | Achilles | Ajax | Hector | Odysseus
+2 | What is the winged horse of Greek myth called? | Pegasus | Bucephalus | Sleipnir | Arion
+2 | Which Egyptian god has the head of a jackal? | Anubis | Horus | Ra | Thoth
+2 | Which hall do slain Viking warriors go to? | Valhalla | Asgard | Helheim | Midgard
+2 | Who is the trickster of Norse myth? | Loki | Thor | Freyr | Heimdall
+2 | What is King Arthur's sword called? | Excalibur | Durendal | Joyeuse | Tizona
+2 | Which creature is half man, half horse? | Centaur | Satyr | Minotaur | Griffin
+2 | Which bird rises from its own ashes? | Phoenix | Roc | Thunderbird | Harpy
+2 | Which giant wooden object helped the Greeks take Troy? | A horse | A tower | A ship | A lion
+2 | Which creature is also called Sasquatch? | Bigfoot | Wendigo | Chupacabra | Yeti
+2 | Which Greek hero did twelve labours? | Heracles | Perseus | Theseus | Bellerophon
+1 | By legend, what animal nursed Romulus and Remus? | A she-wolf | A bear | A lioness | An eagle
+1 | What is the name of the Norse end of the world? | Ragnarok | Yggdrasil | Bifrost | Niflheim
+2 | What is the name of the Norse world tree? | Yggdrasil | Mimir | Gungnir | Bifrost
+3 | What is Odin's eight-legged horse called? | Sleipnir | Skinfaxi | Fenrir | Garm
+2 | Who was condemned to push a boulder up a hill forever? | Sisyphus | Tantalus | Atlas | Ixion
+2 | Which Titan stole fire for humans? | Prometheus | Cronus | Epimetheus | Hyperion
+2 | Who ferries the dead across the river Styx? | Charon | Hermes | Thanatos | Minos
+2 | Which goddess was born from the head of Zeus? | Athena | Artemis | Hestia | Demeter
+3 | Who was the wife of Odysseus? | Penelope | Helen | Calypso | Andromache
+2 | Who was the queen of the Greek underworld? | Persephone | Demeter | Hecate | Eurydice
+3 | Which Egyptian god of writing has the head of an ibis? | Thoth | Osiris | Seth | Sobek
+3 | Which Egyptian god had the head of a crocodile? | Sobek | Set | Bastet | Khnum
+1 | Which Hindu god has the head of an elephant? | Ganesha | Shiva | Hanuman | Vishnu
+2 | Which monster does Beowulf kill first? | Grendel | A dragon | Fafnir | Wyrm of Lambton
+3 | Which Japanese water spirit has a dish of water on its head? | Kappa | Tengu | Kitsune | Oni
+1 | Which wailing spirit of Irish legend warns of a death? | Banshee | Leprechaun | Pooka | Selkie
+2 | Which creatures of Scottish legend change from seal to human? | Selkies | Kelpies | Brownies | Banshees
+2 | Which water horse of Scottish legend drowns its riders? | Kelpie | Selkie | Pooka | Nuckelavee
+2 | Who was the Roman messenger of the gods? | Mercury | Mars | Janus | Saturn
+2 | Which Roman god has two faces? | Janus | Bacchus | Pluto | Faunus
+2 | What is the feathered serpent god of the Aztecs called? | Quetzalcoatl | Tlaloc | Huitzilopochtli | Tezcatlipoca
+3 | Which Finnish epic tells of Vainamoinen? | Kalevala | Edda | Mabinogion | Tain
+list | Which of these are Greek gods or goddesses? | Zeus, Hera, Apollo, Athena, Ares, Hermes, Demeter, Artemis | Jupiter, Thor, Isis, Freya, Vulcan, Shiva
+list | Which of these are Norse gods or goddesses? | Odin, Thor, Freya, Loki, Balder, Tyr, Heimdall, Frigg | Zeus, Horus, Dagda, Neptune, Osiris, Hera
+list | Which of these are Egyptian gods or goddesses? | Ra, Isis, Osiris, Horus, Anubis, Bastet, Thoth, Hathor | Ares, Odin, Juno, Lugh, Ganesha, Minerva
+list | Which of these are Roman gods or goddesses? | Jupiter, Mars, Venus, Neptune, Minerva, Juno, Vulcan, Mercury | Zeus, Athena, Ares, Poseidon, Hermes, Hera
+list | Which of these are creatures from myth or legend? | Griffin, Basilisk, Hydra, Kraken, Minotaur, Chimera, Cyclops, Wyvern | Axolotl, Pangolin, Narwhal, Okapi, Fossa
+list | Which of these people are knights or people of King Arthur's court? | Lancelot, Galahad, Gawain, Percival, Guinevere, Merlin, Bedivere, Tristan | Little John, Beowulf, Roland, Siegfried, Friar Tuck
+list | Which of these monsters come from Greek myth? | Medusa, Hydra, Minotaur, Cyclops, Sphinx, Cerberus, Chimera, Harpies | Grendel, Kraken, Fenrir, Kappa, Banshee
+number | How many labours did Heracles perform? | 12 | 5 | 25 | labours
+number | How many heads does Cerberus usually have? | 3 | 1 | 9 | heads
+number | How many Muses are there in Greek myth? | 9 | 3 | 20 | Muses
+number | How many legs does Odin's horse have? | 8 | 2 | 12 | legs
+number | How many years did the Trojan War last, by legend? | 10 | 2 | 30 | years
+number | How many worlds are in Norse mythology? | 9 | 3 | 20 | worlds
+number | How many years did Odysseus take to sail home from Troy? | 10 | 1 | 30 | years
+number | How many Fates are there in Greek myth? | 3 | 1 | 9 | Fates
+number | In what year was the famous "surgeon's photograph" of the Loch Ness Monster published? | 1934 | 1900 | 1970 | 
+dash | A cyclops has... | One eye | Three eyes
+dash | The home of the Greek gods was Mount... | Olympus | Etna
+dash | Excalibur was given by the Lady of the... | Lake | Forest
+dash | A werewolf changes at the... | Full moon | New moon
+dash | Hades ruled the... | Underworld | Sea
+dash | Leprechauns come from... | Ireland | Wales
+dash | The Yeti is said to live in the... | Himalayas | Andes
+dash | A sphinx has the body of a... | Lion | Horse
+dash | Narcissus fell in love with... | His reflection | Medusa
+dash | King Midas turned things into... | Gold | Stone
+dash | Trolls come from the folklore of... | Scandinavia | Spain
+dash | Venus is the Roman name for... | Aphrodite | Artemis
+dash | Vampires are said to hate... | Garlic | Onions
+dash | Dracula comes from... | Transylvania | Bavaria
+dash | A genie traditionally lives in a... | Lamp | Drum
+dash | The Sirens lured... | Sailors | Farmers
+dash | Atlas holds up the... | Sky | Sea
+dash | Dionysus was the god of... | Wine | War
+dash | Bacchus is the Roman... | Dionysus | Apollo
+dash | Thor's hammer is called... | Mjolnir | Gungnir
+dash | A griffin is part lion, part... | Eagle | Snake
+dash | Orpheus played the... | Lyre | Drum
+dash | Helen came from... | Sparta | Athens
+dash | Baba Yaga's hut stands on... legs | Chicken | Goat
+dash | The golem comes from... folklore | Jewish | Norse
+dash | Anansi is a... trickster | Spider | Rabbit
+dash | A changeling is a swapped... | Child | Coin
+dash | Robin Hood lived in... Forest | Sherwood | Epping
+dash | Merlin was a... | Wizard | Knight
+dash | The Roc is a giant... | Bird | Fish
+dash | Cupid is the Roman... | Eros | Hermes
+dash | The Jersey Devil is from... | New Jersey | The Channel Islands
+
+# Logged In
+1 | What does "www" stand for? | World Wide Web | World Web Wide | Wide World Web | Web World Wide
+1 | Which company makes the iPhone? | Apple | Samsung | Google | Nokia
+1 | What do you use to move the pointer on a computer? | Mouse | Hamster | Printer | Speaker
+1 | Which company runs the search engine that became a verb? | Google | Bing | Yahoo | Ask
+1 | What symbol is in every email address? | @ | # | & | %
+1 | Which site is best known for sharing videos? | YouTube | Wikipedia | eBay | Craigslist
+1 | What do you call unwanted email? | Spam | Ham | Toast | Junkyard
+1 | What does a printer do? | Puts pages on paper | Plays music | Takes photos | Sends texts
+1 | Which key makes capital letters while you hold it? | Shift | Enter | Escape | Tab
+1 | What is a small picture used in text messages called? | Emoji | Font | Pixel | Cookie
+2 | Who invented the World Wide Web? | Tim Berners-Lee | Bill Gates | Vint Cerf | Steve Jobs
+2 | Who co-founded Apple with Steve Jobs and Ronald Wayne? | Steve Wozniak | Paul Allen | Jony Ive | Tim Cook
+2 | Who co-founded Microsoft with Bill Gates? | Paul Allen | Steve Ballmer | Larry Ellison | Gordon Moore
+2 | Who founded Facebook? | Mark Zuckerberg | Jack Dorsey | Kevin Systrom | Evan Spiegel
+2 | What does "CPU" stand for? | Central processing unit | Computer power unit | Core program utility | Central print unit
+2 | What does "USB" stand for? | Universal Serial Bus | United System Board | Unified Storage Block | Universal Signal Box
+2 | Which company develops the Android phone system? | Google | Apple | BlackBerry | Nokia
+2 | Which Canadian company made the BlackBerry? | Research In Motion | Nortel | Corel | Shopify
+2 | Which online encyclopedia launched in 2001? | Wikipedia | Encarta | Britannica Online | Quora
+2 | What does "PDF" stand for? | Portable Document Format | Printed Data File | Page Display Form | Public Document File
+2 | What was Amazon's first main product? | Books | Toys | Music | Shoes
+2 | What is the name of the raspberry-themed small computer? | Raspberry Pi | Raspberry Bit | BerryBoard | Pi Cloud
+2 | What do you call a fake email that tries to steal your details? | Phishing | Trawling | Surfing | Streaming
+2 | Which social network had a bluebird logo until 2023? | Twitter | Tumblr | Flickr | Skype
+2 | What does "Wi-Fi" let you do? | Connect without wires | Print in colour | Charge a battery | Cool a computer
+2 | Which language is used to structure web pages? | HTML | SQL | Python | Excel
+2 | Which chess computer beat Garry Kasparov in 1997? | Deep Blue | AlphaGo | Watson | HAL
+2 | Who is credited with inventing the practical light bulb in the US? | Thomas Edison | Nikola Tesla | Alexander Bell | George Eastman
+2 | Who is often called the first computer programmer? | Ada Lovelace | Grace Hopper | Hedy Lamarr | Joan Clarke
+3 | Who sent the first network email in 1971? | Ray Tomlinson | Vint Cerf | Tim Berners-Lee | Doug Engelbart
+3 | What was the first registered .com domain name? | symbolics.com | ibm.com | google.com | apple.com
+3 | Where was the first YouTube video filmed? | San Diego Zoo | Central Park | Disneyland | Alcatraz
+2 | Who wrote the first tweet? | Jack Dorsey | Evan Williams | Biz Stone | Elon Musk
+3 | Which computer mouse pioneer gave the "Mother of All Demos" in 1968? | Douglas Engelbart | Alan Kay | Ivan Sutherland | Ted Nelson
+3 | Who created the Python programming language? | Guido van Rossum | James Gosling | Dennis Ritchie | Larry Wall
+2 | Who created the Linux kernel? | Linus Torvalds | Richard Stallman | Ken Thompson | Bill Joy
+1 | Which programming language is named after a coffee? | Java | Ruby | Swift | Perl
+3 | Which machine did Charles Babbage design but never finish? | Analytical Engine | Colossus | Enigma | ENIAC
+2 | Which network was the forerunner of the internet? | ARPANET | Usenet | Minitel | AOL
+1 | How many bits are in a byte? | 8 | 4 | 16 | 10
+2 | In "HTTP", what does the second T stand for? | Transfer | Transport | Terminal | Tracking
+3 | Which British wartime computer helped break German codes? | Colossus | ENIAC | UNIVAC | Z3
+1 | Which test asks whether a machine can pass as human? | Turing test | Lovelace test | Rorschach test | Moore test
+2 | What does "Moore's law" say doubles about every two years? | Transistors on a chip | Internet users | Battery life | Screen size
+1 | Which company introduced the Walkman in 1979? | Sony | Philips | Panasonic | JVC
+3 | Which spreadsheet program came first, in 1979? | VisiCalc | Lotus 1-2-3 | Excel | Quattro
+1 | Who patented the telephone in 1876? | Alexander Graham Bell | Elisha Gray | Thomas Edison | Guglielmo Marconi
+2 | Which inventor is known for the alternating-current induction motor? | Nikola Tesla | Michael Faraday | James Watt | Samuel Morse
+3 | What did Hedy Lamarr help patent, besides acting in films? | Frequency hopping | The transistor | The zipper | Radar
+list | Which of these are programming languages? | Python, Java, Ruby, Swift, Rust, Lua, Perl, Go | Chrome, Photoshop, Bluetooth, Ethernet, Firefox
+list | Which of these are web browsers? | Chrome, Firefox, Safari, Opera, Edge, Netscape, Brave, Vivaldi | Excel, Skype, Winamp, Dropbox, Acrobat
+list | Which of these are file types? | JPEG, MP3, PDF, GIF, PNG, ZIP, CSV, DOCX | RAM, CPU, LAN, USB, LED, VPN
+list | Which of these are parts inside a computer? | Motherboard, Processor, RAM, Graphics card, Power supply, Hard drive, Heat sink, Fan | Toner, Lens cap, Antenna mast, Carburettor, Flywheel
+list | Which of these are tech companies? | Intel, Nvidia, Adobe, Cisco, IBM, Shopify, Dell, Oracle | Nestle, Lufthansa, Michelin, Unilever, IKEA
+list | Which of these are operating systems? | Windows, macOS, Linux, Android, iOS, ChromeOS, MS-DOS, Unix | Word, Safari, Spotify, Photoshop, Slack
+list | Which of these people are known for computing? | Alan Turing, Ada Lovelace, Grace Hopper, Bill Gates, Linus Torvalds, Steve Wozniak, Charles Babbage, Tim Berners-Lee | Karl Benz, Coco Chanel, Louis Braille, Gustave Eiffel, James Dyson
+number | In what year did the first iPhone go on sale? | 2007 | 1999 | 2014 | 
+number | In what year did Facebook start? | 2004 | 1996 | 2012 | 
+number | In what year was the first YouTube video uploaded? | 2005 | 1998 | 2012 | 
+number | In what year was Google founded? | 1998 | 1990 | 2006 | 
+number | In what year was the first tweet sent? | 2006 | 1999 | 2013 | 
+number | In what year was Microsoft founded? | 1975 | 1960 | 1990 | 
+number | What was the original character limit of a tweet? | 140 | 50 | 300 | characters
+number | In what year was the first .com domain registered? | 1985 | 1970 | 1998 | 
+number | In what year did Windows 95 come out? | 1995 | 1985 | 2005 | 
+number | How many keys are in the top letter row of a QWERTY keyboard? | 10 | 5 | 16 | keys
+dash | Bluetooth is named after a... | Viking king | Blue whale
+dash | Which is bigger? | Terabyte | Gigabyte
+dash | A megapixel is a million... | Dots | Colours
+dash | RAM is a kind of... | Memory | Screen
+dash | Ctrl+C means... | Copy | Close
+dash | Ctrl+Z means... | Undo | Zoom
+dash | Siri belongs to... | Apple | Amazon
+dash | Alexa belongs to... | Amazon | Google
+dash | Which came first? | Email | The web
+dash | Which came out first? | iPod | iPhone
+dash | Binary uses... digits | Two | Ten
+dash | The cloud is really... | Someone's computers | Satellites
+dash | ChatGPT was made by... | OpenAI | Microsoft
+dash | Shopify is based in... | Canada | Sweden
+dash | A firewall blocks... | Unwanted traffic | Overheating
+dash | A GIF can be... | Animated | 3D printed
+dash | LinkedIn is mainly for... | Work | Dating
+dash | A QR code is a kind of... | Barcode | Password
+dash | Netflix began by posting... | DVDs | Books
+dash | A URL is a web... | Address | Virus
+dash | Spotify comes from... | Sweden | Finland
+dash | Nokia comes from... | Finland | Sweden
+dash | Samsung comes from... | South Korea | Japan
+dash | An LED gives off... | Light | Sound
+dash | A Trojan horse is a kind of... | Malware | Game
+dash | Morse code uses dots and... | Dashes | Circles
+dash | Which storage is faster? | SSD | Hard disk
+dash | The first computer "bug" in Hopper's logbook was a... | Moth | Spider
+dash | A drone is a flying... | Robot | Balloon
+dash | The hashtag was made popular by... | Twitter | MySpace
+dash | A passkey can replace a... | Password | Username
+dash | The little green robot is the logo of... | Android | Linux

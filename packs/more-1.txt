@@ -1,0 +1,807 @@
+name: Bigger Box 1
+
+# Wide World
+1 | Which country has a famous tower that leans in Pisa? | Italy | Spain | Greece | France
+1 | Which continent is Egypt in? | Africa | Europe | Asia | South America
+1 | Which country is famous for tulips and windmills? | Netherlands | Belgium | Austria | Poland
+1 | What is the largest continent? | Asia | Africa | Europe | Antarctica
+1 | Which US state is a chain of volcanic islands? | Hawaii | Florida | Alaska | Rhode Island
+1 | Which country has Edinburgh as its capital? | Scotland | Wales | Ireland | Iceland
+2 | Which country's flag is a red circle on a white background? | Japan | Bangladesh | Poland | South Korea
+2 | Which river flows through Budapest and Belgrade? | Danube | Rhine | Elbe | Dnieper
+2 | Which city is known as the Eternal City? | Rome | Athens | Jerusalem | Cairo
+2 | Machu Picchu is in which mountain range? | Andes | Rockies | Alps | Sierra Madre
+2 | Which island nation is off the southeast coast of India? | Sri Lanka | Maldives | Mauritius | Indonesia
+2 | Which US city is nicknamed the Windy City? | Chicago | Boston | Denver | Seattle
+2 | Which European city is famous for the Little Mermaid statue? | Copenhagen | Oslo | Stockholm | Helsinki
+2 | What is the capital of Norway? | Oslo | Bergen | Stockholm | Trondheim
+3 | What is the capital of Kyrgyzstan? | Bishkek | Dushanbe | Tashkent | Ashgabat
+3 | Which country does the island of Bornholm belong to? | Denmark | Sweden | Germany | Poland
+2 | The Skeleton Coast is in which country? | Namibia | Angola | Somalia | Mozambique
+1 | Which capital city stands on the River Liffey? | Dublin | Cardiff | Belfast | Edinburgh
+3 | Which strait separates the two main islands of New Zealand? | Cook Strait | Bass Strait | Torres Strait | Foveaux Strait
+1 | Which country owns the Galapagos Islands? | Ecuador | Peru | Chile | Colombia
+2 | What is the official language of Mozambique? | Portuguese | French | English | Swahili
+1 | Which desert covers much of southern Mongolia? | Gobi | Thar | Karakum | Taklamakan
+list | Which of these are European capitals? | Lisbon, Vienna, Warsaw, Sofia, Tirana, Riga, Berne, Dublin | Milan, Munich, Geneva, Istanbul, Krakow, Porto
+list | Which of these are US state capitals? | Austin, Denver, Boston, Phoenix, Juneau, Honolulu, Atlanta, Sacramento | Dallas, Miami, Chicago, Seattle, Detroit, Houston
+list | Which of these countries are in Asia? | Laos, Oman, Bhutan, Vietnam, Yemen, Mongolia, Nepal, Qatar | Libya, Belize, Malta, Sudan, Guyana, Fiji
+list | Which of these are deserts? | Gobi, Sahara, Atacama, Kalahari, Mojave, Namib, Sonoran, Negev | Yukon, Andes, Mekong, Serengeti, Patmos, Cotswolds
+number | How many countries make up the United Kingdom? | 4 | 2 | 9 | 
+number | How many countries does Portugal border? | 1 | 0 | 6 | 
+number | How tall is Kilimanjaro, in metres? | 5895 | 3000 | 8000 | m
+number | How many states are in Australia, not counting territories? | 6 | 2 | 12 | 
+number | How many stripes are on the flag of the United States? | 13 | 5 | 25 | 
+number | How tall is the Eiffel Tower today, in metres? | 330 | 150 | 600 | m
+number | How many countries border Switzerland? | 5 | 1 | 14 | 
+dash | Bruges is in... | Belgium | France
+dash | Brussels is the capital of... | Belgium | Luxembourg
+dash | The Eiffel Tower stands beside the... | Seine | Loire
+dash | Krakow is in... | Poland | Hungary
+dash | The currency of Japan is the... | Yen | Yuan
+dash | The currency of India is the... | Rupee | Rand
+dash | The currency of Thailand is the... | Baht | Dong
+dash | Tierra del Fuego is at the tip of... | South America | Africa
+dash | Crete belongs to... | Greece | Turkey
+dash | Corsica belongs to... | France | Italy
+dash | Sardinia belongs to... | Italy | France
+dash | Majorca belongs to... | Spain | Portugal
+dash | Madeira belongs to... | Portugal | Spain
+dash | Which is farther north? | Oslo | Berlin
+dash | Which is farther south? | Sydney | Cairo
+dash | Mumbai used to be called... | Bombay | Madras
+dash | Iran used to be called... | Persia | Mesopotamia
+dash | St Petersburg was once called... | Leningrad | Stalingrad
+dash | The Golden Gate Bridge is in... | San Francisco | Los Angeles
+dash | The Gateway Arch is in... | St Louis | Kansas City
+dash | Which has more people? | India | Indonesia
+dash | Which has more people? | Nigeria | South Africa
+dash | The Everglades are in... | Florida | Louisiana
+dash | Yellowstone is mostly in... | Wyoming | Nevada
+dash | Lagos is the biggest city in... | Nigeria | Ghana
+dash | The Black Forest is in... | Germany | Sweden
+dash | The Dolomites are in... | Italy | Greece
+dash | The Ganges flows into the... | Bay of Bengal | Arabian Sea
+dash | The Amazon flows into the... | Atlantic | Pacific
+dash | Wales has a flag with a... | Dragon | Lion
+dash | The Isle of Skye is in... | Scotland | Ireland
+dash | Vilnius is the capital of... | Lithuania | Latvia
+dash | Zagreb is the capital of... | Croatia | Serbia
+dash | Accra is the capital of... | Ghana | Senegal
+dash | Quito is the capital of... | Ecuador | Bolivia
+dash | Doha is the capital of... | Qatar | Kuwait
+dash | Muscat is the capital of... | Oman | Yemen
+dash | Hadrian's Wall is in... | England | Italy
+dash | The Suez Canal is in... | Egypt | Panama
+dash | Transylvania is in... | Romania | Bulgaria
+dash | Dubai is in the United Arab... | Emirates | States
+dash | Mecca is in... | Saudi Arabia | Jordan
+dash | Seville is in... | Spain | Portugal
+dash | Porto is in... | Portugal | Spain
+dash | Salzburg is in... | Austria | Germany
+dash | Cologne is in... | Germany | France
+dash | Gdansk is in... | Poland | Lithuania
+dash | Santorini is in... | Greece | Italy
+
+# Lab Notes
+1 | What do we call animals that eat only plants? | Herbivores | Carnivores | Omnivores | Scavengers
+1 | Which part of a plant is usually underground? | Roots | Leaves | Petals | Stem
+1 | What do you use to look at very small things? | Microscope | Telescope | Periscope | Stethoscope
+1 | What force slows a sliding object down? | Friction | Magnetism | Gravity | Buoyancy
+1 | Which instrument measures temperature? | Thermometer | Barometer | Speedometer | Altimeter
+1 | How many sides does a hexagon have? | Six | Five | Seven | Eight
+2 | What does DNA stand for? | Deoxyribonucleic acid | Dinitrogen acid | Dual nucleic acid | Dynamic nuclear acid
+2 | What is the hard outer layer of a tooth called? | Enamel | Dentine | Pulp | Cementum
+2 | Which scientist came up with three laws of motion? | Isaac Newton | Galileo Galilei | Johannes Kepler | Niels Bohr
+2 | What is the study of fossils called? | Palaeontology | Archaeology | Geology | Anthropology
+2 | Which part of the eye is coloured? | Iris | Pupil | Lens | Retina
+2 | What do you call a triangle with three equal sides? | Equilateral | Isosceles | Scalene | Right-angled
+2 | Which blood cells help fight infection? | White blood cells | Red blood cells | Platelets | Plasma
+2 | What is the smallest prime number? | 2 | 1 | 3 | 0
+2 | Which metal rusts? | Iron | Gold | Silver | Copper
+2 | What is a scientist who studies weather called? | Meteorologist | Astronomer | Geologist | Botanist
+1 | What is the largest artery in the human body? | Aorta | Carotid | Femoral | Pulmonary
+1 | What unit measures frequency? | Hertz | Joule | Pascal | Tesla
+1 | Who discovered the law of the lever and shouted "Eureka"? | Archimedes | Euclid | Pythagoras | Aristotle
+3 | Which part of the cell makes proteins? | Ribosome | Nucleus | Vacuole | Lysosome
+2 | What is the scientific name for the voice box? | Larynx | Pharynx | Trachea | Oesophagus
+2 | Who developed the first successful polio vaccine? | Jonas Salk | Louis Pasteur | Edward Jenner | Robert Koch
+2 | What type of rock is chalk? | Sedimentary | Igneous | Metamorphic | Volcanic
+1 | What does a Geiger counter detect? | Radiation | Earthquakes | Humidity | Sound
+1 | Which physicist's cat was both alive and dead? | Schrodinger | Heisenberg | Pavlov | Planck
+list | Which of these are prime numbers? | 2, 3, 5, 11, 13, 17, 19, 23 | 9, 15, 21, 27, 33, 49
+list | Which of these are types of rock? | Granite, Marble, Basalt, Slate, Limestone, Sandstone, Obsidian, Shale | Oak, Bronze, Nylon, Amber, Ivory, Brass
+list | Which of these are vitamins or minerals you need? | Vitamin A, Iron, Calcium, Zinc, Vitamin K, Iodine, Magnesium, Folate | Lead, Arsenic, Mercury, Helium, Argon, Uranium
+list | Which of these are branches of science? | Biology, Physics, Geology, Ecology, Genetics, Optics, Zoology, Botany | Astrology, Heraldry, Philately, Numismatics, Alchemy, Palmistry
+number | How many faces does a cube have? | 6 | 3 | 14 | 
+number | How many degrees are in a circle? | 360 | 180 | 720 | degrees
+number | How many teeth do children usually have in their first set? | 20 | 8 | 40 | 
+number | How many elements are liquid at room temperature? | 2 | 0 | 9 | 
+number | How many bones are in the human hand, counting the wrist? | 27 | 10 | 60 | 
+number | In what year was Dolly the sheep born? | 1996 | 1975 | 2010 | 
+number | How many zeros are in a billion? | 9 | 3 | 15 | 
+dash | Water boils at a lower temperature... | Up a mountain | At sea level
+dash | Hot air... | Rises | Sinks
+dash | Sound travels fastest through... | Steel | Air
+dash | An octagon has... | Eight sides | Ten sides
+dash | The square root of 81 is... | Nine | Eight
+dash | Pi is about... | 3.14 | 4.13
+dash | A right angle has... | 90 degrees | 180 degrees
+dash | Hives are often caused by an... | Allergy | Infection
+dash | The femur is a bone in the... | Thigh | Shin
+dash | The biceps are in the... | Arm | Leg
+dash | Botany is the study of... | Plants | Rocks
+dash | Opposite poles of a magnet... | Attract | Repel
+dash | Dolly the sheep was the first mammal to be... | Cloned from an adult cell | Sent into space
+dash | A baby has... bones than an adult | More | Fewer
+dash | Which is lighter? | Hydrogen | Oxygen
+dash | Which is a gas at room temperature? | Chlorine | Bromine
+dash | Rubber comes from a... | Tree | Animal
+dash | Pasteurisation uses... | Heat | Cold
+dash | Louis Pasteur was... | French | German
+dash | Marie Curie was born in... | Poland | France
+dash | Galileo was... | Italian | Greek
+dash | Smell is picked up by the... | Nose | Tongue
+dash | Insulin controls blood... | Sugar | Pressure
+dash | A thermostat controls... | Temperature | Speed
+dash | A prism splits white light into... | Colours | Shadows
+dash | Steel is mostly made of... | Iron | Tin
+dash | Tides are caused mostly by the... | Moon | Wind
+dash | The human appendix is attached to the... | Large intestine | Stomach
+dash | A kilometre is... than a mile | Shorter | Longer
+dash | Absolute zero is the... possible temperature | Lowest | Highest
+dash | Vitamin C is found in... | Oranges | Eggs
+dash | The cornea is part of the... | Eye | Heart
+dash | A volt measures... | Electric potential | Mass
+dash | An amp measures electric... | Current | Charge
+dash | Watts measure... | Power | Weight
+dash | Cholesterol is a type of... | Fat | Sugar
+dash | An earthquake's strongest shaking is nearest the... | Epicentre | Equator
+dash | Stalactites hang from the... | Roof | Floor
+dash | An X-ray is a form of... | Light | Sound
+dash | Amphibians usually lay eggs in... | Water | Trees
+dash | Chlorophyll helps plants absorb... | Light | Water
+dash | Penicillin came from a... | Mould | Beetle
+dash | Dust mites are a kind of... | Arachnid | Insect
+dash | The hottest flames are usually... | Blue | Red
+dash | The Richter scale is about... | Earthquakes | Storms
+dash | The Celsius scale puts boiling water at... | 100 | 212
+dash | A stethoscope listens to the... | Heart | Eyes
+dash | Nylon is... | Man-made | Found in nature
+dash | Granite is a type of... | Rock | Metal
+dash | Lightning is a form of... | Electricity | Fire
+dash | Tendons join muscle to... | Bone | Skin
+dash | The human body's normal temperature is about... | 37 C | 42 C
+dash | The kidneys make... | Urine | Blood
+
+# Way Back When
+1 | What did knights wear in battle? | Armour | Pyjamas | Overalls | Wetsuits
+1 | What was the name for a medieval stone fort with towers? | Castle | Barn | Cottage | Temple
+1 | Which queen reigned over Britain from 1952 to 2022? | Elizabeth II | Victoria | Anne | Mary II
+1 | Which sea robbers flew the Jolly Roger? | Pirates | Monks | Knights | Samurai
+1 | What did Romans call their long robe-like garment? | Toga | Kilt | Sari | Kimono
+2 | Who led the Soviet Union during the Second World War? | Joseph Stalin | Vladimir Lenin | Nikita Khrushchev | Leon Trotsky
+2 | Which French military leader was a teenage girl from Domremy? | Joan of Arc | Marie Antoinette | Catherine de Medici | Josephine
+2 | What was the name of the plan to blow up Parliament in 1605? | Gunpowder Plot | Popish Plot | Rye House Plot | Babington Plot
+2 | Which queen of Egypt had a son with Julius Caesar? | Cleopatra | Nefertiti | Hatshepsut | Nefertari
+2 | Which war was fought between the North and South in the US? | Civil War | War of 1812 | Korean War | Spanish-American War
+2 | What was the code name for the D-Day landings? | Operation Overlord | Operation Barbarossa | Market Garden | Operation Torch
+2 | Who was the longest-reigning king of France? | Louis XIV | Louis XVI | Henry IV | Francis I
+2 | Which wealthy trader from Venice travelled to China? | Marco Polo | Christopher Columbus | Amerigo Vespucci | John Cabot
+2 | Who refused to give up her bus seat in Montgomery in 1955? | Rosa Parks | Harriet Tubman | Maya Angelou | Coretta Scott King
+2 | Which civilization built Chichen Itza? | Maya | Inca | Olmec | Toltec
+3 | Who led the Franks to victory at Tours in 732? | Charles Martel | Pepin the Short | Clovis I | Otto I
+3 | Which treaty ended the US War of Independence in 1783? | Treaty of Paris | Treaty of Ghent | Treaty of Utrecht | Treaty of Vienna
+1 | Which Carthaginian war hero lost at Zama in 202 BC? | Hannibal | Hasdrubal | Hamilcar | Mago
+2 | Which Aztec emperor welcomed Cortes to Tenochtitlan in 1519? | Moctezuma II | Atahualpa | Pakal | Huascar
+3 | Which Scottish king was killed at Flodden? | James IV | James II | David II | Alexander III
+1 | Which country was ruled by the Romanovs? | Russia | Poland | Prussia | Sweden
+1 | Which English king was found under a Leicester car park? | Richard III | Henry I | Edward II | William II
+2 | In which city was Archduke Franz Ferdinand shot? | Sarajevo | Vienna | Belgrade | Budapest
+1 | Which ancient library city was founded by Alexander the Great? | Alexandria | Ephesus | Antioch | Pergamon
+list | Which of these people were Greek thinkers or writers? | Plato, Socrates, Aristotle, Homer, Sophocles, Euclid, Pythagoras, Herodotus | Cicero, Virgil, Confucius, Seneca, Ovid, Livy
+list | Which of these are wars? | Boer War, Crimean War, Korean War, Vietnam War, Falklands War, Gulf War, Punic Wars, Opium Wars | Diet of Worms, Magna Carta, Marshall Plan, Mayflower, New Deal, Entente Cordiale
+list | Which of these were kings of England or Britain? | William, Harold, Stephen, John, Charles, James, George, Edward | Ivan, Umberto, Otto, Ferdinand, Gustav, Leopold
+list | Which of these countries were on the Allied side by 1945? | Britain, Canada, United States, Soviet Union, Australia, China, France, Brazil | Germany, Japan, Hungary, Spain, Switzerland, Sweden
+number | How many years did Queen Elizabeth II reign, to the nearest year? | 70 | 40 | 90 | years
+number | How old was Tutankhamun when he became king, roughly? | 9 | 2 | 30 | years
+number | In what year was the Berlin Wall put up? | 1961 | 1945 | 1980 | 
+number | How many people signed the US Declaration of Independence? | 56 | 10 | 120 | 
+dash | The Bastille was a... | Prison | Palace
+dash | Mummies come from ancient... | Egypt | Rome
+dash | Pompeii was buried by a... | Volcano | Flood
+dash | Henry VIII was king of... | England | France
+dash | Winston Churchill was prime minister of... | Britain | Australia
+dash | The Great Fire of London started in a... | Bakery | Brewery
+dash | The Magna Carta was sealed at... | Runnymede | Hastings
+dash | The Trojan Horse was made of... | Wood | Stone
+dash | Which came first? | Stone Age | Iron Age
+dash | Which came first? | Ancient Egypt | Ancient Rome
+dash | Which came first? | First World War | Russian Civil War
+dash | Which came first? | The telephone | The television
+dash | Which came first? | The Magna Carta | The Mayflower
+dash | Julius Caesar was killed on the... of March | Ides | Eve
+dash | Brutus helped kill... | Julius Caesar | Nero
+dash | The Boston Tea Party protested a... | Tax | War
+dash | The Pony Express carried... | Mail | Gold
+dash | The Cold War was mainly between the US and the... | Soviet Union | British Empire
+dash | Wellington won at... | Waterloo | Trafalgar
+dash | Nelson won at... | Trafalgar | Waterloo
+dash | The Titanic sank in the... | Atlantic | Pacific
+dash | Boudica fought the... | Romans | Vikings
+dash | Attila led the... | Huns | Goths
+dash | Marie Antoinette died by... | Guillotine | Poison
+dash | The Bayeux Tapestry shows the conquest of... | England | France
+dash | Spartacus led a revolt of... | Slaves | Monks
+dash | Florence Nightingale was a... | Nurse | Spy
+dash | Al Capone ran his gang in... | Chicago | New York
+dash | Gandhi led India to independence from... | Britain | Portugal
+dash | Vesuvius is near... | Naples | Venice
+dash | Guy Fawkes Night is in... | November | March
+dash | Edward VIII gave up the throne to marry... | Wallis Simpson | Grace Kelly
+dash | The Zulu kingdom was in... | Southern Africa | West Africa
+dash | The Rosetta Stone is kept in... | London | Cairo
+dash | Prohibition in the US banned... | Alcohol | Tobacco
+dash | The Wild West outlaw Billy the Kid was shot by... | Pat Garrett | Wyatt Earp
+dash | The Gunfight at the O.K. Corral was in... | Tombstone | Dodge City
+dash | Hiroshima was bombed in... | 1945 | 1941
+dash | Ferdinand and Isabella ruled... | Spain | Portugal
+dash | The Terracotta Army guards a... | Tomb | Temple
+dash | Stonehenge is in... | England | Ireland
+dash | The Mughals built the... | Taj Mahal | Angkor Wat
+dash | The Parthenon is in... | Athens | Rome
+dash | The first Emperor of the French was... | Napoleon | Louis XVI
+dash | Caligula was a Roman... | Emperor | Poet
+dash | Rasputin was linked to the court of... | Russia | France
+dash | The Medici family ruled... | Florence | Venice
+dash | Catherine the Great ruled... | Russia | Sweden
+dash | The Alamo is in... | Texas | Arizona
+dash | Mount Rushmore shows four... | Presidents | Generals
+dash | The Enigma machine made... | Codes | Coins
+dash | The first Olympics were in ancient... | Greece | Rome
+dash | Machu Picchu was built by the... | Inca | Maya
+
+# Wild Things
+1 | Which animal is known for its trunk? | Elephant | Rhino | Hippo | Zebra
+1 | Which bird can turn its head almost all the way round? | Owl | Duck | Robin | Pigeon
+1 | What is a female lion called? | Lioness | Vixen | Tigress | Mare
+1 | Which animal carries its home on its back? | Tortoise | Badger | Otter | Frog
+1 | How many arms does an octopus have? | Eight | Six | Ten | Twelve
+1 | What sound does a wolf make at night? | Howl | Quack | Hiss | Chirp
+2 | Which bird is the symbol of the United States? | Bald eagle | Golden eagle | Turkey | Condor
+2 | What do you call an animal that is active at night? | Nocturnal | Diurnal | Dormant | Migratory
+2 | What is a male chicken called? | Rooster | Drake | Gander | Tom
+2 | Which big cat has stripes? | Tiger | Leopard | Cheetah | Puma
+2 | What is a baby goose called? | Gosling | Cygnet | Duckling | Poult
+2 | Which insects live in a mound with a queen, soldiers and workers and eat wood? | Termites | Wasps | Crickets | Locusts
+2 | Which animal is a road crossing named after? | Zebra | Okapi | Giraffe | Gnu
+2 | Which mammals build lodges from sticks? | Beavers | Otters | Moles | Badgers
+2 | What is the largest land animal? | African elephant | White rhino | Hippo | Giraffe
+3 | What is a group of lemurs called? | Conspiracy | Troop | Tangle | Chorus
+1 | Which bird builds a "bower" to impress a mate? | Bowerbird | Weaver | Hornbill | Lyrebird
+3 | What is a baby hare's home, a dip in the grass, called? | Form | Sett | Holt | Lodge
+2 | Which snake is the longest venomous snake in the world? | King cobra | Black mamba | Taipan | Gaboon viper
+1 | What do you call animals with pouches? | Marsupials | Monotremes | Rodents | Ungulates
+1 | Which fish can breathe air and "walk" on mud? | Mudskipper | Lamprey | Remora | Blenny
+2 | What is a male bee, wasp or ant's main job? | Mating | Nursing | Foraging | Building
+2 | What colour is a hippo's skin secretion, once called "blood sweat"? | Red | Blue | Green | Yellow
+list | Which of these are big cats or wild cats? | Lion, Jaguar, Ocelot, Lynx, Puma, Serval, Caracal, Margay | Jackal, Dingo, Hyena, Civet, Meerkat, Badger
+list | Which of these are fish? | Trout, Cod, Haddock, Pike, Marlin, Halibut, Perch, Carp | Squid, Prawn, Dolphin, Newt, Seal, Lobster
+list | Which of these are primates? | Gorilla, Lemur, Baboon, Tamarin, Gibbon, Chimpanzee, Macaque, Marmoset | Sloth, Koala, Raccoon, Red panda, Otter, Opossum
+list | Which of these are breeds of horse or pony? | Arabian, Clydesdale, Shetland, Mustang, Appaloosa, Shire, Lipizzaner, Exmoor | Hereford, Angus, Merino, Jersey, Dachshund, Holstein
+number | How many hearts does an octopus have? | 3 | 1 | 8 | 
+number | How many wings does a typical bee have? | 4 | 1 | 10 | 
+number | How many legs does an insect have? | 6 | 2 | 14 | 
+number | How many humps does a Bactrian camel have? | 2 | 0 | 7 | 
+number | How many days does it take a swan's eggs to hatch, roughly? | 36 | 10 | 90 | days
+number | How many toes does a cat usually have on its two front paws together? | 10 | 4 | 18 | toes
+dash | A foal is a baby... | Horse | Sheep
+dash | A lamb is a baby... | Sheep | Goat
+dash | A cub can be a baby... | Bear | Deer
+dash | A fawn is a baby... | Deer | Fox
+dash | A calf is a baby... | Cow | Pig
+dash | A group of cows is a... | Herd | Pack
+dash | A swarm is a group of... | Bees | Bears
+dash | An apiary keeps... | Bees | Birds
+dash | An aviary keeps... | Birds | Fish
+dash | Penguins live in the wild in the... | Antarctic | Arctic
+dash | Polar bears live in the... | Arctic | Antarctic
+dash | Which can fly? | Flamingo | Penguin
+dash | Which cannot fly? | Ostrich | Pelican
+dash | Which is a bird? | Puffin | Moth
+dash | Which has more legs? | Centipede | Beetle
+dash | A spider is an... | Arachnid | Insect
+dash | A whale breathes with... | Lungs | Gills
+dash | A shark breathes with... | Gills | Lungs
+dash | Sharks' skeletons are made of... | Cartilage | Bone
+dash | Camels store... in their humps | Fat | Water
+dash | An Arabian camel has... | One hump | Two humps
+dash | A dalmatian has... | Spots | Stripes
+dash | A dachshund is a kind of... | Dog | Cat
+dash | A Highland is a shaggy kind of... | Cow | Horse
+dash | A Shetland is a small... | Pony | Goat
+dash | A border collie is best known for herding... | Sheep | Ducks
+dash | Frogs drink mostly through their... | Skin | Mouth
+dash | Tarantulas are... | Hairy | Smooth
+dash | Crocodiles are closest related to... | Birds | Lizards
+dash | A mule's parents are a horse and a... | Donkey | Zebra
+dash | Male mosquitoes... | Don't bite people | Bite people
+dash | Wasps can sting... | Many times | Only once
+dash | Bats find their way using... | Sound | Smell
+dash | Which is a mammal? | Dolphin | Tuna
+dash | Which is a reptile? | Tortoise | Newt
+dash | Which is an amphibian? | Toad | Gecko
+dash | Daffodils grow from... | Bulbs | Acorns
+dash | Which tree loses its leaves in autumn? | Maple | Spruce
+dash | A cactus stores water in its... | Stem | Flowers
+dash | Orangutans are... | Apes | Monkeys
+dash | Kiwis lay very... eggs for their size | Large | Small
+dash | Salmon swim upstream to... | Spawn | Feed
+dash | The dingo is a wild dog of... | Australia | Africa
+dash | A stoat in its white winter coat is an... | Ermine | Otter
+dash | Cork is the bark of a kind of... | Oak | Pine
+dash | Raccoons are native to... | North America | Europe
+dash | A beluga is a white... | Whale | Bear
+dash | Sea otters sometimes hold... while they sleep | Paws | Fish
+dash | A chinchilla comes from the... | Andes | Alps
+dash | The poison dart frog is brightly... | Coloured | Lit
+dash | A stick insect looks like a... | Twig | Stone
+dash | A pangolin is covered in... | Scales | Feathers
+dash | A llama is related to the... | Camel | Sheep
+dash | Hibernating animals sleep through the... | Winter | Summer
+dash | A skunk's defence is its... | Smell | Speed
+dash | Porcupines defend themselves with... | Quills | Venom
+
+# Stage and Page
+1 | Who wrote the plays Hamlet and Macbeth? | William Shakespeare | Charles Dickens | Oscar Wilde | Mark Twain
+1 | What does a sculptor make? | Statues | Songs | Novels | Films
+1 | Which fairy-tale girl lost a glass slipper? | Cinderella | Rapunzel | Snow White | Goldilocks
+1 | Which story has a girl in a red hood and a wolf? | Little Red Riding Hood | Hansel and Gretel | The Snow Queen | Rapunzel
+1 | Who climbs a beanstalk? | Jack | Tom Thumb | Aladdin | Hansel
+1 | Which bear loves honey and lives in the Hundred Acre Wood? | Winnie-the-Pooh | Paddington | Baloo | Rupert
+1 | What do ballet dancers wear on their feet to dance on tiptoe? | Pointe shoes | Clogs | Sandals | Tap shoes
+2 | Who wrote The Hobbit? | J. R. R. Tolkien | C. S. Lewis | Philip Pullman | Terry Pratchett
+2 | Which bear from Peru loves marmalade? | Paddington | Baloo | Yogi | Rupert
+2 | Who wrote Matilda and The BFG? | Roald Dahl | Enid Blyton | David Walliams | Dr. Seuss
+2 | In which Shakespeare play are Titania and Oberon rulers of the fairies? | A Midsummer Night's Dream | The Tempest | Twelfth Night | As You Like It
+2 | Which musical is based on T. S. Eliot's poems about felines? | Cats | Grease | Evita | Wicked
+2 | Who wrote The Da Vinci Code? | Dan Brown | John Grisham | Stephen King | Tom Clancy
+2 | Which Spanish knight fights windmills? | Don Quixote | El Cid | Zorro | Don Juan
+2 | Which musical features Jean Valjean? | Les Miserables | Miss Saigon | Oliver! | Carousel
+2 | Who wrote The Handmaid's Tale's sequel, The Testaments? | Margaret Atwood | Alice Munro | Zadie Smith | Toni Morrison
+2 | Who wrote Love in the Time of Cholera? | Gabriel Garcia Marquez | Pablo Neruda | Isabel Allende | Octavio Paz
+1 | Which Dutch artist drew impossible staircases? | M. C. Escher | Piet Mondrian | Karel Appel | Theo van Doesburg
+2 | Who wrote The Catcher in the Rye? | J. D. Salinger | John Steinbeck | Harper Lee | Jack Kerouac
+3 | Which opera features the Queen of the Night? | The Magic Flute | Tosca | Aida | La Boheme
+1 | Which play has the line "To be, or not to be"? | Hamlet | Macbeth | Othello | King Lear
+2 | Who wrote Beloved? | Toni Morrison | Alice Walker | Maya Angelou | Zora Neale Hurston
+2 | Which painter is famous for red, yellow and blue blocks with black lines? | Piet Mondrian | Mark Rothko | Paul Klee | Joan Miro
+1 | Which novel opens with "Call me Ishmael"? | Moby-Dick | Treasure Island | Billy Budd | Kidnapped
+1 | Who wrote The Canterbury Tales? | Geoffrey Chaucer | John Milton | Thomas Malory | William Langland
+1 | Which ballet tells of a princess turned into a bird by a sorcerer? | Swan Lake | Giselle | Coppelia | The Firebird
+list | Which of these are fairy tales? | Cinderella, Rapunzel, Hansel and Gretel, Snow White, Rumpelstiltskin, The Frog Prince, Sleeping Beauty, Puss in Boots | Matilda, The Gruffalo, Jane Eyre, Coraline, Kidnapped, Emma
+list | Which of these are characters in Harry Potter? | Hermione, Dumbledore, Hagrid, Snape, Draco, Neville, Luna, Dobby | Gandalf, Katniss, Aslan, Samwise, Merlin, Lyra
+list | Which of these are types of dance? | Waltz, Tango, Foxtrot, Salsa, Ballet, Flamenco, Jive, Quickstep | Sonnet, Fresco, Aria, Collage, Haiku, Mosaic
+list | Which of these were written by Jane Austen or a Bronte? | Emma, Persuasion, Jane Eyre, Villette, Agnes Grey, Mansfield Park, Northanger Abbey, Wuthering Heights | Middlemarch, Rebecca, Bleak House, Dracula, Little Women, Tess
+number | How many dwarfs does Snow White live with? | 7 | 3 | 15 | 
+number | How many Musketeers become friends, once d'Artagnan joins? | 4 | 1 | 10 | 
+number | How many blind mice are in the nursery rhyme? | 3 | 1 | 10 | 
+number | In what year was The Lord of the Rings first published? | 1954 | 1935 | 1975 | 
+number | How many acts do Shakespeare's plays usually have? | 5 | 1 | 12 | 
+number | How many days did Phileas Fogg have to go round the world? | 80 | 30 | 200 | days
+number | In what year did Leonardo da Vinci die? | 1519 | 1400 | 1650 | 
+dash | Romeo's love was... | Juliet | Ophelia
+dash | Othello is tricked by... | Iago | Banquo
+dash | Macbeth is set in... | Scotland | Denmark
+dash | Hamlet is set in... | Denmark | Norway
+dash | Scrooge appears in... | A Christmas Carol | Oliver Twist
+dash | Fagin appears in... | Oliver Twist | Great Expectations
+dash | Mr. Darcy appears in... | Pride and Prejudice | Jane Eyre
+dash | Mr. Rochester appears in... | Jane Eyre | Emma
+dash | Captain Hook was hunted by a... | Crocodile | Shark
+dash | Peter Pan lives in... | Neverland | Narnia
+dash | The White Rabbit is in... | Alice in Wonderland | Peter Rabbit
+dash | Aslan is a... | Lion | Bear
+dash | Charlotte in Charlotte's Web is a... | Spider | Pig
+dash | Wilbur in Charlotte's Web is a... | Pig | Horse
+dash | Eeyore is a... | Donkey | Rabbit
+dash | The Gruffalo was written by... | Julia Donaldson | Eric Carle
+dash | The Mona Lisa hangs in... | Paris | Rome
+dash | Michelangelo's David is a... | Statue | Painting
+dash | Frida Kahlo was from... | Mexico | Spain
+dash | Salvador Dali painted melting... | Clocks | Candles
+dash | Claude Monet painted many... | Water lilies | Sunflowers
+dash | Edgar Degas often painted... | Dancers | Soldiers
+dash | Which is a musical? | Wicked | Hamlet
+dash | The Phantom of the Opera lives beneath a... in Paris | Theatre | Cathedral
+dash | Quasimodo rang bells at... | Notre-Dame | Westminster
+dash | Mr. Hyde's other half is Dr... | Jekyll | Frankenstein
+dash | The Tin Man wants a... | Heart | Brain
+dash | The Scarecrow wants a... | Brain | Heart
+dash | The Lord of the Flies is about stranded... | Schoolboys | Sailors
+dash | An autobiography is written by... | The person themselves | Someone else
+dash | Which is nonfiction? | A biography | A novel
+dash | Terry Pratchett wrote... | Discworld | Narnia
+dash | Stephen King wrote... | It | Dracula
+dash | The Hunger Games was written by... | Suzanne Collins | Stephenie Meyer
+dash | Twilight's Edward is a... | Vampire | Werewolf
+dash | Huckleberry Finn travels on a... | Raft | Horse
+dash | A soliloquy is spoken by... | One actor | A crowd
+dash | Upstage means towards the... | Back of the stage | Audience
+dash | Actors say "break a..." | Leg | Arm
+dash | Origami came to fame in... | Japan | India
+dash | Ceramics are made from... | Clay | Wax
+dash | Watercolours are thinned with... | Water | Oil
+dash | The Louvre is an... | Art museum | Opera house
+dash | La Traviata is an... | Opera | Ballet
+dash | Swan Lake is a... | Ballet | Opera
+dash | Tintin was created by... | Herge | Uderzo
+dash | Asterix comes from... | Gaul | Greece
+dash | Which was written first? | The Iliad | The Aeneid
+
+# Game On
+1 | Which sport uses a hoop and a backboard? | Basketball | Tennis | Golf | Boxing
+1 | What shape is a baseball infield called? | Diamond | Circle | Triangle | Star
+1 | What do you use to hit a tennis ball? | Racket | Bat | Stick | Club
+1 | Which sport has touchdowns and quarterbacks? | American football | Baseball | Cricket | Netball
+1 | In which sport do you try to sink a ball in 18 holes? | Golf | Croquet | Pool | Bowls
+1 | Which piece can you win a chess game by trapping? | King | Queen | Pawn | Rook
+1 | Which game has a double-six tile? | Dominoes | Chess | Darts | Bingo
+1 | Which event has runners pass a baton? | Relay | Hurdles | Marathon | Sprint
+2 | Which Olympics feature skiing and skating? | Winter Games | Summer Games | Asian Games | Pan Am Games
+2 | How long is a soccer match, without extra time? | 90 minutes | 60 minutes | 80 minutes | 100 minutes
+2 | Which tennis tournament is played in Melbourne? | Australian Open | US Open | French Open | Wimbledon
+2 | In bowling, what is knocking down all ten pins in two balls called? | Spare | Strike | Turkey | Gutter
+2 | Which country plays its home rugby at Murrayfield? | Scotland | Wales | Ireland | England
+2 | Which basketball star wore number 23 for the Chicago Bulls? | Michael Jordan | Magic Johnson | Larry Bird | Scottie Pippen
+2 | Which hockey legend was nicknamed "The Great One"? | Wayne Gretzky | Gordie Howe | Mario Lemieux | Bobby Orr
+2 | Which swimming stroke is the fastest? | Front crawl | Butterfly | Backstroke | Breaststroke
+1 | In triathlon, what does T1 mean? | Swim-to-bike change | First lap | Top time trial | Bike-to-run change
+1 | Which boxer beat George Foreman in the "Rumble in the Jungle"? | Muhammad Ali | Joe Frazier | Ken Norton | Sonny Liston
+1 | Which country does the martial art capoeira come from? | Brazil | Angola | Portugal | Cuba
+1 | What is the name of the trophy for the men's cricket series between England and Australia? | The Ashes | The Urn Cup | Border Shield | The Oval
+2 | Which gymnast scored the first perfect 10 at an Olympics, in 1976? | Nadia Comaneci | Olga Korbut | Mary Lou Retton | Nellie Kim
+2 | Which hockey award goes to the playoffs' most valuable player? | Conn Smythe Trophy | Norris Trophy | Calder Trophy | Art Ross Trophy
+list | Which of these are Summer Olympic sports? | Rowing, Fencing, Judo, Diving, Archery, Handball, Sailing, Badminton | Luge, Curling, Bobsleigh, Darts, Snooker, Biathlon
+list | Which of these are words from chess? | Rook, Bishop, Knight, Pawn, Checkmate, Castling, Stalemate, En passant | Trump, Bullseye, Love, Birdie, Joker, Googly
+list | Which of these are cycling words? | Peloton, Derailleur, Cadence, Crankset, Saddle, Cassette, Sprocket, Domestique | Mulligan, Googly, Scrum, Bunker, Rebound, Tee
+list | Which of these are poker hands? | Pair, Flush, Straight, Full house, Two pair, Royal flush, High card, Three of a kind | Trump, Trick, Rubber, Grand slam, Meld, Yarborough
+number | How many players are on the court for one volleyball team? | 6 | 2 | 14 | 
+number | How many holes does a standard bowling ball have? | 3 | 1 | 8 | 
+number | How long is the men's high hurdles race at the Olympics, in metres? | 110 | 60 | 200 | m
+number | How many players are in a baseball team's batting order? | 9 | 4 | 18 | 
+number | How long is the run leg of an Olympic-distance triathlon, in kilometres? | 10 | 3 | 25 | km
+dash | The World Series is in... | Baseball | Basketball
+dash | Wayne Gretzky played... | Ice hockey | Lacrosse
+dash | Serena Williams played... | Tennis | Golf
+dash | Lewis Hamilton drives in... | Formula One | NASCAR
+dash | Lionel Messi comes from... | Argentina | Portugal
+dash | Cristiano Ronaldo comes from... | Portugal | Spain
+dash | The All Blacks play... | Rugby | Cricket
+dash | The Toronto Blue Jays play... | Baseball | Hockey
+dash | The Toronto Raptors play... | Basketball | Soccer
+dash | The Montreal Canadiens play... | Hockey | Baseball
+dash | A hole in one happens in... | Golf | Bowling
+dash | An uppercut is a... | Punch | Kick
+dash | The French Open is played on... | Clay | Grass
+dash | A pawn can move two squares on its... | First move | Last move
+dash | The Tour's best climber wears... | Polka dots | White
+dash | The Tour's points leader wears... | Green | Yellow
+dash | An Ironman ends with a... | Marathon | Swim
+dash | A triathlon starts with a... | Swim | Bike
+dash | A wetsuit helps you... | Float | Sink
+dash | Drafting behind another rider saves... | Energy | Water
+dash | A peloton is a group of... | Cyclists | Rowers
+dash | In curling, sweeping makes the stone go... | Farther | Shorter
+dash | In tennis, zero is called... | Love | Duck
+dash | In cricket, zero is called a... | Duck | Love
+dash | The decathlon has... events | Ten | Seven
+dash | The heptathlon has... events | Seven | Ten
+dash | Sumo wrestling comes from... | Japan | China
+dash | Taekwondo comes from... | Korea | Japan
+dash | The Olympic flame is lit in... | Greece | France
+dash | The 2012 Summer Olympics were in... | London | Rio
+dash | The 2016 Summer Olympics were in... | Rio de Janeiro | Tokyo
+dash | The 2024 Summer Olympics were in... | Paris | Los Angeles
+dash | In Monopoly, passing Go earns... | 200 | 100
+dash | Rummy is a... | Card game | Board game
+dash | Which card is higher in most games? | Queen | Jack
+dash | A royal flush is a hand in... | Poker | Bridge
+dash | In poker, a flush means all one... | Suit | Number
+dash | Mahjong uses... | Tiles | Cards
+dash | A figure skater might do a triple... | Axel | Slalom
+dash | Cricket and baseball both use a... | Bat | Racket
+dash | A goalkeeper in soccer can use their... | Hands | Stick
+dash | Wrestlers try to... their opponent | Pin | Tag
+dash | In hockey, the puck is made of... | Rubber | Wood
+dash | In Jenga you pull out... | Blocks | Cards
+dash | Operation's patient has a buzzing red... | Nose | Ear
+dash | Twister is played on a... | Mat | Table
+dash | Uno's most hated card is Draw... | Four | Six
+dash | Ticket to Ride is about... | Trains | Buses
+
+# Level Up
+1 | Which plumber wears red and jumps on Goombas? | Mario | Luigi | Wario | Sonic
+1 | Which creature explodes near you in Minecraft? | Creeper | Zombie | Skeleton | Cow
+1 | Which game has you slice flying fruit? | Fruit Ninja | Angry Birds | Candy Crush | Temple Run
+1 | What do you launch at pigs in a famous mobile game? | Angry birds | Bananas | Rockets | Cars
+2 | What is the name of Mario's dinosaur friend? | Yoshi | Birdo | Bowser | Toad
+2 | Which Pokemon is number 25 and a yellow mouse? | Pikachu | Raichu | Meowth | Psyduck
+2 | What is the name of Sonic's two-tailed fox friend? | Tails | Knuckles | Shadow | Silver
+2 | Which fighting game has the move "Get over here!"? | Mortal Kombat | Tekken | Street Fighter | Killer Instinct
+2 | In which game do you build and run a virtual family's life? | The Sims | SimCity | Stardew Valley | Civilization
+2 | Which strategy series has Gandhi, famously keen on nuclear weapons? | Civilization | Age of Empires | Total War | StarCraft
+2 | Which battle royale features "Victory Royale" screens? | Fortnite | Apex Legends | PUBG | Warzone
+2 | Which game has a chunky blue Mega hero who fights robot masters? | Mega Man | Metroid | Contra | Bomberman
+2 | What item makes you invincible in Mario games? | Super Star | Fire Flower | Mushroom | Coin
+1 | In Halo, what is the name of Master Chief's AI companion? | Cortana | GLaDOS | SHODAN | EDI
+2 | Which city is the setting of BioShock? | Rapture | Columbia | Dunwall | City 17
+3 | Which developer made Hollow Knight? | Team Cherry | Playdead | Moon Studios | Yacht Club Games
+1 | In Zelda, what is the green gem currency called? | Rupees | Gil | Bells | Zenny
+1 | What is the currency in Animal Crossing? | Bells | Coins | Rupees | Leaves
+2 | What is the currency in Final Fantasy games? | Gil | Zeni | Gald | Munny
+2 | Who is the main villain of Street Fighter II? | M. Bison | Sagat | Vega | Akuma
+3 | Which space trader game from 1984 had wireframe ships? | Elite | Asteroids | Galaga | Defender
+1 | Which console did Sega launch in 1998 in Japan, its last? | Dreamcast | Saturn | Mega Drive | Game Gear
+list | Which of these are Mario characters? | Luigi, Peach, Toad, Yoshi, Daisy, Wario, Rosalina, Waluigi | Zelda, Tails, Kirby, Samus, Ness, Falco
+list | Which of these are Sega games or series? | Sonic, Streets of Rage, Golden Axe, Yakuza, Virtua Fighter, Out Run, Shenmue, Crazy Taxi | Zelda, Metroid, Tekken, Pikmin, F-Zero, Halo
+list | Which of these are things in Minecraft? | Creeper, Redstone, Enderman, Obsidian, Nether, Elytra, Ghast, Pickaxe | Rupee, Goomba, Pokeball, Portal gun, Hylian shield, Medkit
+list | Which of these are shooter games? | Doom, Halo, Overwatch, Call of Duty, Counter-Strike, Quake, Destiny, Half-Life | Tetris, Myst, Journey, Pong, FIFA 98, Celeste
+number | In what year was the first Super Mario Bros. released? | 1985 | 1975 | 1996 | 
+number | How many Chaos Emeralds are there in Sonic games? | 7 | 3 | 15 | 
+number | In what year did Pokemon Go come out? | 2016 | 2006 | 2022 | 
+number | How many badges do you need before the Pokemon League in the original games? | 8 | 3 | 18 | 
+number | In what year was the first Halo game released? | 2001 | 1992 | 2010 | 
+number | How many squares are in the grid of a Minecraft crafting table? | 9 | 4 | 25 | squares
+dash | Princess Peach's castle is in the... Kingdom | Mushroom | Flower
+dash | Bowser is a kind of... | Turtle | Bat
+dash | Toad looks like a... | Mushroom | Frog
+dash | Kirby copies powers by... | Swallowing enemies | Punching enemies
+dash | Donkey Kong likes... | Bananas | Peanuts
+dash | Samus appears in... | Metroid | Zelda
+dash | Fox McCloud is a... | Pilot | Chef
+dash | Steve is the hero of... | Minecraft | Roblox
+dash | Kratos first fought the gods of... | Greece | Egypt
+dash | Nathan Drake hunts... | Treasure | Ghosts
+dash | Doom's enemies are... | Demons | Pirates
+dash | Which came out first? | Pong | Pac-Man
+dash | Which came out first? | Tetris | The Sims
+dash | Which came out first? | PlayStation | Xbox
+dash | Which came out first? | Game Boy | Nintendo DS
+dash | Which came out first? | Nintendo Wii | Nintendo Switch
+dash | Which came out first? | Super Mario Bros. | Sonic the Hedgehog
+dash | The Nintendo DS had... | Two screens | One screen
+dash | The Wii Remote was controlled by... | Movement | Voice
+dash | The Xbox 360's camera add-on was... | Kinect | Eye Toy
+dash | DualShock controllers are for... | PlayStation | Xbox
+dash | Speedrunners try to finish a game... | Quickly | Without dying once
+dash | An NPC is a... character | Computer-controlled | Player's
+dash | XP stands for... points | Experience | Extra
+dash | HP usually stands for... points | Hit | Hero
+dash | RPG stands for role-playing... | Game | Group
+dash | FPS can mean first-person... | Shooter | Story
+dash | A "noob" is a... | Beginner | Champion
+dash | Tetris pieces fall... | Down | Up
+dash | A Tetris piece has... squares | Four | Five
+dash | Clearing four lines at once is called a... | Tetris | Quad jump
+dash | In Pac-Man you eat... | Dots | Bricks
+dash | In Space Invaders you shoot... | Aliens | Asteroids
+dash | Frogger crosses a... | Road and river | Desert
+dash | Q*bert hops on a... | Pyramid | Boat
+dash | Crash Bandicoot spins to... | Break crates | Fly
+dash | Spyro is a... | Dragon | Dinosaur
+dash | Cuphead's brother is... | Mugman | Bowlboy
+dash | Skyrim's heroes are called... | Dragonborn | Demigods
+dash | Among Us is set mostly on a... | Spaceship | Submarine
+dash | Fall Guys look like... | Jelly beans | Penguins
+dash | Stardew Valley starts when you inherit a... | Farm | Hotel
+dash | In The Sims, a green... hovers overhead | Diamond | Star
+dash | Wario drives a... | Motorbike | Submarine
+dash | Charizard breathes... | Fire | Water
+dash | Squirtle is a... type | Water | Grass
+dash | Eevee is famous for having many... | Evolutions | Tails
+dash | Pokemon Go is played while... | Walking about | Sitting still
+dash | Ganon wants the... | Triforce | Chaos Emeralds
+dash | The Legend of Zelda's Link wears a green... | Tunic | Cape
+dash | Yoshi lays... | Eggs | Coins
+dash | A joystick is used to... | Control a game | Save a game
+dash | Game Over means you've... | Lost | Won
+dash | Co-op games are played... | Together | Against each other
+dash | Early access games are... | Unfinished | Free
+dash | Esports are... competitions | Video game | Outdoor
+dash | Halo's enemies are the... | Covenant | Combine
+
+# Pipes and Drums
+1 | What is worn with a kilt, hanging at the front? | Sporran | Apron | Scarf | Medal
+1 | Which drum is the biggest in a pipe band? | Bass drum | Snare drum | Tenor drum | Bongo
+1 | What do you call the person who plays the bagpipes? | Piper | Fifer | Bugler | Harper
+1 | Which bird's feathers traditionally decorate a feather bonnet? | Ostrich | Robin | Penguin | Kiwi
+2 | Which finger exercises do pipers practise on a small instrument without a bag? | Practice chanter | Tin whistle | Recorder | Ocarina
+2 | Which kind of music has a "theme and variations" called an urlar and crunluath? | Piobaireachd | Reel | Hornpipe | Polka
+2 | Which lively dance shares its name with a fast type of pipe tune? | Reel | Waltz | Tango | Minuet
+2 | On which day do many Scots celebrate their patron saint, 30 November? | St Andrew's Day | St Patrick's Day | St George's Day | St David's Day
+2 | What is the national flower of Scotland? | Thistle | Rose | Daffodil | Shamrock
+2 | Which Scottish tune is played at midnight on New Year's Eve? | Auld Lang Syne | Scotland the Brave | Loch Lomond | Highland Laddie
+2 | What are the long pipes that rest on a piper's shoulder? | Drones | Chanters | Reeds | Stocks
+2 | Which drummers are known for swinging and twirling soft mallets? | Tenor drummers | Snare drummers | Bass drummers | Lead drummers
+2 | What do pipers fit onto their drones to help set the pitch by eye? | Electronic tuner | Compass | Metronome | Mute
+2 | What are the pleats of a kilt usually worn at? | The back | The front | The left side | Both sides
+2 | Which month are the Glenfiddich championships usually held in? | October | April | June | January
+2 | What is the Scottish New Year's celebration called? | Hogmanay | Beltane | Samhain | Lammas
+3 | Which movement follows the taorluath in a piobaireachd? | Crunluath | Urlar | Siubhal | Dithis
+3 | The MacCrimmons ran their piping college at which place on Skye? | Boreraig | Armadale | Dunvegan | Portree
+2 | What kind of reed do most sets of drones use? | Single | Double | Triple | None
+2 | What is the note above low A on the Highland chanter? | B | C | D | High G
+3 | Which embellishment is a quick run of low notes before landing on D? | Throw on D | Birl | Doubling on E | Tachum
+2 | What does "Slainte mhath" mean? | Good health | Good night | Well played | Welcome home
+1 | Which part joins the chanter to the bag? | Stock | Ferrule | Bush | Tuning pin
+1 | Which castle sits at the end of Edinburgh's Royal Mile? | Edinburgh Castle | Stirling Castle | Holyrood Castle | Balmoral
+list | Which of these are parts of Highland dress? | Kilt, Sporran, Hose, Ghillie brogues, Plaid, Flashes, Kilt pin, Sgian-dubh | Sombrero, Kimono, Toga, Poncho, Sari, Spurs
+list | Which of these are notes on the Highland chanter? | Low G, Low A, B, C, D, E, F, High G | Low D, Middle H, High C, Low E, High B, Low F
+list | Which of these are Scottish towns or cities? | Perth, Dundee, Oban, Stirling, Inverness, Aberdeen, Fort William, Paisley | Cardiff, Leeds, Belfast, Galway, Exeter, Swansea
+number | How many drones do Highland pipes have in total? | 3 | 1 | 9 | 
+number | How many tenor drones are on a set of Highland pipes? | 2 | 0 | 7 | 
+number | How many beats are in a bar of a 3/4 retreat march? | 3 | 1 | 8 | 
+number | How many beats are in a bar of a 2/4 march? | 2 | 1 | 9 | 
+number | On which day of January is Burns Night? | 25 | 1 | 31 | 
+dash | A pipe band's leader is the pipe... | Major | General
+dash | A drum corps is led by the... drummer | Lead | First
+dash | Highland Laddie is a... | March | Waltz
+dash | Flower of Scotland is often sung at... | Rugby matches | Chess matches
+dash | Which is a pipe tune? | The Black Bear | The Blue Danube
+dash | Kilts are traditionally made from... | Wool | Silk
+dash | The sgian-dubh is a small... | Knife | Drum
+dash | Ghillie brogues are a kind of... | Shoe | Hat
+dash | A plaid is worn over the... | Shoulder | Knee
+dash | Spats cover the... | Shoes | Hands
+dash | The bass drone is the... one | Longest | Shortest
+dash | Moisture in the pipes makes them... | Harder to tune | Louder
+dash | Pipers warm up before playing to help... | Tuning | Marching
+dash | Before a contest a band must... | Tune up | Paint its drums
+dash | Competition bands usually play in a... | Circle | Square
+dash | Pipe band contests are graded... to 4 | 1 | 10
+dash | The World Pipe Band Championships are held on... | Glasgow Green | Arthur's Seat
+dash | Highland dancers often dance to... | Bagpipes | Harp
+dash | The Highland Fling is danced on... | One spot | A long line
+dash | Tossing the caber uses a... | Tree trunk | Stone
+dash | Haggis is often served with neeps and... | Tatties | Rice
+dash | Robert Burns wrote... | Tam o' Shanter | Ivanhoe
+dash | Ireland's elbow pipes are the... pipes | Uilleann | Northumbrian
+dash | Galicia's bagpipe is the... | Gaita | Zampogna
+dash | Italy's southern bagpipe is the... | Zampogna | Gaita
+dash | A fiddle is a... | Violin | Cello
+dash | A bodhran is an Irish... | Drum | Flute
+dash | A harp on Scottish folk stages is a... | Clarsach | Bouzouki
+dash | A lone piper often ends the Edinburgh... | Tattoo | Marathon
+dash | A piper at a haggis supper plays it... | In | Out of town
+dash | Loch Ness is near... | Inverness | Dundee
+dash | Bannockburn was won by... | Scotland | England
+dash | Hornpipes sound... | Bouncy | Mournful
+dash | A piper's left hand is usually on the... | Top of the chanter | Bottom of the chanter
+dash | High A is played with the... hand | Upper | Lower
+dash | Synthetic drone reeds need less... | Upkeep | Tuning
+dash | Holyrood Palace is in... | Edinburgh | Glasgow
+dash | Arthur's Seat is a... in Edinburgh | Hill | Chair
+dash | Balmoral Castle is a home of the... | Royal family | MacDonalds
+dash | Nova Scotia means New... | Scotland | England
+dash | A sporran does the job of a... | Pocket | Hat
+dash | A clan chief leads a... | Family group | Pipe band
+dash | The Stone of Destiny is linked to... | Crowning kings | Pipe tuning
+dash | A Scottish loch is a... | Lake | Hill
+dash | A glen is a... | Valley | Mountain
+dash | A "bairn" is a... | Child | Barn
+dash | A "lassie" is a... | Girl | Dog
+dash | "Aye" means... | Yes | No
+dash | A "dram" is a small drink of... | Whisky | Milk
+dash | William Wallace won at... Bridge | Stirling | London
+dash | Mel Gibson played William... | Wallace | Bruce
+dash | Shortbread is made from butter, sugar and... | Flour | Oats
+dash | Irn-Bru is a Scottish... | Fizzy drink | Whisky
+dash | Cullen skink is a... | Soup | Pudding
+dash | Edinburgh rock is a kind of... | Sweet | Granite
+dash | The Flying Scotsman ran from London to... | Edinburgh | Cardiff
+dash | Tug-of-war and hammer throwing feature at Highland... | Games | Weddings
+dash | Pipes were long used by the army to... | Lead soldiers | Cook
+dash | A piper who marks time... | Marches on the spot | Counts aloud
+dash | A drum "roll" is made of... | Fast strokes | One hit
+dash | Drumsticks for snare are usually made of... | Wood | Glass
+dash | A crescendo gets... | Louder | Slower
+
+# Second Helpings
+1 | What is the main ingredient of an omelette? | Eggs | Flour | Rice | Potatoes
+1 | Which vegetable makes you cry when you chop it? | Onion | Carrot | Cucumber | Lettuce
+1 | What is spaghetti a kind of? | Pasta | Bread | Rice | Cheese
+1 | Which yellow fruit do you peel before eating? | Banana | Grape | Plum | Cherry
+1 | What do you spread on toast that is made by bees? | Honey | Jam | Butter | Marmite
+1 | Which country gave the world pizza? | Italy | Spain | France | Brazil
+1 | Which meal comes first in the day? | Breakfast | Lunch | Supper | Dinner
+1 | Which vegetable is orange and good with a dip? | Carrot | Celery | Radish | Turnip
+2 | What is the main ingredient of coleslaw? | Cabbage | Lettuce | Spinach | Kale
+2 | Which fruit is used to make a traditional tarte Tatin? | Apple | Pear | Cherry | Plum
+2 | What type of food is a portobello? | Mushroom | Pepper | Cheese | Bean
+2 | Which country is goulash from? | Hungary | Germany | Poland | Greece
+2 | Which vegetable is in a classic Greek spanakopita? | Spinach | Courgette | Leek | Kale
+2 | What do you call an egg cooked in water without its shell? | Poached | Boiled | Scrambled | Coddled
+2 | Which seeds are on top of a typical burger bun? | Sesame | Poppy | Sunflower | Pumpkin
+2 | What is the Spanish cold tomato soup called? | Gazpacho | Paella | Tortilla | Sangria
+2 | Which drink is flavoured with hops? | Beer | Wine | Cider | Brandy
+2 | What is wasabi usually served with? | Sushi | Pizza | Tacos | Curry
+1 | Which vitamin did sailors need from limes to avoid scurvy? | Vitamin C | Vitamin A | Vitamin D | Vitamin B12
+2 | What is the French term for food prepared before cooking starts? | Mise en place | Sous vide | En croute | Au gratin
+1 | Which cheese is traditionally used on a Margherita pizza? | Mozzarella | Parmesan | Ricotta | Provolone
+1 | What is the main ingredient of dal? | Lentils | Rice | Potato | Okra
+2 | Which country does rooibos tea come from? | South Africa | India | Morocco | Kenya
+1 | Which part of the plant is cinnamon? | Bark | Root | Seed | Leaf
+2 | What is the Japanese stock made with kelp and dried fish called? | Dashi | Mirin | Ponzu | Tare
+2 | Which cut of beef is used for a classic Chateaubriand? | Tenderloin | Brisket | Rump | Flank
+2 | Which pasta's name means "little ears"? | Orecchiette | Vermicelli | Penne | Fusilli
+1 | Which fungus is hunted with trained dogs or pigs? | Truffle | Morel | Chanterelle | Shiitake
+list | Which of these are pasta shapes? | Penne, Fusilli, Rigatoni, Farfalle, Linguine, Orzo, Macaroni, Tagliatelle | Focaccia, Ciabatta, Gelato, Pesto, Risotto, Polenta
+list | Which of these are kinds of bean or pea? | Kidney, Pinto, Lima, Edamame, Black-eyed, Navy, Broad, Runner | Coffee, Jelly, Vanilla, Cocoa, Castor sugar, Barley
+list | Which of these are desserts? | Tiramisu, Pavlova, Baklava, Cheesecake, Trifle, Eclair, Panna cotta, Sorbet | Quiche, Gazpacho, Samosa, Risotto, Coleslaw, Ratatouille
+list | Which of these are vegetables you'd find in a stir-fry or roast? | Carrot, Broccoli, Leek, Parsnip, Cabbage, Turnip, Cauliflower, Kale | Mango, Papaya, Lychee, Fig, Raspberry, Melon
+number | How many eggs are in a dozen? | 12 | 6 | 24 | 
+number | How many grams are in a kilogram? | 1000 | 100 | 2500 | g
+number | How many tablespoons are in a quarter of a US cup? | 4 | 1 | 12 | 
+number | At how many degrees Celsius does sugar syrup reach the hard-crack stage, roughly? | 150 | 60 | 260 | degrees C
+number | How many minutes does it take to soft-boil an egg, usually? | 6 | 1 | 18 | minutes
+number | In what year was sliced bread first sold by machine in the US? | 1928 | 1880 | 1970 | 
+number | How many calories are in a gram of fat? | 9 | 2 | 20 | 
+dash | Guacamole is... | Green | Red
+dash | Salsa is Spanish for... | Sauce | Spicy
+dash | Tofu comes from... | Soybeans | Milk
+dash | Prunes are dried... | Plums | Grapes
+dash | Which has more sugar? | A ripe banana | A lemon
+dash | Mozzarella was first made from... milk | Buffalo | Sheep
+dash | Brie comes from... | France | Italy
+dash | Gouda comes from... | Netherlands | Germany
+dash | Edam has a coat of red... | Wax | Pepper
+dash | Swiss cheese has... | Holes | Stripes
+dash | Tortillas are from... | Mexico | Morocco
+dash | Tapas are from... | Spain | Portugal
+dash | Bratwurst is a... | Sausage | Bread
+dash | A pretzel is shaped like a... | Knot | Star
+dash | A bagel is... before baking | Boiled | Frozen
+dash | Naan is a kind of... | Bread | Rice
+dash | Basmati is a kind of... | Rice | Lentil
+dash | Arborio rice is used for... | Risotto | Sushi
+dash | Sashimi is... | Raw fish | Fried rice
+dash | Teriyaki sauce is... | Sweet | Very hot
+dash | Kimchi comes from... | Korea | Japan
+dash | Peking duck comes from... | China | Thailand
+dash | Pad Thai is made with... | Noodles | Bread
+dash | Falafel is made from... | Chickpeas | Lamb
+dash | Halloumi is known for not... | Melting easily | Being salty
+dash | Saffron comes from a... | Crocus | Rose
+dash | Chocolate comes from... beans | Cacao | Coffee
+dash | White chocolate contains no... | Cocoa solids | Sugar
+dash | An espresso is... | Small and strong | Large and milky
+dash | A latte has a lot of... | Milk | Cream cheese
+dash | Decaf has less... | Caffeine | Sugar
+dash | Champagne is... wine | Sparkling | Still
+dash | Port comes from... | Portugal | Italy
+dash | Scotch whisky comes from... | Scotland | Ireland
+dash | Bourbon is mostly made from... | Corn | Potatoes
+dash | Cider can be made from pears, called... | Perry | Mead
+dash | Mead is made from... | Honey | Barley
+dash | A sous-chef is... | Second in command | A pastry cook
+dash | To julienne is to cut into... | Thin strips | Cubes
+dash | To blanch is to boil... | Briefly | For hours
+dash | Self-raising flour contains... | Baking powder | Yeast
+dash | Meringue is made from egg... | Whites | Yolks
+dash | Mayonnaise is made with egg... | Yolks | Shells
+dash | Custard is thickened with... | Eggs | Mustard
+dash | A Yorkshire pudding is usually... | Savoury | Sweet
+dash | Haggis contains... | Oats | Rice
+dash | Which is a root vegetable? | Parsnip | Broccoli
+dash | Which grows underground? | Potato | Pumpkin
+dash | A croissant is shaped like a... | Crescent | Square
+dash | Sourdough rises with a... | Starter | Stopper
+dash | A tagine is a dish from... | Morocco | India
+dash | Moussaka is from... | Greece | Spain
+dash | Jerk chicken is from... | Jamaica | Peru
+dash | Haggis, neeps and tatties come from... | Scotland | Wales
+dash | A pierogi is a... | Dumpling | Pancake
+dash | Fondue is dipped in melted... | Cheese | Butter
+dash | Sriracha is... | Hot sauce | Soy sauce
+dash | A mocktail has no... | Alcohol | Ice

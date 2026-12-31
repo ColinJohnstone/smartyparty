@@ -1,0 +1,242 @@
+name: Hard Mode
+
+
+# Turn It Up
+3 | Which British band recorded the 1979 album Unknown Pleasures? | Joy Division | The Cure | Gang of Four | Wire
+3 | Who composed the Goldberg Variations? | Johann Sebastian Bach | Domenico Scarlatti | Joseph Haydn | Georg Telemann
+3 | Which pianist is famous for his 1955 and 1981 recordings of the Goldberg Variations? | Glenn Gould | Vladimir Horowitz | Alfred Brendel | Arthur Rubinstein
+3 | What does the "k" number in a Mozart work's title refer to? | Kochel's catalogue | Its key | The year written | His publisher
+3 | Which composer wrote the Symphonie fantastique? | Hector Berlioz | Camille Saint-Saens | Cesar Franck | Paul Dukas
+3 | Which Radiohead album came right after OK Computer? | Kid A | Amnesiac | The Bends | Hail to the Thief
+3 | Which record producer created the "Wall of Sound"? | Phil Spector | George Martin | Quincy Jones | Brian Eno
+3 | Who composed the opera Peter Grimes? | Benjamin Britten | Michael Tippett | William Walton | Ralph Vaughan Williams
+3 | Which Beatles album was released last, in May 1970? | Let It Be | Abbey Road | The White Album | Yellow Submarine
+3 | What is the time signature of Dave Brubeck's Take Five? | 5/4 | 7/8 | 9/8 | 6/4
+3 | Who first recorded Hound Dog, years before Elvis Presley? | Big Mama Thornton | Bessie Smith | Etta James | Ma Rainey
+3 | Who composed 4'33", a piece where the musicians don't play a note? | John Cage | Philip Glass | Steve Reich | Karlheinz Stockhausen
+3 | Which Fleetwood Mac member wrote Go Your Own Way? | Lindsey Buckingham | Stevie Nicks | Christine McVie | Mick Fleetwood
+3 | What does the musical direction "rallentando" tell you to do? | Slow down gradually | Play very softly | Pluck the strings | Speed up gradually
+3 | What does "col legno" tell a string player to use? | The wood of the bow | A mute | Their thumb | Only the lowest string
+3 | Which composer wrote The Rite of Spring? | Igor Stravinsky | Sergei Prokofiev | Dmitri Shostakovich | Bela Bartok
+3 | Which Canadian band recorded Funeral in 2004? | Arcade Fire | Broken Social Scene | Metric | Wolf Parade
+3 | Which synthesizer maker built the TB-303 and TR-808? | Roland | Korg | Moog | Yamaha
+3 | Which key has six sharps? | F sharp major | B major | C sharp major | E major
+3 | Which punk band recorded London Calling? | The Clash | The Damned | Buzzcocks | The Jam
+3 | Which instrument did Jacqueline du Pre play? | Cello | Violin | Harp | Oboe
+3 | Who composed Finlandia? | Jean Sibelius | Edvard Grieg | Carl Nielsen | Niels Gade
+3 | Which 1967 album has a banana by Andy Warhol on its sleeve? | The Velvet Underground & Nico | Pet Sounds | Forever Changes | Disraeli Gears
+3 | Which opera contains the aria Nessun dorma? | Turandot | Tosca | Rigoletto | La traviata
+
+# Reel Talk
+3 | Who directed The 400 Blows? | Francois Truffaut | Jean-Luc Godard | Eric Rohmer | Louis Malle
+3 | Which film won the very first Best Picture Oscar? | Wings | The Jazz Singer | Metropolis | Cimarron
+3 | Who directed the 1927 film Metropolis? | Fritz Lang | F. W. Murnau | G. W. Pabst | Robert Wiene
+3 | What is the name of Kane's mansion in Citizen Kane? | Xanadu | Manderley | Tara | Shangri-La
+3 | Who directed Stalker and Solaris? | Andrei Tarkovsky | Sergei Eisenstein | Elem Klimov | Aleksandr Sokurov
+3 | What is the name of the spaceship in Alien? | Nostromo | Sulaco | Discovery One | Event Horizon
+3 | Which cinematographer won Oscars for Blade Runner 2049 and 1917? | Roger Deakins | Emmanuel Lubezki | Robert Richardson | Janusz Kaminski
+3 | Who directed In the Mood for Love? | Wong Kar-wai | Ang Lee | Zhang Yimou | John Woo
+3 | Who composed the score for The Good, the Bad and the Ugly? | Ennio Morricone | Nino Rota | Bernard Herrmann | Elmer Bernstein
+3 | Which film features the replicant hunter Rick Deckard? | Blade Runner | Total Recall | Minority Report | Gattaca
+3 | Who played the Joker in the 1960s Batman TV series? | Cesar Romero | Burgess Meredith | Frank Gorshin | Vincent Price
+3 | Which director made Breathless in 1960? | Jean-Luc Godard | Claude Chabrol | Francois Truffaut | Alain Resnais
+3 | Which Coen brothers film was their first? | Blood Simple | Raising Arizona | Fargo | Barton Fink
+3 | Who wrote the screenplay for Chinatown? | Robert Towne | William Goldman | Paddy Chayefsky | Paul Schrader
+3 | Which actor won the Best Actor Oscar for There Will Be Blood? | Daniel Day-Lewis | George Clooney | Johnny Depp | Viggo Mortensen
+3 | What is a "MacGuffin"? | An object that drives the plot | A sudden camera zoom | A fake movie set | A line added after filming
+3 | Which German film of 1922 was an unofficial version of Dracula? | Nosferatu | Vampyr | The Golem | Faust
+3 | Which film won Best Picture after La La Land was announced by mistake? | Moonlight | Arrival | Lion | Hidden Figures
+3 | In The Seventh Seal, what game does the knight play with Death? | Chess | Dice | Cards | Backgammon
+
+# Second Helpings
+3 | What is the Italian cured pork cheek used in carbonara called? | Guanciale | Pancetta | Bresaola | Culatello
+3 | Which chemical makes chillies hot? | Capsaicin | Piperine | Allicin | Gingerol
+3 | Which chemical compound gives black pepper its bite? | Piperine | Capsaicin | Vanillin | Menthol
+3 | Which grape is Chablis made from? | Chardonnay | Riesling | Sauvignon Blanc | Semillon
+3 | Which grape is used for Barolo? | Nebbiolo | Sangiovese | Barbera | Dolcetto
+3 | Which French mother sauce is made from white stock and a blond roux? | Veloute | Bechamel | Espagnole | Hollandaise
+3 | What is the name for the browning reaction between proteins and sugars? | Maillard reaction | Caramelisation | Fermentation | Emulsification
+3 | Which country does the soup called caldo verde come from? | Portugal | Spain | Brazil | Italy
+3 | Which sea creature's ink colours the Venetian risotto called risotto al nero? | Cuttlefish | Sea urchin | Octopus | Mussel
+3 | What are lardons? | Small strips of bacon | Sweet pastries | Pickled onions | Fried potatoes
+3 | Which spirit is used in a Sidecar? | Cognac | Rum | Tequila | Vodka
+3 | Which cocktail mixes gin, orange liqueur and lemon juice? | White Lady | Sidecar | Daiquiri | Mojito
+3 | What is the Ethiopian spice blend used in doro wat called? | Berbere | Ras el hanout | Garam masala | Za'atar
+3 | Which country does the fermented soybean dish tempeh come from? | Indonesia | Japan | Korea | Thailand
+3 | What does "al pastor" describe in Mexican cooking? | Spit-grilled marinated pork | Slow-cooked goat | Fried fish | Stuffed peppers
+3 | Which acid is mostly found in vinegar? | Acetic acid | Lactic acid | Tartaric acid | Malic acid
+3 | Which acid builds up when milk turns into yogurt? | Lactic acid | Acetic acid | Citric acid | Oxalic acid
+3 | Which animal's milk is genuine Roquefort made from? | Sheep | Goat | Cow | Buffalo
+3 | What is the wine region of Rioja's main red grape? | Tempranillo | Garnacha | Malbec | Monastrell
+3 | Which knife cut makes thin matchsticks of vegetables? | Julienne | Brunoise | Chiffonade | Paysanne
+3 | Which knife cut makes tiny, even dice? | Brunoise | Julienne | Batonnet | Chiffonade
+3 | What is halva traditionally made from in the Middle East? | Sesame paste | Chickpeas | Almond milk | Dates
+
+# True North
+3 | Which provincial capital is the farthest north? | Edmonton | Winnipeg | Regina | St. John's
+3 | Which prime minister served the longest in total? | William Lyon Mackenzie King | John A. Macdonald | Wilfrid Laurier | Pierre Trudeau
+3 | Which two provinces joined Canada in 1905? | Alberta and Saskatchewan | Manitoba and Alberta | British Columbia and Manitoba | Quebec and Ontario
+3 | What is the highest mountain in the Canadian Rockies? | Mount Robson | Mount Columbia | Mount Assiniboine | Mount Temple
+3 | What was the city of Kitchener, Ontario, called until 1916? | Berlin | Hamburg | Dresden | Vienna
+3 | Which city was called Bytown until 1855? | Ottawa | Toronto | Kingston | London
+3 | What was Toronto called before 1834? | York | Bytown | Fort William | Berlin
+3 | Which treaty of 1713 handed Britain mainland Nova Scotia and Newfoundland? | Treaty of Utrecht | Treaty of Paris | Treaty of Ghent | Jay Treaty
+3 | Who shared the 1923 Nobel Prize for insulin with Frederick Banting? | J. J. R. Macleod | Charles Best | James Collip | Norman Bethune
+3 | Which Ontario town is home to the Shaw Festival? | Niagara-on-the-Lake | Stratford | Elora | Gananoque
+3 | Which Canadian won the 1986 Nobel Prize in Chemistry? | John Polanyi | Gerhard Herzberg | Henry Taube | Michael Smith
+3 | Which waterway did Canada open in 1959 with the United States? | St. Lawrence Seaway | Rideau Canal | Trent-Severn Waterway | Lachine Canal
+3 | Which 1917 to 1918 crisis split English and French Canada over army service? | Conscription Crisis | Manitoba Schools Question | Pacific Scandal | King-Byng Affair
+3 | Who wrote the French words to O Canada? | Adolphe-Basile Routhier | Calixa Lavallee | Robert Stanley Weir | Emile Nelligan
+3 | Who composed the music of O Canada? | Calixa Lavallee | Adolphe-Basile Routhier | Healey Willan | Ernest MacMillan
+3 | Which rebel leader led the Upper Canada Rebellion of 1837? | William Lyon Mackenzie | Louis-Joseph Papineau | Robert Baldwin | Joseph Howe
+3 | Which UNESCO site in Alberta is rich in dinosaur fossils? | Dinosaur Provincial Park | Writing-on-Stone | Joggins Fossil Cliffs | Miguasha
+
+# On the Move
+3 | Which year did Concorde make its last commercial flight? | 2003 | 2000 | 1998 | 2006
+3 | Which aircraft did the Wright brothers fly at Kitty Hawk in 1903? | Wright Flyer | Silver Dart | Spirit of St. Louis | Bleriot XI
+3 | What was the first plane to fly in Canada, in 1909? | Silver Dart | Red Wing | June Bug | White Wing
+3 | What does the "GT" in a car's name stand for? | Gran Turismo | Grand Touring Team | Great Torque | General Transport
+3 | Which car company makes the Huayra? | Pagani | Koenigsegg | Lamborghini | Bugatti
+3 | Which country is the car maker Koenigsegg from? | Sweden | Finland | Denmark | Germany
+3 | Which carmaker made the DB5? | Aston Martin | Jaguar | Bentley | Lotus
+3 | Which ship was the first nuclear-powered submarine? | USS Nautilus | USS Triton | HMS Dreadnought | K-19
+3 | Who made the first solo flight around the world, in 1933? | Wiley Post | Amelia Earhart | Howard Hughes | Charles Kingsford Smith
+3 | What does a differential do in a car? | Lets wheels spin at different rates | Changes the gear ratio | Cools the engine | Boosts fuel pressure
+3 | Which engineer invented the rotary car engine later used by Mazda? | Felix Wankel | Rudolf Diesel | Nikolaus Otto | Gottlieb Daimler
+3 | What is the standard railway gauge in millimetres? | 1,435 | 1,067 | 1,520 | 1,676
+3 | Which motorcycle maker is based at Borgo Panigale in Bologna? | Ducati | Moto Guzzi | Aprilia | MV Agusta
+3 | Which canal joins the Baltic Sea to the North Sea across Germany? | Kiel Canal | Corinth Canal | Gota Canal | Mittelland Canal
+3 | Which airport has the code ORD? | Chicago O'Hare | Orlando | Oslo | Paris Orly
+3 | Which airline was the first to fly the Airbus A380 commercially? | Singapore Airlines | Emirates | Qantas | Lufthansa
+3 | Which Italian firm built the bodies of many Ferraris, and lends its name to a design house? | Pininfarina | Bertone | Zagato | Ghia
+3 | What part of a bicycle is a "cassette"? | The rear sprockets | The front chainrings | The brake pads | The headset bearings
+
+# Out There
+3 | What is the tallest volcano on Venus called? | Maat Mons | Olympus Mons | Arsia Mons | Pavonis Mons
+3 | What is the name of the largest moon of Neptune? | Triton | Nereid | Proteus | Titania
+3 | Which spacecraft first landed softly on a comet, in 2014? | Philae | Deep Impact | Stardust | Hayabusa
+3 | Which mission returned samples from the asteroid Bennu in 2023? | OSIRIS-REx | Hayabusa2 | Lucy | Psyche
+3 | What is the limit above which a white dwarf collapses called? | Chandrasekhar limit | Roche limit | Eddington limit | Hubble limit
+3 | What is the distance within which a moon would be torn apart by its planet called? | Roche limit | Chandrasekhar limit | Hill sphere | Event horizon
+3 | Who was the first person to walk in space? | Alexei Leonov | Ed White | Yuri Gagarin | Gherman Titov
+3 | Who was the first woman to walk in space? | Svetlana Savitskaya | Valentina Tereshkova | Kathryn Sullivan | Sally Ride
+3 | What is the brightest star in the constellation Lyra? | Vega | Altair | Deneb | Capella
+3 | Which three stars make up the Summer Triangle? | Vega, Deneb and Altair | Sirius, Procyon and Betelgeuse | Rigel, Vega and Spica | Antares, Altair and Arcturus
+3 | What is the brightest star in Bootes? | Arcturus | Spica | Regulus | Aldebaran
+3 | Which moon of Jupiter has the giant impact basin Valhalla? | Callisto | Ganymede | Europa | Io
+3 | Which astronomer studied Cepheid stars, finding a way to measure distances? | Henrietta Swan Leavitt | Annie Jump Cannon | Cecilia Payne-Gaposchkin | Jocelyn Bell Burnell
+3 | Who discovered the first pulsar in 1967 as a student? | Jocelyn Bell Burnell | Vera Rubin | Caroline Herschel | Henrietta Swan Leavitt
+3 | Which Apollo mission carried the first lunar rover? | Apollo 15 | Apollo 12 | Apollo 14 | Apollo 16
+3 | What was the name of the Apollo 11 command module? | Columbia | Eagle | Odyssey | Endeavour
+
+# Word Nerds
+3 | What is a word that is its own opposite, such as "cleave", called? | Contronym | Homograph | Oxymoron | Heteronym
+3 | What is the smallest unit of meaning in a language called? | Morpheme | Phoneme | Grapheme | Syllable
+3 | What is the smallest unit of sound in a language called? | Phoneme | Morpheme | Lexeme | Diphthong
+3 | What does "defenestrate" mean? | Throw out of a window | Remove a leaf | Strip of rank | Tear down a fence
+3 | What does "crepuscular" mean? | Active at twilight | Covered in scales | Slow to heal | Shaped like a crescent
+3 | What does "pulchritude" mean? | Beauty | Greed | Laziness | Punctuality
+3 | Which language does the word "orangutan" come from? | Malay | Swahili | Tamil | Portuguese
+3 | Which language does the word "coach" ultimately come from? | Hungarian | French | Czech | Dutch
+3 | What is a "tmesis"? | A word put inside another | A word spelt backwards | A silent first letter | A missing verb
+3 | What is a "lipogram"? | Writing that avoids a letter | A poem of one line | A word in two languages | A secret alphabet
+3 | What does "e.g." stand for? | Exempli gratia | Ex grege | Et generalis | Exemplum gradus
+3 | Which two letters are joined in the symbol called "ash"? | A and E | O and E | S and Z | T and H
+3 | Which Old English letter stood for the "th" sound and looks like a p with a tall stem? | Thorn | Wynn | Yogh | Ash
+3 | Which language isolate is spoken in northern Spain and southwest France? | Basque | Catalan | Occitan | Breton
+
+# Myths and Monsters
+3 | Who built the Labyrinth for King Minos? | Daedalus | Icarus | Hephaestus | Theseus
+3 | Which of the Fates cuts the thread of life? | Atropos | Clotho | Lachesis | Nemesis
+3 | Which river of the Greek underworld makes the dead forget? | Lethe | Styx | Acheron | Phlegethon
+3 | Who was the mother of Achilles? | Thetis | Hera | Leda | Hecuba
+3 | What is Odin's spear called? | Gungnir | Mjolnir | Gae Bulg | Tyrfing
+3 | Which blind Norse god is tricked into killing Baldr? | Hodr | Tyr | Heimdall | Freyr
+3 | Which Irish hero is known as the Hound of Ulster? | Cu Chulainn | Finn MacCool | Lugh | Diarmuid
+3 | Which Welsh collection of tales includes Pwyll and Branwen? | The Mabinogion | The Ulster Cycle | The Kalevala | The Prose Edda
+3 | Who wrote the Prose Edda? | Snorri Sturluson | Saxo Grammaticus | Leif Erikson | Egil Skallagrimsson
+3 | Which Sumerian king searches for immortality in an ancient epic? | Gilgamesh | Hammurabi | Sargon | Nebuchadnezzar
+3 | Who is Gilgamesh's wild companion? | Enkidu | Humbaba | Utnapishtim | Ninurta
+3 | Which Shinto sun goddess hid herself in a cave? | Amaterasu | Izanami | Inari | Benzaiten
+3 | Which Yoruba spirit is the god of thunder? | Shango | Ogun | Eshu | Oshun
+3 | Which spider is a trickster in West African tales? | Anansi | Arachne | Iktomi | Tsuchigumo
+3 | Which hero killed the Chimera, riding Pegasus? | Bellerophon | Perseus | Heracles | Cadmus
+3 | Which weaver did Athena turn into a spider? | Arachne | Penelope | Philomela | Ariadne
+3 | Which monster guarded the strait opposite Charybdis? | Scylla | Echidna | Lamia | Typhon
+
+# Logged In
+3 | Which port number does HTTPS normally use? | 443 | 80 | 22 | 8080
+3 | Which port number does SSH normally use? | 22 | 21 | 25 | 443
+3 | Which of these people is the "S" in the RSA cipher? | Shamir | Schneier | Stallman | Shannon
+3 | Who is known as the father of information theory? | Claude Shannon | John von Neumann | Norbert Wiener | Alan Turing
+3 | What was the worm that spread across the early internet in 1988 called? | Morris worm | ILOVEYOU | Melissa | Code Red
+3 | Which worm damaged Iranian uranium centrifuges, found in 2010? | Stuxnet | Conficker | WannaCry | Mirai
+3 | How many bits long is an IPv6 address? | 128 | 32 | 64 | 256
+3 | Who wrote the compiler A-0 and helped shape COBOL? | Grace Hopper | Ada Lovelace | Margaret Hamilton | Jean Sammet
+3 | Who led the software team for the Apollo guidance computer? | Margaret Hamilton | Grace Hopper | Katherine Johnson | Radia Perlman
+3 | Who invented the spanning tree protocol used in network bridges? | Radia Perlman | Vint Cerf | Bob Metcalfe | Paul Baran
+3 | Who co-invented Ethernet at Xerox PARC? | Bob Metcalfe | Alan Kay | Vint Cerf | Tim Berners-Lee
+3 | Which two people designed TCP/IP? | Vint Cerf and Bob Kahn | Larry Page and Sergey Brin | Ken Thompson and Dennis Ritchie | Bill Joy and Alan Kay
+3 | Which language did Dennis Ritchie create? | C | Pascal | Lisp | Fortran
+3 | In base 16, what number does FF stand for? | 255 | 256 | 250 | 155
+3 | What does "FIDO" stand for in passwordless sign-in? | Fast Identity Online | First Internet Domain Object | File Integrity Data Output | Federated Identity Operator
+
+# Lab Notes
+3 | Which element has the chemical symbol Sb? | Antimony | Tin | Selenium | Strontium
+3 | Which scientist discovered the electron in 1897? | J. J. Thomson | Ernest Rutherford | Niels Bohr | James Chadwick
+3 | Who discovered the neutron in 1932? | James Chadwick | J. J. Thomson | Enrico Fermi | Lise Meitner
+3 | Which organelle makes most of a cell's ATP? | Mitochondrion | Golgi apparatus | Lysosome | Nucleolus
+3 | What is the study of moss called? | Bryology | Phycology | Mycology | Pteridology
+3 | What does a manometer measure? | Pressure | Wind speed | Light | Depth
+3 | What is the only letter missing from the periodic table's symbols? | J | Q | X | W
+3 | Which blood type is the universal plasma donor? | AB | O | A | B
+3 | Which hormone is released by the pineal gland and helps you sleep? | Melatonin | Cortisol | Oxytocin | Thyroxine
+3 | Which gas makes up about 1 percent of the air? | Argon | Neon | Helium | Methane
+
+# Wild Things
+3 | What is the scientific name for the order of bats? | Chiroptera | Rodentia | Dermoptera | Lagomorpha
+3 | What is a group of jellyfish called? | A smack | A drift | A flutter | A tangle
+3 | What is the scientific name of the domestic cat? | Felis catus | Panthera leo | Lynx lynx | Felis margarita
+3 | Which shark has the longest known lifespan of any vertebrate? | Greenland shark | Whale shark | Great white | Basking shark
+3 | What do you call an animal that eats mainly ants and termites? | Myrmecophage | Piscivore | Frugivore | Folivore
+3 | Which tree, a "living fossil", has fan-shaped leaves? | Ginkgo | Monkey puzzle | Dawn redwood | Tulip tree
+3 | Which big cat cannot fully retract its claws? | Cheetah | Leopard | Jaguar | Cougar
+
+# Game On
+3 | In fencing, which weapon scores with the edge as well as the point? | Sabre | Foil | Epee | Rapier
+3 | Which country has won the most Davis Cups? | United States | Australia | France | Spain
+3 | In cricket, what is a "maiden" over? | One with no runs | One with a wicket | The first of the day | One with six fours
+3 | In rowing, how many people are in a "coxed four", counting the cox? | Five | Four | Six | Eight
+3 | Which cyclist holds the record of 35 Tour de France stage wins? | Mark Cavendish | Eddy Merckx | Bernard Hinault | Mario Cipollini
+3 | What are the three Grand Tours of cycling? | Giro, Tour and Vuelta | Tour, Roubaix and Giro | Vuelta, Lombardia and Tour | Tour, Dauphine and Giro
+3 | Which chess champion lost to Deep Blue in 1997? | Garry Kasparov | Anatoly Karpov | Vladimir Kramnik | Bobby Fischer
+3 | Which horse won the 1973 Belmont Stakes by 31 lengths? | Secretariat | Seattle Slew | Affirmed | Citation
+
+# Stage and Page
+3 | Who wrote The Name of the Rose? | Umberto Eco | Italo Calvino | Primo Levi | Alberto Moravia
+3 | Who painted The Raft of the Medusa? | Theodore Gericault | Eugene Delacroix | Jacques-Louis David | Gustave Courbet
+3 | Who wrote If on a winter's night a traveler? | Italo Calvino | Umberto Eco | Jorge Luis Borges | Milan Kundera
+3 | Which Shakespeare play has the stage direction "Exit, pursued by a bear"? | The Winter's Tale | Cymbeline | Pericles | The Tempest
+3 | Who painted Wanderer above the Sea of Fog? | Caspar David Friedrich | J. M. W. Turner | Arnold Bocklin | John Constable
+3 | Who wrote the plays Arcadia and Rosencrantz and Guildenstern Are Dead? | Tom Stoppard | Harold Pinter | Alan Bennett | Michael Frayn
+3 | Which Robertson Davies novel opens the Deptford Trilogy? | Fifth Business | The Manticore | World of Wonders | Tempest-Tost
+
+# Level Up
+3 | What was Mario called in the original Donkey Kong? | Jumpman | Plumber | Mr. Kong | Red Cap
+3 | Which programmer hid his name in Adventure for the Atari 2600? | Warren Robinett | David Crane | Nolan Bushnell | Ed Logg
+3 | Which FromSoftware game came out before Dark Souls, in 2009? | Demon's Souls | King's Field | Bloodborne | Sekiro
+3 | Who composed the music for Final Fantasy VII? | Nobuo Uematsu | Yoko Shimomura | Koji Kondo | Yasunori Mitsuda
+3 | In Portal, what does the "DOS" in GLaDOS stand for? | Disk Operating System | Defence Of Science | Data Output Station | Digital Overseer
+
+# Wide World
+3 | What has been the political capital of Burundi since 2019? | Gitega | Bujumbura | Kigali | Dodoma
+3 | Which country has a capital called Nuku'alofa? | Tonga | Samoa | Vanuatu | Kiribati
+3 | What is the smallest country in mainland Africa? | The Gambia | Eswatini | Djibouti | Rwanda
+3 | Which two countries share the island of New Guinea? | Indonesia and Papua New Guinea | Malaysia and Indonesia | Australia and Indonesia | Philippines and Malaysia
+3 | Which strait separates Tasmania from mainland Australia? | Bass Strait | Torres Strait | Cook Strait | Sunda Strait
+
+# Way Back When
+3 | Which general reconquered North Africa for Justinian? | Belisarius | Stilicho | Aetius | Theodoric
+3 | Which dynasty ruled China when Marco Polo is said to have visited? | Yuan | Song | Ming | Tang
+3 | Which pharaoh built the Great Pyramid of Giza? | Khufu | Khafre | Djoser | Ramesses II
+3 | Which battle in 1071 opened Anatolia to the Seljuk Turks? | Manzikert | Hattin | Yarmouk | Nicopolis

@@ -1,0 +1,64 @@
+<p align="center"><img src="icon.jpg" width="200" alt="Smarty Party icon"></p>
+
+# Smarty Party
+
+An original party quiz for 1 to 8 players, made for a homebrew Nintendo Switch. It also runs on a computer. It's written in Lua for [LÖVE](https://love2d.org), so there's nothing to compile.
+
+![Title screen](docs/title.jpg)
+
+- About 5,250 questions in 18 categories, 745 of them pictures and tunes
+- 14 games, plus computer players when you're short of people
+- 36 pixel-art characters, or make a person of your own
+- Works with controllers, single Joy-Cons and the touch screen
+
+| | |
+|---|---|
+| ![Boss Battle](docs/boss-battle.jpg) | ![Picture This](docs/picture-this.jpg) |
+| ![Timeline](docs/timeline.jpg) | ![Step Up](docs/step-up.jpg) |
+
+## Play it on a Switch
+
+You need a Switch that already runs homebrew.
+
+1. Download this repo with **Code > Download ZIP** and unzip it.
+2. Rename the folder to `know-it-alps` and copy it into the `switch` folder on your SD card.
+3. Download [love-nx](https://github.com/retronx-team/love-nx/releases), version 11.5-nx1, and put the `.nro` file inside that folder, next to `main.lua`.
+4. Open the Homebrew Menu with full memory by holding R while you launch an installed game, then start the `.nro`.
+
+Profiles and settings are saved outside the game folder, in `switch/know-it-alps-saves.txt`, so you can replace the folder to update. Keep the `.nro` file and any question packs you've added.
+
+## Play it on a computer
+
+Install [LÖVE 11.5](https://love2d.org), then drag this folder onto it. The keyboard controls are in [READ ME FIRST.txt](READ%20ME%20FIRST.txt).
+
+## The games
+
+| Group | Games |
+|---|---|
+| Main events | The Big Show, Party Night, Boss Battle |
+| Quick quizzes | Buzzer Battle, Hot Potato, Wager, Step Up, Blackout, Picture This |
+| Brain games | Timeline, Higher or Lower, Brain Race |
+| Just you | Three Strikes, Brain Test |
+
+The rules for each one are in [READ ME FIRST.txt](READ%20ME%20FIRST.txt), and in the pause menu while you play.
+
+## Add your own questions
+
+Questions are plain text files. [How to add questions](packs/HOW%20TO%20ADD%20QUESTIONS.md) explains the format. Timeline and Higher or Lower use the two lists in [`facts`](facts).
+
+## What's where
+
+| Path | What it is |
+|---|---|
+| `main.lua` | Startup, input, the pause menu and several of the games |
+| `show.lua`, `rounds/` | The Big Show and its rounds |
+| `boss.lua`, `buzzer.lua`, `timeline.lua` and others | One file for each of the other games |
+| `cast.lua`, `person.lua`, `monsters.lua`, `sprite.lua` | The pixel art, drawn in code |
+| `packs/`, `facts/` | Questions, pictures, tunes and facts |
+| `audio/`, `voice/` | Music, sound effects and the host's voice |
+
+## Credits
+
+The emoji, flags, constellation lines, font and voice model come from open projects. They're listed in [THIRD-PARTY.md](THIRD-PARTY.md). Where the questions were checked is in [SOURCES.md](packs/SOURCES.md) and [SOURCES-2026.md](packs/SOURCES-2026.md).
+
+This is a fan-made project. It isn't connected with Nintendo or with the owners of anything the questions mention.

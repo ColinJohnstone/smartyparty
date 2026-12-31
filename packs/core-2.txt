@@ -1,0 +1,328 @@
+name: Originals 2
+
+# Stage and Page
+2 | Who wrote Nineteen Eighty-Four? | George Orwell | Aldous Huxley | Ray Bradbury | H. G. Wells
+2 | Who directed Jaws? | Steven Spielberg | George Lucas | Martin Scorsese | Ridley Scott
+2 | Who painted Guernica? | Pablo Picasso | Salvador Dali | Francisco Goya | Joan Miro
+2 | Who painted Girl with a Pearl Earring? | Johannes Vermeer | Rembrandt | Frans Hals | Peter Paul Rubens
+2 | Which band made the album The Dark Side of the Moon? | Pink Floyd | Led Zeppelin | Genesis | Queen
+2 | Who composed The Magic Flute? | Mozart | Haydn | Verdi | Handel
+2 | Who wrote The Count of Monte Cristo? | Alexandre Dumas | Victor Hugo | Jules Verne | Honore de Balzac
+2 | Who created Peter Pan? | J. M. Barrie | Lewis Carroll | A. A. Milne | Kenneth Grahame
+2 | Who wrote The Handmaid's Tale? | Margaret Atwood | Alice Munro | Margaret Laurence | Doris Lessing
+2 | Which band made the album Rumours? | Fleetwood Mac | Eagles | ABBA | Heart
+2 | Who directed The Godfather? | Francis Ford Coppola | Martin Scorsese | Brian De Palma | Sidney Lumet
+2 | What was the first feature film made entirely with computer animation? | Toy Story | A Bug's Life | Shrek | Antz
+2 | Who painted The Scream? | Edvard Munch | Gustav Klimt | Egon Schiele | Paul Klee
+2 | The saxophone belongs to which instrument family? | Woodwind | Brass | Percussion | Strings
+2 | What is the last word spoken by the title character of Citizen Kane? | Rosebud | Xanadu | Mother | Goodbye
+2 | How many beats are in a bar of a waltz? | Three | Two | Four | Six
+2 | Who wrote Wuthering Heights? | Emily Bronte | Charlotte Bronte | Anne Bronte | Elizabeth Gaskell
+2 | Who directed Seven Samurai? | Akira Kurosawa | Yasujiro Ozu | Hayao Miyazaki | Kenji Mizoguchi
+2 | Who painted The Birth of Venus? | Sandro Botticelli | Titian | Raphael | Caravaggio
+3 | Who composed The Planets? | Gustav Holst | Edward Elgar | Ralph Vaughan Williams | Benjamin Britten
+3 | Raskolnikov is the main character of which novel? | Crime and Punishment | The Idiot | War and Peace | Fathers and Sons
+3 | Who wrote the poem The Waste Land? | T. S. Eliot | Ezra Pound | W. B. Yeats | W. H. Auden
+2 | Who wrote the poem Tam o' Shanter? | Robert Burns | Walter Scott | Hugh MacDiarmid | James Hogg
+2 | Who wrote Kidnapped? | Robert Louis Stevenson | Walter Scott | John Buchan | Arthur Conan Doyle
+2 | In which city is the opera house La Scala? | Milan | Rome | Venice | Naples
+3 | Who painted American Gothic? | Grant Wood | Edward Hopper | Norman Rockwell | Andrew Wyeth
+3 | Who painted Nighthawks? | Edward Hopper | Grant Wood | Jackson Pollock | Roy Lichtenstein
+3 | Which Canadian painter died at Canoe Lake in Algonquin Park in 1917? | Tom Thomson | Lawren Harris | A. Y. Jackson | Emily Carr
+3 | Which musical is based on the opera La boheme? | Rent | Miss Saigon | Evita | Chicago
+2 | Bohemian Rhapsody first appeared on which Queen album? | A Night at the Opera | A Day at the Races | News of the World | Sheer Heart Attack
+3 | Blade Runner is based on a novel by which author? | Philip K. Dick | Isaac Asimov | Arthur C. Clarke | William Gibson
+2 | Breaking Bad is set in which city? | Albuquerque | El Paso | Phoenix | Tucson
+3 | What is the subtitle of Frankenstein? | The Modern Prometheus | A Gothic Tale | The New Adam | A Romance of Ice
+3 | Who wrote A Wizard of Earthsea? | Ursula K. Le Guin | Anne McCaffrey | Terry Pratchett | Diana Wynne Jones
+2 | Which composer wrote the opera Carmen? | Georges Bizet | Giacomo Puccini | Jules Massenet | Charles Gounod
+2 | Who composed the four operas of the Ring cycle? | Richard Wagner | Richard Strauss | Gustav Mahler | Johannes Brahms
+2 | What does the musical term "presto" mean? | Very fast | Very soft | Very slow | Very loud
+2 | Which novel begins with a character named Ishmael? | Moby-Dick | Lord Jim | Kim | Billy Budd
+1 | Who directed Psycho? | Alfred Hitchcock | Orson Welles | Billy Wilder | John Huston
+2 | Which play features Vladimir and Estragon? | Waiting for Godot | Endgame | Rhinoceros | The Birthday Party
+list | Which of these are Shakespeare plays? | Hamlet, Macbeth, Othello, King Lear, Twelfth Night, The Tempest, Cymbeline, Coriolanus | Doctor Faustus, Pygmalion, The Crucible, Tartuffe, Volpone, Peer Gynt
+list | Which of these are string instruments? | Violin, Cello, Banjo, Harp, Lute, Ukulele, Sitar, Viola | Oboe, Tuba, Clarinet, Piccolo, Bassoon, Marimba
+list | Which of these people are known as painters? | Claude Monet, Edgar Degas, Frida Kahlo, Paul Cezanne, J. M. W. Turner, El Greco, Titian, Emily Carr | Igor Stravinsky, Anton Chekhov, Maria Callas, Franz Liszt, Emile Zola, Isadora Duncan
+list | Which of these books did Charles Dickens write? | Oliver Twist, Bleak House, Hard Times, Little Dorrit, Great Expectations, David Copperfield, Nicholas Nickleby, Barnaby Rudge | Middlemarch, Jane Eyre, Vanity Fair, Emma, Ivanhoe, Silas Marner
+list | Which of these are films directed by Alfred Hitchcock? | Psycho, Vertigo, Rear Window, The Birds, Rope, Notorious, Marnie, Rebecca | Casablanca, Chinatown, Gaslight, Laura, The Third Man, Charade
+number | How many numbered symphonies did Beethoven complete? | 9 | 1 | 50 |
+number | In what year was the first Star Wars film released? | 1977 | 1955 | 2000 |
+number | In what year were the first Academy Awards held? | 1929 | 1900 | 1960 |
+number | How many syllables are in a traditional English haiku? | 17 | 5 | 40 |
+number | How many lines are in a sonnet? | 14 | 4 | 40 |
+number | How many strings does a full-size concert harp have? | 47 | 10 | 90 |
+number | In what year did Jaws hit cinemas? | 1975 | 1955 | 1995 |
+number | In what year was Shakespeare born? | 1564 | 1450 | 1700 |
+number | How many keys on a standard piano are black? | 36 | 10 | 70 |
+number | In what year was Frankenstein first published? | 1818 | 1700 | 1920 |
+dash | Who wrote Emma? | Jane Austen | George Eliot
+dash | Claude Monet was a leading... | Impressionist | Cubist
+dash | A cello is bigger than a... | Viola | Double bass
+dash | Who painted the Sistine Chapel ceiling? | Michelangelo | Leonardo
+dash | Which came out first? | Alien | Aliens
+dash | Verdi wrote... | Operas | Novels
+dash | Pianissimo means... | Very soft | Very slow
+dash | The Iliad is by... | Homer | Virgil
+dash | A limerick has... | Five lines | Seven lines
+dash | Dr. Watson is the friend of... | Sherlock Holmes | Hercule Poirot
+dash | Which is a Tolstoy novel? | Anna Karenina | The Idiot
+dash | Swan Lake is by... | Tchaikovsky | Stravinsky
+dash | Who wrote Dracula? | Bram Stoker | Mary Shelley
+dash | Which has a double reed? | Oboe | Clarinet
+dash | Rodin was a... | Sculptor | Composer
+dash | Which is set in space? | Interstellar | Inception
+dash | Origami is the art of folding... | Paper | Cloth
+dash | Louis Armstrong played... | Trumpet | Saxophone
+dash | Animal Farm is by... | George Orwell | Aldous Huxley
+dash | A tragedy usually ends... | Badly | Happily
+
+# Game On
+2 | How many points is the black ball worth in snooker? | 7 | 6 | 5 | 8
+2 | How many players does a rugby union team have on the field? | 15 | 13 | 11 | 14
+2 | Which tennis Grand Slam is played on clay? | French Open | Wimbledon | US Open | Australian Open
+2 | How many points is the letter Q worth in English Scrabble? | 10 | 8 | 5 | 6
+2 | In chess, which piece moves along with the king when castling? | Rook | Bishop | Knight | Queen
+2 | Which poker hand beats a full house? | Four of a kind | Flush | Straight | Three of a kind
+2 | Which city hosted the 2010 Winter Olympics? | Vancouver | Calgary | Turin | Salt Lake City
+2 | What pattern is the Tour de France's king of the mountains jersey? | Red polka dots | Green stripes | Rainbow bands | Yellow checks
+2 | In a triathlon, what is the standard order of events? | Swim, bike, run | Run, bike, swim | Bike, swim, run | Swim, run, bike
+2 | What is a perfect score in ten-pin bowling? | 300 | 200 | 250 | 360
+2 | The Fosbury flop changed which event? | High jump | Long jump | Pole vault | Hurdles
+2 | Which spirit is in a mojito? | Rum | Vodka | Gin | Tequila
+2 | Which of these is an Olympic fencing weapon? | Sabre | Rapier | Cutlass | Claymore
+2 | How many legal balls are in an over of cricket? | Six | Four | Eight | Ten
+2 | Which town is home to golf's Old Course? | St Andrews | Troon | Carnoustie | Gleneagles
+2 | What is traditionally thrown end over end at a Highland games? | Caber | Sheaf | Quoit | Discus
+2 | Which hockey league trophy is awarded to the NHL champions? | Stanley Cup | Grey Cup | Memorial Cup | Calder Cup
+2 | Which NHL trophy goes to the league's most valuable player? | Hart Trophy | Vezina Trophy | Norris Trophy | Art Ross Trophy
+2 | Which NHL trophy goes to the top goaltender? | Vezina Trophy | Selke Trophy | Calder Trophy | Lady Byng Trophy
+3 | Who won five Tours de France in a row from 1991 to 1995? | Miguel Indurain | Bernard Hinault | Eddy Merckx | Jacques Anquetil
+3 | In the Tour de France, who wears the white jersey? | Best young rider | Best sprinter | Best climber | Last-placed rider
+2 | Which cobbled bike race is nicknamed the Hell of the North? | Paris-Roubaix | Milan-San Remo | Il Lombardia | Liege-Bastogne-Liege
+2 | How long is the run in an Olympic-distance triathlon? | 10 km | 5 km | 15 km | 21.1 km
+2 | How long is the swim in a full Ironman? | 3.8 km | 1.9 km | 2.5 km | 5 km
+3 | What is the final event of a men's decathlon? | 1500 metres | Javelin | 400 metres | Pole vault
+2 | Which stick-and-ball sport is played mainly in the Scottish Highlands? | Shinty | Hurling | Bandy | Pesapallo
+2 | Which chess opening starts 1. e4 c5? | Sicilian Defence | French Defence | Caro-Kann Defence | Ruy Lopez
+2 | How many stones does each team throw in one end of four-player curling? | 8 | 6 | 10 | 16
+2 | What is the target area in curling called? | The house | The hog | The button line | The barn
+3 | What is a sumo ring called? | Dohyo | Dojo | Tatami | Basho
+2 | In which country did the board game Go originate? | China | Japan | Korea | India
+3 | In the Isle of Man TT, what does TT stand for? | Tourist Trophy | Time Trial | Twin Track | Top Time
+2 | James Naismith, inventor of basketball, was born in which country? | Canada | United States | Scotland | England
+3 | In poker lore, which cards make up the dead man's hand? | Aces and eights | Kings and nines | Jacks and sevens | Queens and tens
+2 | Halloumi cheese is most associated with which country? | Cyprus | France | Spain | Switzerland
+3 | How many players are on a water polo team in the pool, including the goalkeeper? | Seven | Six | Eight | Nine
+3 | What is the highest score you can check out with three darts? | 170 | 180 | 167 | 160
+2 | What is the name for a score of three under par on one hole? | Albatross | Eagle | Condor | Turkey
+1 | In knitting, what are the two basic stitches? | Knit and purl | Cable and cross | Loop and chain | Slip and tack
+1 | How many squares are there on a Snakes and Ladders board, usually? | 100 | 64 | 81 | 120
+list | Which of these sports are played with a ball? | Tennis, Golf, Rugby, Polo, Cricket, Lacrosse, Handball, Shinty | Badminton, Curling, Judo, Fencing, Ice hockey, Archery
+list | Which of these are card games? | Bridge, Rummy, Cribbage, Canasta, Hearts, Whist, Euchre, Poker | Backgammon, Checkers, Ludo, Dominoes, Reversi, Chess
+list | Which of these cities have hosted the Summer Olympics? | Athens, Montreal, Seoul, Sydney, Munich, Helsinki, Atlanta, Barcelona | Vancouver, Madrid, Toronto, Calgary, Dublin, Istanbul
+list | Which of these are types of pasta? | Penne, Orzo, Fusilli, Farfalle, Rigatoni, Linguine, Ziti, Orecchiette | Polenta, Focaccia, Risotto, Pancetta, Bruschetta, Ciabatta
+list | Which of these are winter sports? | Biathlon, Luge, Skeleton, Curling, Bobsleigh, Ski jumping, Moguls, Snowboarding | Canoe slalom, Triathlon, Keirin, Water polo, Steeplechase, Pentathlon
+number | How many numbered segments does a dartboard have? | 20 | 5 | 60 |
+number | How high is a basketball hoop, in centimetres? | 305 | 200 | 450 | cm
+number | How many tiles are in an English Scrabble set? | 100 | 50 | 200 |
+number | In what year was the first men's FIFA World Cup? | 1930 | 1880 | 1980 |
+number | How long is an Olympic swimming pool, in metres? | 50 | 10 | 120 | m
+number | How far is the bike leg of an Ironman, in kilometres? | 180 | 50 | 400 | km
+number | In what year was the first Tour de France? | 1903 | 1870 | 1950 |
+number | How many cards are in a full tarot deck? | 78 | 30 | 150 |
+number | How many balls are on the table at the start of a snooker frame, including the cue ball? | 22 | 5 | 50 |
+number | How long is a marathon, in miles, to the nearest mile? | 26 | 10 | 60 | miles
+dash | A hat-trick is... | Three goals | Four goals
+dash | Which sport uses a shuttlecock? | Badminton | Squash
+dash | A bogey is one... | Over par | Under par
+dash | Wimbledon is played on... | Grass | Clay
+dash | Which is heavier? | Shot put | Discus
+dash | The All Blacks play for... | New Zealand | Australia
+dash | A peloton is found in... | Cycling | Rowing
+dash | Checkmate ends a game of... | Chess | Checkers
+dash | The Ashes is contested in... | Cricket | Rugby
+dash | Which is the longer race? | Marathon | Olympic triathlon run
+dash | A love score in tennis means... | Zero | Fifteen
+dash | Sushi rice is seasoned with... | Vinegar | Soy sauce
+dash | Which team sport has a scrum? | Rugby | Hockey
+dash | The Kentucky Derby is a race for... | Horses | Greyhounds
+dash | Which card is highest in most poker games? | Ace | King
+dash | Judo is a... | Martial art | Card game
+dash | A velodrome is for... | Cycling | Skating
+dash | Yahtzee is played with... | Dice | Cards
+dash | Which stroke is swum on the back? | Backstroke | Butterfly
+dash | Lord Stanley's cup is for... | Ice hockey | Football
+
+# Level Up
+2 | Who created Mario? | Shigeru Miyamoto | Hideo Kojima | Satoru Iwata | Yuji Naka
+2 | Which company made the Dreamcast? | Sega | Sony | Nintendo | Atari
+2 | Mario made his first appearance in which arcade game? | Donkey Kong | Pac-Man | Popeye | Galaga
+2 | What is the main kingdom in most Legend of Zelda games? | Hyrule | Termina | Lorule | Koholint
+2 | Master Chief is the hero of which series? | Halo | Gears of War | Destiny | Killzone
+2 | Who originally created Minecraft? | Markus Persson | Gabe Newell | John Carmack | Tim Sweeney
+2 | Which game company started out making playing cards? | Nintendo | Sega | Atari | Namco
+2 | Who created Tetris? | Alexey Pajitnov | Toru Iwatani | Ralph Baer | Nolan Bushnell
+2 | Aperture Science is the setting of which game? | Portal | BioShock | Dead Space | Prey
+2 | The underwater city of Rapture is from which game? | BioShock | Subnautica | Dishonored | Fallout
+2 | In what year did the Nintendo Switch launch? | 2017 | 2015 | 2016 | 2018
+2 | What infects people in The Last of Us? | Cordyceps fungus | A flu virus | Nanomachines | A prion
+2 | What is Samus Aran's job? | Bounty hunter | Space marine | Pilot | Scientist
+2 | Which studio made Dark Souls? | FromSoftware | Capcom | Square Enix | Team Ninja
+2 | Which game came with the original Game Boy in North America? | Tetris | Super Mario Land | Dr. Mario | Alleyway
+2 | Who is the main villain of Final Fantasy VII? | Sephiroth | Kefka | Kuja | Seymour
+2 | Who is the hero of Half-Life? | Gordon Freeman | Adam Jensen | Duke Nukem | Isaac Clarke
+2 | Which designer created SimCity and The Sims? | Will Wright | Sid Meier | Peter Molyneux | Chris Sawyer
+2 | Which family hunts vampires across the Castlevania series? | Belmont | Redfield | Kazama | Valentine
+2 | Grand Theft Auto V takes place around which city? | Los Santos | Liberty City | Vice City | San Fierro
+2 | The Konami Code begins with which two presses? | Up, up | Left, right | Down, down | A, B
+2 | What is the name of Kratos's son in God of War (2018)? | Atreus | Baldur | Ares | Zagreus
+3 | What was the first commercial home video game console? | Magnavox Odyssey | Atari 2600 | ColecoVision | Intellivision
+2 | What is the orange ghost in Pac-Man called? | Clyde | Blinky | Pinky | Inky
+3 | Who is the main villain of Final Fantasy VI? | Kefka | Sephiroth | Golbez | Exdeath
+2 | Which Street Fighter II character fights for Brazil? | Blanka | Dhalsim | Zangief | Guile
+2 | Which studio made the original Doom? | id Software | Epic MegaGames | 3D Realms | Bungie
+2 | Who is the main character of Grand Theft Auto: San Andreas? | Carl Johnson | Tommy Vercetti | Niko Bellic | Claude
+2 | Who do you play for most of Red Dead Redemption 2? | Arthur Morgan | Dutch van der Linde | Micah Bell | Sadie Adler
+3 | What is Commander Shepard's ship in Mass Effect? | Normandy | Ishimura | Pillar of Autumn | Bebop
+2 | Rockstar North is based in which city? | Edinburgh | London | Manchester | Toronto
+3 | Which Dundee studio created Lemmings? | DMA Design | Psygnosis | Bullfrog | Team17
+2 | Which studio created Crash Bandicoot? | Naughty Dog | Insomniac Games | Rare | Sucker Punch
+2 | Which studio developed GoldenEye 007 for the Nintendo 64? | Rare | Free Radical | Factor 5 | Retro Studios
+3 | Who created Kirby? | Masahiro Sakurai | Koji Kondo | Gunpei Yokoi | Eiji Aonuma
+3 | Who made Undertale? | Toby Fox | Eric Barone | Lucas Pope | Jonathan Blow
+3 | Stardew Valley's developer works under which name? | ConcernedApe | Notch | Supergiant | Re-Logic
+3 | What is the fallen kingdom in Hollow Knight? | Hallownest | Lordran | Yharnam | Drangleic
+3 | Bloodborne takes place in which city? | Yharnam | Anor Londo | Dunwall | Raccoon City
+3 | Which land is the setting of the first Dark Souls? | Lordran | Lothric | Drangleic | Boletaria
+3 | In what year did the first PlayStation launch in Japan? | 1994 | 1992 | 1996 | 1998
+3 | Who led the design of the original Game Boy? | Gunpei Yokoi | Ken Kutaragi | Masayuki Uemura | Genyo Takeda
+3 | On which planet does the first Metroid take place? | Zebes | Tallon IV | Aether | SR388
+1 | Link's fairy companion in Ocarina of Time is called what? | Navi | Tatl | Midna | Ciela
+2 | Chrono Trigger was first released on which console? | Super Nintendo | PlayStation | Sega Saturn | Nintendo 64
+2 | Skyrim is the home province of which people? | Nords | Bretons | Dunmer | Khajiit
+2 | Who composed the main theme of Super Mario Bros.? | Koji Kondo | Nobuo Uematsu | Yoko Shimomura | Hirokazu Tanaka
+1 | Which game series features the Umbrella Corporation? | Resident Evil | Silent Hill | Dino Crisis | Parasite Eve
+1 | The city of Midgar appears in which Final Fantasy game? | Final Fantasy VII | Final Fantasy VIII | Final Fantasy IX | Final Fantasy X
+2 | Which studio made The Witcher 3? | CD Projekt Red | BioWare | Larian Studios | Obsidian
+list | Which of these are Nintendo consoles? | Wii, GameCube, Super Nintendo, Switch, Nintendo 64, Wii U, Game Boy, Virtual Boy | Dreamcast, Saturn, Jaguar, Vita, Lynx, Xbox
+list | Which of these are first-generation Pokemon? | Pikachu, Snorlax, Gengar, Onix, Psyduck, Eevee, Lapras, Mewtwo | Lucario, Togepi, Mudkip, Greninja, Rowlet, Umbreon
+list | Which of these are Mario Kart characters? | Mario, Luigi, Toad, Yoshi, Bowser, Peach, Wario, Donkey Kong | Crash, Sonic, Tails, Kratos, Ryu, Spyro
+list | Which of these games were made by Valve? | Half-Life, Portal, Dota 2, Left 4 Dead 2, Team Fortress 2, Counter-Strike, Portal 2, Half-Life 2 | Halo 2, BioShock, Quake, Overwatch, Titanfall, Doom
+list | Which of these are fighting game series? | Tekken, Street Fighter, Mortal Kombat, Soulcalibur, Guilty Gear, Virtua Fighter, Killer Instinct, Fatal Fury | Contra, Gradius, Metroid, Bomberman, Ikaruga, Wipeout
+number | In what year was Pong released? | 1972 | 1950 | 1995 |
+number | In what year did the original Xbox launch? | 2001 | 1985 | 2015 |
+number | How many Pokemon were in the first generation? | 151 | 50 | 400 |
+number | In what year was Pac-Man released? | 1980 | 1965 | 2000 |
+number | How many buttons did the NES controller have, not counting the D-pad? | 4 | 1 | 20 |
+number | How many Korok seeds are hidden in Breath of the Wild? | 900 | 100 | 1500 |
+number | In what year did the NES reach North America? | 1985 | 1970 | 2000 |
+number | How many different one-sided pieces are in classic Tetris? | 7 | 1 | 20 |
+number | In what year did World of Warcraft launch? | 2004 | 1990 | 2020 |
+number | How many power stars are in Super Mario 64? | 120 | 20 | 300 |
+dash | Sonic is a... | Hedgehog | Fox
+dash | Which came out first? | Doom | Quake
+dash | Kratos starts out as a... | Spartan | Viking
+dash | Lara Croft stars in... | Tomb Raider | Uncharted
+dash | Which console is older? | Nintendo 64 | GameCube
+dash | GLaDOS is from... | Portal | System Shock
+dash | Creepers are from... | Minecraft | Terraria
+dash | Pikachu's type is... | Electric | Fire
+dash | Which is a Bethesda series? | The Elder Scrolls | Dragon Age
+dash | Ryu fights in... | Street Fighter | Tekken
+dash | The Master Sword belongs to... | Link | Cloud
+dash | Which is a real-time strategy game? | StarCraft | Civilization
+dash | Big Daddies guard... | Little Sisters | Splicers
+dash | Which game has a Battle Bus? | Fortnite | Apex Legends
+dash | Yoshi is a... | Dinosaur | Turtle
+dash | Solid Snake is from... | Metal Gear | Splinter Cell
+dash | Which console used cartridges? | Nintendo 64 | Dreamcast
+dash | Hades is set in Greek... | Underworld | Olympics
+dash | Tom Nook runs a shop in... | Animal Crossing | Harvest Moon
+dash | An RPG is a... | Role-playing game | Rapid puzzle game
+
+# Pipes and Drums
+2 | How many drones does a standard Great Highland bagpipe have? | Three | Two | One | Four
+2 | On which part of the bagpipe is the melody played? | Chanter | Drone | Blowpipe | Stock
+2 | How many different notes does a Highland pipe chanter play? | Nine | Seven | Eight | Twelve
+2 | What is the classical music of the Highland bagpipe called? | Piobaireachd | Strathspey | Ceilidh | Hornpipe
+2 | Which city hosts the World Pipe Band Championships? | Glasgow | Edinburgh | Inverness | Stirling
+2 | What is the national bagpipe of Ireland called? | Uilleann pipes | Border pipes | Gaita | Smallpipes
+2 | Which dense wood are most modern Highland pipes made from? | African blackwood | Oak | Maple | Cherry
+2 | What kind of reed does a Highland pipe chanter use? | Double reed | Single reed | Free reed | No reed
+2 | Who leads a pipe band musically? | Pipe major | Drum major | Bandmaster | Pipe corporal
+2 | Who marches at the front of a pipe band with a mace? | Drum major | Pipe major | Lead drummer | Colour sergeant
+2 | What quieter instrument do pipers learn on first? | Practice chanter | Tin whistle | Recorder | Melodica
+2 | Which AC/DC song features bagpipes? | It's a Long Way to the Top | Thunderstruck | Highway to Hell | Back in Black
+2 | Which Wings hit of 1977 featured a pipe band? | Mull of Kintyre | Live and Let Die | Band on the Run | Jet
+2 | In pipe band contests, what do the letters MSR stand for? | March, strathspey, reel | March, slow air, reel | Medley, solo, retreat | March, salute, reel
+2 | What is the top grade for a competing pipe band? | Grade 1 | Grade 5 | Grade A+ | Premier 10
+2 | Which Roman emperor is said to have played the bagpipes? | Nero | Augustus | Trajan | Caligula
+2 | What are the Highland pipes' drones tuned to match? | A | D | G | F
+2 | Which hymn became a famous pipes hit in the early 1970s? | Amazing Grace | Abide with Me | Jerusalem | How Great Thou Art
+2 | What does the Gaelic term "ceol mor" mean? | Big music | Little music | War music | Old music
+3 | What does the Gaelic term "ceol beag" mean? | Little music | Big music | Sad music | Sea music
+3 | What is the opening theme of a piobaireachd called? | Urlar | Crunluath | Taorluath | Siubhal
+3 | What does the word "urlar" mean? | Ground | Crown | Hand | Lament
+2 | Which family were hereditary pipers to the MacLeods of Dunvegan? | MacCrimmon | MacArthur | Rankin | MacIntyre
+3 | What is the traditional sung way of passing on piobaireachd? | Canntaireachd | Puirt a beul | Waulking song | Sean-nos
+3 | What does "uilleann" mean? | Elbow | Shoulder | Breath | Thumb
+3 | What is the full range of an uilleann pipe chanter? | Two octaves | One octave | Three octaves | Nine notes
+3 | The gaita is the traditional bagpipe of which region? | Galicia | Bavaria | Sicily | Provence
+3 | The biniou is a bagpipe from where? | Brittany | Wales | Cornwall | Normandy
+3 | The zampogna comes from which country? | Italy | Greece | Portugal | Croatia
+3 | The gaida is a bagpipe played in which country? | Bulgaria | Norway | Portugal | Ireland
+3 | What lets Northumbrian smallpipes play crisp, separate notes? | A closed-end chanter | A second bag | A metal reed | Extra drones
+3 | Which mode is the Highland chanter's scale closest to? | Mixolydian | Dorian | Phrygian | Lydian
+2 | What is the lowest note on a Highland chanter? | Low G | Low A | Low D | Low B
+3 | How far below low A does the bass drone sound? | Two octaves | One octave | A fifth | Three octaves
+2 | What are the sockets tied into the bag called? | Stocks | Ferrules | Bushes | Slides
+3 | How many stocks does a standard set of Highland pipes have? | Five | Three | Four | Six
+3 | Which gathering, home of a famous Gold Medal contest, is held in Oban? | Argyllshire Gathering | Northern Meeting | Braemar Gathering | Cowal Gathering
+3 | The Northern Meeting piping competition is held in which city? | Inverness | Aberdeen | Perth | Dundee
+2 | What does RSPBA stand for? | Royal Scottish Pipe Band Association | Regional Society of Pipers and Band Artists | Royal Society of Pipers, Britain and America | Registered Scottish Piping Board Alliance
+3 | Piper Bill Millin played ashore on which D-Day beach? | Sword | Juno | Omaha | Utah
+3 | Piper Daniel Laidlaw earned the Victoria Cross at which 1915 battle? | Loos | Ypres | Gallipoli | Neuve Chapelle
+3 | Which regiment's band had a UK number one with Amazing Grace in 1972? | Royal Scots Dragoon Guards | Black Watch | Scots Guards | Gordon Highlanders
+3 | Which band, in 1987, became the first from outside the UK to win the Grade 1 Worlds? | 78th Fraser Highlanders | Simon Fraser University | St. Laurence O'Toole | Victoria Police
+2 | Simon Fraser University Pipe Band is from which province? | British Columbia | Ontario | Nova Scotia | Alberta
+2 | Field Marshal Montgomery Pipe Band comes from where? | Northern Ireland | Scotland | Canada | Australia
+2 | The tune Highland Cathedral was composed by musicians from which country? | Germany | Scotland | Canada | Ireland
+3 | A birl is played mainly with which finger? | Little finger | Thumb | Index finger | Ring finger
+2 | What rhythm puts a short accented note before a longer one, as in strathspeys? | Scotch snap | Hemiola | Backbeat | Shuffle
+2 | What are tenor drummers doing when they twirl their mallets? | Flourishing | Paradiddling | Birling | Tipping
+3 | Who wrote the song Flower of Scotland? | Roy Williamson | Robert Burns | Ewan MacColl | Dougie MacLean
+list | Which of these are types of bagpipe? | Gaita, Uilleann, Zampogna, Biniou, Gaida, Musette, Tulum, Northumbrian | Bodhran, Dulcimer, Bouzouki, Concertina, Shawm, Hurdy-gurdy
+list | Which of these are parts of a bagpipe? | Chanter, Drone, Blowpipe, Bag, Stock, Reed, Cords, Tuning slide | Bridge, Bell, Strings, Fret, Pedal, Bow
+list | Which of these are types of tune pipers play? | March, Strathspey, Reel, Jig, Hornpipe, Slow air, Retreat, Lament | Tango, Fugue, Samba, Rumba, Sonata, Bolero
+list | Which of these can be played on a Highland chanter? | Low G, Low A, B, C, D, E, F, High A | Low D, Low E, High B, High C, High D, Low F
+list | Which of these might you see in a pipe band? | Snare drum, Tenor drum, Bass drum, Pipe major, Kilt, Sporran, Glengarry, Mace | Cello, Trombone, Drum machine, Tuba, Timpani, Bassoon
+number | In what year did the 78th Fraser Highlanders first win the Worlds? | 1987 | 1950 | 2015 |
+number | How many reeds are there in a standard set of Highland pipes? | 4 | 1 | 20 |
+number | How many finger and thumb holes do you cover on a Highland chanter? | 8 | 3 | 20 |
+number | In what year did Mull of Kintyre top the UK charts? | 1977 | 1950 | 2000 |
+number | In what year did pipers play at the D-Day landings? | 1944 | 1900 | 1970 |
+number | How many notes are in a Highland chanter's basic scale? | 9 | 3 | 24 |
+number | In what year was Highland Cathedral composed? | 1982 | 1850 | 2010 |
+number | How many beats are in a bar of a 6/8 march, counted as eighth notes? | 6 | 2 | 16 |
+number | In what year did the pipes version of Amazing Grace reach UK number one? | 1972 | 1945 | 2005 |
+dash | Bagpipes are... | Wind instruments | String instruments
+dash | Uilleann pipes get air from... | Bellows | A blowpipe
+dash | Which drone is longest? | Bass | Tenor
+dash | A reel is usually... | Faster than a strathspey | Slower than a lament
+dash | Glasgow Green hosts the... | World Championships | Northern Meeting
+dash | Pipers wear a... | Kilt | Sarong
+dash | A jig is often in... | 6/8 | 4/4
+dash | Highland pipes are held under the... | Arm | Chin
+dash | A lament is... | Mournful | Cheerful
+dash | Which drum is biggest? | Bass drum | Snare drum
+dash | Uilleann pipers usually play... | Sitting down | Marching
+dash | The chanter is played with... | Fingers | A bow
+dash | Drones play... | One steady note each | The melody
+dash | A glengarry is a... | Hat | Shoe
+dash | A strathspey is a... | Dance tune | Funeral march
+dash | Piobaireachd is usually played by... | A solo piper | A full band
+dash | Highland pipe volume control is... | Not really possible | A thumb lever
+dash | Cape Breton is known for its... | Fiddling and piping | Steel drums
+dash | Grace notes are... | Very short notes | Very long notes
+dash | A sporran is a... | Pouch | Dagger

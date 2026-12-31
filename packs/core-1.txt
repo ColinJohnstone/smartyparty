@@ -1,0 +1,309 @@
+name: Originals 1
+
+# Wide World
+2 | Which country has the most natural lakes? | Canada | Finland | Russia | United States
+2 | What is the largest island in the Mediterranean? | Sicily | Sardinia | Cyprus | Crete
+2 | What is the capital of Turkey? | Ankara | Istanbul | Izmir | Bursa
+2 | Which country was once known as Abyssinia? | Ethiopia | Sudan | Eritrea | Somalia
+2 | Which river flows through Baghdad? | Tigris | Euphrates | Jordan | Orontes
+2 | What is the capital of Morocco? | Rabat | Casablanca | Marrakesh | Fez
+2 | In which country is Angkor Wat? | Cambodia | Thailand | Laos | Vietnam
+2 | What is the longest river in Europe? | Volga | Danube | Rhine | Dnieper
+2 | Mount Kilimanjaro stands in which country? | Tanzania | Kenya | Uganda | Rwanda
+2 | Which country has the only national flag that isn't a rectangle or square? | Nepal | Bhutan | Switzerland | Vatican City
+2 | What is the highest mountain in North America? | Denali | Mount Logan | Pico de Orizaba | Mount Whitney
+2 | In which country is the ancient city of Petra? | Jordan | Syria | Egypt | Lebanon
+2 | What is Switzerland's largest city? | Zurich | Geneva | Basel | Bern
+2 | What is the capital of Mongolia? | Ulaanbaatar | Bishkek | Lhasa | Dushanbe
+2 | Which Great Lake lies entirely inside the United States? | Michigan | Erie | Huron | Ontario
+2 | What is Canada's smallest province by area? | Prince Edward Island | Nova Scotia | New Brunswick | Newfoundland and Labrador
+2 | The Tasman Sea lies between Australia and which country? | New Zealand | Indonesia | Papua New Guinea | Fiji
+3 | What is the capital of Burkina Faso? | Ouagadougou | Bamako | Niamey | Lome
+1 | What is the deepest lake in the world? | Lake Baikal | Lake Tanganyika | Lake Superior | Lake Malawi
+2 | Which is the driest desert outside the polar regions? | Atacama | Namib | Gobi | Mojave
+3 | Counting overseas territories, which country spans the most time zones? | France | Russia | United States | United Kingdom
+2 | What is the capital of Slovenia? | Ljubljana | Zagreb | Bratislava | Skopje
+2 | Which strait separates Sumatra from the Malay Peninsula? | Strait of Malacca | Sunda Strait | Lombok Strait | Strait of Hormuz
+3 | Which sea has no land coastline? | Sargasso Sea | Coral Sea | Andaman Sea | Weddell Sea
+3 | What is the official language of Suriname? | Dutch | Portuguese | French | Spanish
+2 | Which US state borders only one other state? | Maine | Florida | Washington | Rhode Island
+3 | Which country is doubly landlocked, surrounded only by other landlocked countries? | Uzbekistan | Mongolia | Austria | Chad
+2 | The Faroe Islands belong to the kingdom of which country? | Denmark | Norway | Sweden | United Kingdom
+2 | Victoria Falls is on which river? | Zambezi | Congo | Limpopo | Orange
+1 | The Drake Passage lies off the tip of which continent? | South America | Africa | Australia | North America
+2 | Which of these capitals is farthest north? | Reykjavik | Helsinki | Oslo | Stockholm
+2 | What is Canada's longest river? | Mackenzie | St. Lawrence | Yukon | Fraser
+2 | Timbuktu is in which country? | Mali | Niger | Chad | Mauritania
+2 | What is Scotland's largest loch by surface area? | Loch Lomond | Loch Ness | Loch Awe | Loch Morar
+2 | Which is the largest of the Canary Islands? | Tenerife | Gran Canaria | Lanzarote | Fuerteventura
+3 | What is the capital of Myanmar? | Naypyidaw | Yangon | Mandalay | Bagan
+3 | What is the southernmost point of mainland Africa? | Cape Agulhas | Cape of Good Hope | Cape Point | Cape Verde
+3 | Which country has the capital Paramaribo? | Suriname | Guyana | Belize | Paraguay
+2 | Which mountain range runs down the spine of Italy? | Apennines | Dolomites | Carpathians | Pyrenees
+3 | What is the capital of Sri Lanka's legislature? | Sri Jayawardenepura Kotte | Kandy | Galle | Jaffna
+list | Which of these countries are in Africa? | Kenya, Ghana, Morocco, Chad, Zambia, Senegal, Mali, Angola | Yemen, Nepal, Guyana, Laos, Oman, Bolivia
+list | Which of these cities are national capitals? | Lima, Oslo, Cairo, Hanoi, Nairobi, Ottawa, Vienna, Dublin | Sydney, Istanbul, Toronto, Rio de Janeiro, Zurich, Mumbai
+list | Which of these countries have a coastline? | Portugal, Croatia, Ecuador, Vietnam, Namibia, Belgium, Iraq, Bulgaria | Paraguay, Slovakia, Laos, Malawi, Armenia, Nepal
+list | Which of these are Scottish islands? | Skye, Mull, Islay, Arran, Jura, Lewis, Tiree, Barra | Anglesey, Wight, Lundy, Sark, Achill, Man
+list | Which of these countries border Germany? | Poland, Denmark, Austria, France, Belgium, Luxembourg, Switzerland, Netherlands | Italy, Hungary, Sweden, Slovakia, Slovenia, Spain
+number | How tall is Mount Everest, in metres? | 8849 | 5000 | 12000 | m
+number | How many member states does the United Nations have? | 193 | 100 | 300 |
+number | How tall is the CN Tower, in metres? | 553 | 200 | 900 | m
+number | How tall is Ben Nevis, in metres? | 1345 | 500 | 2500 | m
+number | How many countries border China by land? | 14 | 2 | 30 |
+number | How long is the Danube, in kilometres? | 2850 | 1000 | 5000 | km
+number | How many countries are in South America? | 12 | 4 | 30 |
+number | How far below sea level is the Challenger Deep, roughly, in metres? | 10935 | 5000 | 16000 | m
+number | How many stars are on the flag of Australia? | 6 | 1 | 20 |
+number | How tall is Niagara's Horseshoe Falls, roughly, in metres? | 57 | 20 | 150 | m
+dash | Which is larger by area? | Canada | China
+dash | Lisbon is the capital of... | Portugal | Spain
+dash | Which city is farther north? | Paris | Toronto
+dash | The Seine flows through... | Paris | Lyon
+dash | Which has more people? | Japan | Canada
+dash | Bogota is the capital of... | Colombia | Venezuela
+dash | The Great Barrier Reef is off... | Queensland | Tasmania
+dash | Which country is landlocked? | Bolivia | Peru
+dash | Which ocean is saltier on average? | Atlantic | Pacific
+dash | Tallinn is the capital of... | Estonia | Latvia
+dash | Which is the higher mountain? | K2 | Kilimanjaro
+dash | Zanzibar is part of... | Tanzania | Kenya
+dash | Which is farther west? | Reno, Nevada | Los Angeles
+dash | Riga is the capital of... | Latvia | Lithuania
+dash | Which river is longer? | Nile | Mississippi
+dash | Patagonia is shared by Argentina and... | Chile | Uruguay
+dash | The Isle of Skye is in the... | Inner Hebrides | Orkney Islands
+dash | Which lake is larger? | Superior | Victoria
+dash | Hobart is the capital of... | Tasmania | Victoria
+dash | Which country uses the krona? | Sweden | Finland
+
+# Lab Notes
+2 | Which element has the chemical symbol K? | Potassium | Krypton | Calcium | Phosphorus
+2 | Which planet has the shortest day? | Jupiter | Saturn | Earth | Mars
+2 | Which planet has the hottest surface? | Venus | Mercury | Mars | Jupiter
+2 | Which vitamin does skin make in sunlight? | Vitamin D | Vitamin A | Vitamin C | Vitamin K
+2 | What is the body's largest organ? | Skin | Liver | Lungs | Brain
+2 | Which acid is found in the human stomach? | Hydrochloric acid | Sulphuric acid | Nitric acid | Citric acid
+2 | What is the SI unit of force? | Newton | Joule | Pascal | Watt
+2 | Which blood type is the universal red cell donor? | O negative | AB positive | A negative | B positive
+2 | Bronze is mainly copper and which other metal? | Tin | Zinc | Lead | Nickel
+2 | Which planet spins tipped over on its side? | Uranus | Neptune | Saturn | Mars
+2 | Which gas is known as laughing gas? | Nitrous oxide | Nitric oxide | Ammonia | Argon
+2 | Which protein in red blood cells carries oxygen? | Haemoglobin | Insulin | Keratin | Collagen
+2 | About how long does sunlight take to reach Earth? | 8 minutes | 8 seconds | 1 hour | 1 day
+2 | Which element is named after the Greek word for the Sun? | Helium | Neon | Krypton | Phosphorus
+2 | CRISPR is a tool for editing what? | Genes | Images | Crystals | Sound
+2 | What is the formula V = IR known as? | Ohm's law | Hooke's law | Boyle's law | Faraday's law
+2 | Which metal is the best conductor of electricity? | Silver | Copper | Gold | Aluminium
+2 | Which metal has the highest melting point? | Tungsten | Iron | Titanium | Platinum
+2 | What is the smallest bone in the human body? | Stapes | Incus | Malleus | Hyoid
+2 | What is it called when a solid turns straight into a gas? | Sublimation | Deposition | Condensation | Fusion
+3 | Which particle carries the electromagnetic force? | Photon | Gluon | W boson | Neutrino
+2 | Hooke's law describes the behaviour of what? | Springs | Gases | Light | Planets
+2 | Boyle's law links a gas's pressure to its what? | Volume | Temperature | Mass | Colour
+3 | What is the most abundant metal in Earth's crust? | Aluminium | Iron | Calcium | Sodium
+2 | In DNA, which base pairs with adenine? | Thymine | Guanine | Cytosine | Uracil
+3 | Triton is a moon of which planet? | Neptune | Uranus | Saturn | Jupiter
+2 | On which planet is the volcano Olympus Mons? | Mars | Venus | Mercury | Earth
+3 | Where in the body is the scaphoid bone? | Wrist | Ankle | Neck | Knee
+3 | Roughly what is the half-life of carbon-14? | 5,730 years | 1,200 years | 12,000 years | 50,000 years
+2 | Which physicist gave us the uncertainty principle? | Werner Heisenberg | Erwin Schrodinger | Niels Bohr | Wolfgang Pauli
+2 | Which mineral is the softest on the Mohs scale? | Talc | Gypsum | Calcite | Fluorite
+2 | Which part of the brain coordinates balance and movement? | Cerebellum | Hippocampus | Amygdala | Hypothalamus
+2 | Which cloud type brings thunderstorms? | Cumulonimbus | Cirrus | Stratus | Altocumulus
+3 | The candela measures what? | Luminous intensity | Radioactivity | Loudness | Magnetism
+3 | Which of these is a flavour of quark? | Charm | Muon | Pion | Photon
+3 | Which enzyme in saliva starts breaking down starch? | Amylase | Pepsin | Lipase | Lactase
+3 | What was the first element to be made artificially? | Technetium | Plutonium | Polonium | Americium
+3 | What does a hygrometer measure? | Humidity | Altitude | Rainfall | Water depth
+3 | Which element is a liquid at room temperature besides mercury? | Bromine | Iodine | Chlorine | Gallium
+2 | What does the Kelvin scale call the freezing point of water? | 273.15 | 0 | 100 | 212
+list | Which of these are chemical elements? | Neon, Cobalt, Iodine, Boron, Nickel, Argon, Zinc, Tin | Bronze, Steel, Brass, Ammonia, Quartz, Methane
+list | Which of these are bones in the human body? | Femur, Tibia, Sternum, Ulna, Scapula, Patella, Radius, Fibula | Cornea, Aorta, Biceps, Trachea, Retina, Pancreas
+list | Which of these are SI units? | Newton, Joule, Pascal, Kelvin, Ampere, Hertz, Volt, Lux | Furlong, Stone, Fathom, Bushel, Acre, Pint
+list | Which of these are moons in our solar system? | Titan, Europa, Io, Triton, Phobos, Callisto, Enceladus, Miranda | Ceres, Sirius, Vega, Pluto, Betelgeuse, Eris
+list | Which of these are metals? | Lithium, Tungsten, Uranium, Calcium, Sodium, Titanium, Chromium, Magnesium | Sulphur, Helium, Carbon, Chlorine, Oxygen, Phosphorus
+number | How many elements are on the periodic table? | 118 | 60 | 180 |
+number | How many Earth days does Mercury take to orbit the Sun? | 88 | 20 | 200 | days
+number | How fast is sound in air at 20 degrees Celsius, in metres per second? | 343 | 100 | 700 | m/s
+number | At what temperature does pure ethanol boil, in Celsius? | 78 | 20 | 140 | C
+number | How many chromosomes does a typical human cell have? | 46 | 10 | 90 |
+number | What is the atomic number of gold? | 79 | 20 | 118 |
+number | How many teeth does a full adult human set have? | 32 | 12 | 60 |
+number | At what temperature does lead melt, roughly, in Celsius? | 327 | 100 | 800 | C
+number | How far away is the Moon on average, in thousands of kilometres? | 384 | 100 | 900 | thousand km
+number | What percentage of Earth's atmosphere is nitrogen? | 78 | 0 | 100 | %
+dash | Which is heavier? | Proton | Electron
+dash | Fe is the symbol for... | Iron | Fluorine
+dash | Which is a noble gas? | Xenon | Nitrogen
+dash | Lemon juice is... | Acidic | Alkaline
+dash | Which planet is bigger? | Uranus | Venus
+dash | Arteries carry blood... | Away from the heart | Toward the heart
+dash | Which travels faster? | Light | Sound
+dash | Insulin is a... | Hormone | Vitamin
+dash | Which has a longer wavelength? | Red light | Blue light
+dash | Igneous rock forms from... | Cooled magma | Pressed sand
+dash | The tibia is in the... | Leg | Arm
+dash | Na is the symbol for... | Sodium | Nickel
+dash | Which is denser? | Gold | Lead
+dash | Bacteria are... | Living cells | Viruses
+dash | Water expands when it... | Freezes | Thaws
+dash | Which is a renewable energy source? | Geothermal | Natural gas
+dash | A decibel measures... | Sound | Light
+dash | Which planet has more known moons? | Saturn | Mars
+dash | Rust is a form of iron... | Oxide | Chloride
+dash | An isotope has a different number of... | Neutrons | Protons
+
+# Way Back When
+2 | Who was the first emperor of Rome? | Augustus | Julius Caesar | Nero | Tiberius
+2 | In which year did Constantinople fall to the Ottomans? | 1453 | 1066 | 1204 | 1517
+2 | Who wrote the Ninety-five Theses? | Martin Luther | John Calvin | Erasmus | Thomas More
+2 | Which ship carried Charles Darwin around the world? | HMS Beagle | HMS Endeavour | HMS Victory | HMS Bounty
+2 | Which was the first self-governing country to give women the national vote? | New Zealand | United States | United Kingdom | France
+2 | Who was the first human in space? | Yuri Gagarin | Alan Shepard | John Glenn | Valentina Tereshkova
+2 | In which year was the US Declaration of Independence adopted? | 1776 | 1789 | 1765 | 1783
+2 | Which Apollo mission was cut short by an oxygen tank explosion? | Apollo 13 | Apollo 8 | Apollo 11 | Apollo 17
+2 | Which English king was made to seal Magna Carta? | King John | Henry II | Richard I | Edward I
+2 | Who led the English army that lost at Hastings in 1066? | Harold Godwinson | Edward the Confessor | Alfred the Great | Ethelred the Unready
+2 | Which general took war elephants over the Alps? | Hannibal | Scipio | Pyrrhus | Alexander
+2 | Who was Canada's first prime minister? | John A. Macdonald | Wilfrid Laurier | Mackenzie King | Robert Borden
+2 | Whose expedition was first to sail around the world, though he died on the way? | Ferdinand Magellan | Francis Drake | James Cook | Vasco da Gama
+2 | Florence Nightingale became famous during which war? | Crimean War | Boer War | Napoleonic Wars | First World War
+2 | Where did British codebreakers work on Enigma messages? | Bletchley Park | Chequers | Porton Down | Greenwich
+2 | Which treaty formally ended the First World War with Germany? | Versailles | Trianon | Utrecht | Tordesillas
+2 | Howard Carter found which pharaoh's tomb in 1922? | Tutankhamun | Ramesses II | Khufu | Akhenaten
+3 | The Peace of Westphalia ended which war? | Thirty Years' War | Hundred Years' War | Seven Years' War | Wars of the Roses
+3 | In which year was the Battle of Culloden? | 1746 | 1715 | 1689 | 1707
+3 | In which year did the union of England and Scotland create Great Britain? | 1707 | 1603 | 1801 | 1745
+2 | The Treaty of Tordesillas split new lands between Portugal and which country? | Spain | France | England | Netherlands
+3 | Who was Britain's prime minister when the Second World War began? | Neville Chamberlain | Winston Churchill | Clement Attlee | Stanley Baldwin
+3 | Who was the first emperor of a unified China? | Qin Shi Huang | Kublai Khan | Emperor Wu | Puyi
+3 | What was Genghis Khan's birth name? | Temujin | Kublai | Ogedei | Batu
+3 | In which year was the Battle of Vimy Ridge? | 1917 | 1915 | 1916 | 1918
+2 | Rome fought the Punic Wars against which power? | Carthage | Persia | Macedon | Gaul
+3 | Which emperor had the great church of Hagia Sophia built? | Justinian I | Constantine I | Theodosius II | Basil II
+3 | In which year did the Suez Canal open? | 1869 | 1914 | 1825 | 1901
+3 | The 1618 defenestration that sparked a war happened in which city? | Prague | Vienna | Budapest | Warsaw
+2 | The Meiji Restoration transformed which country? | Japan | China | Korea | Thailand
+2 | Who shot Archduke Franz Ferdinand? | Gavrilo Princip | Leon Czolgosz | Charlotte Corday | John Wilkes Booth
+2 | What is the name of the Norse site in Newfoundland? | L'Anse aux Meadows | Louisbourg | Signal Hill | Red Bay
+3 | In which year did the Halifax Explosion happen? | 1917 | 1912 | 1921 | 1905
+3 | Who led the English Peasants' Revolt of 1381? | Wat Tyler | Robert Kett | Jack Cade | Simon de Montfort
+1 | Which Scottish king won at Bannockburn? | Robert the Bruce | Malcolm III | James IV | David II
+3 | What was the capital of the Inca Empire? | Cusco | Quito | Machu Picchu | Lima
+3 | Which Roman wall lies farther north, across central Scotland? | Antonine Wall | Hadrian's Wall | Servian Wall | Aurelian Wall
+2 | Which queen ruled England for about nine days in 1553? | Lady Jane Grey | Mary I | Anne Boleyn | Catherine Parr
+1 | In which country did the 1917 October Revolution take place? | Russia | Germany | Hungary | Finland
+1 | Which war included the Siege of Leningrad? | Second World War | First World War | Crimean War | Napoleonic Wars
+list | Which of these people were US presidents? | Abraham Lincoln, Ulysses Grant, Harry Truman, Richard Nixon, William Taft, Herbert Hoover, Jimmy Carter, James Polk | Benjamin Franklin, Alexander Hamilton, Al Gore, Paul Revere, John Hancock, Henry Ford
+list | Which of these were invented before 1900? | Telephone, Photography, Typewriter, Steam train, Telescope, Hot-air balloon, Barometer, Bicycle | Television, Microwave oven, Laser, Nylon, Jet engine, Photocopier
+list | Which of these were Roman emperors? | Nero, Hadrian, Trajan, Caligula, Claudius, Vespasian, Titus, Diocletian | Hannibal, Pericles, Cicero, Spartacus, Leonidas, Virgil
+list | Which of these were battles of the First World War? | Somme, Verdun, Ypres, Passchendaele, Jutland, Gallipoli, Vimy Ridge, Marne | Waterloo, Midway, Agincourt, El Alamein, Culloden, Gettysburg
+list | Which of these people were queens of England or Britain? | Victoria, Anne, Mary I, Elizabeth I, Mary II, Elizabeth II, Catherine Parr, Anne Boleyn | Marie Antoinette, Cleopatra, Isabella of Castile, Catherine de Medici, Nefertiti, Joan of Arc
+number | In what year did the French Revolution begin? | 1789 | 1650 | 1900 |
+number | In what year did the Eiffel Tower open? | 1889 | 1820 | 1950 |
+number | In what year did the Wright brothers first fly a powered aircraft? | 1903 | 1870 | 1940 |
+number | In what year did Canada adopt the maple leaf flag? | 1965 | 1900 | 2000 |
+number | In what year was the Great Fire of London? | 1666 | 1500 | 1850 |
+number | In what year did the first person walk on the Moon? | 1969 | 1950 | 1990 |
+number | In what year did the Panama Canal open? | 1914 | 1850 | 1960 |
+number | How old was Queen Victoria when she became queen? | 18 | 5 | 50 |
+number | In what year did Columbus first reach the Americas? | 1492 | 1350 | 1650 |
+number | In what year did the Soviet Union break up? | 1991 | 1960 | 2010 |
+dash | Which came first? | Printing press | Telescope
+dash | Which happened first? | Moon landing | Fall of the Berlin Wall
+dash | Napoleon was exiled for good to... | Saint Helena | Corsica
+dash | The Aztecs lived in what is now... | Mexico | Peru
+dash | Which was built first? | Great Pyramid of Giza | Parthenon
+dash | Cleopatra ruled... | Egypt | Persia
+dash | Which war came first? | Crimean War | Boer War
+dash | Which empire was larger at its peak? | British Empire | Roman Empire
+dash | William Wallace fought for... | Scotland | Wales
+dash | The Magna Carta dates from the... | 13th century | 16th century
+dash | Which came first? | Bronze Age | Iron Age
+dash | The Boston Tea Party was before... | The American Revolution | The Pilgrims landed
+dash | The Spanish Armada sailed against... | England | France
+dash | Who came first? | Socrates | Aristotle
+dash | Vikings came from... | Scandinavia | Central Asia
+dash | The samurai were warriors of... | Japan | China
+dash | Which happened first? | French Revolution | US Civil War
+dash | Joan of Arc fought for... | France | England
+dash | Which was invented first? | Telegraph | Telephone
+dash | The Klondike gold rush was in... | Yukon | Alberta
+
+# Wild Things
+2 | Which bird has the largest wingspan? | Wandering albatross | Andean condor | Golden eagle | Marabou stork
+2 | What is the largest land carnivore? | Polar bear | Tiger | Lion | Brown hyena
+2 | What is the heaviest living reptile? | Saltwater crocodile | Komodo dragon | Green anaconda | Leatherback turtle
+2 | What is a badger's home called? | Sett | Drey | Holt | Form
+2 | What is a baby hare called? | Leveret | Kit | Fawn | Cygnet
+2 | Besides the platypus, which animal is an egg-laying mammal? | Echidna | Aardvark | Wombat | Pangolin
+2 | What is the largest rodent in the world? | Capybara | Beaver | Porcupine | Coypu
+2 | Which butterfly migrates from Canada to Mexico? | Monarch | Painted lady | Swallowtail | Red admiral
+2 | Which spice comes from a crocus? | Saffron | Turmeric | Paprika | Sumac
+2 | What is the fastest bird in a dive? | Peregrine falcon | Golden eagle | Swift | Osprey
+2 | What is Scotland's national animal? | Unicorn | Lion | Red deer | Golden eagle
+2 | What is the largest fish in the sea? | Whale shark | Basking shark | Great white shark | Manta ray
+2 | Lemurs live wild only on which island nation? | Madagascar | Sri Lanka | Borneo | Mauritius
+2 | What do you call a butterfly's pupa? | Chrysalis | Nymph | Larva | Instar
+2 | What is a male bee called? | Drone | Worker | Scout | Stag
+2 | Which male fish carries and gives birth to the young? | Seahorse | Clownfish | Salmon | Lionfish
+2 | Which flightless parrot is found only in New Zealand? | Kakapo | Kea | Galah | Lorikeet
+3 | What is a squirrel's nest called? | Drey | Sett | Holt | Eyrie
+3 | What is an otter's den called? | Holt | Lodge | Form | Warren
+3 | What is a group of flamingos called? | Flamboyance | Skulk | Parliament | Clowder
+2 | What is a large swirling flock of starlings called? | Murmuration | Unkindness | Exaltation | Charm
+3 | Which of these is the closest living relative of elephants? | Hyrax | Hippopotamus | Rhinoceros | Tapir
+2 | What is the okapi's closest living relative? | Giraffe | Zebra | Horse | Eland
+3 | Gulo gulo is the scientific name of which animal? | Wolverine | Badger | Otter | Lynx
+3 | Panthera uncia is the scientific name of which big cat? | Snow leopard | Jaguar | Leopard | Clouded leopard
+2 | Ursus arctos is which bear? | Brown bear | Polar bear | American black bear | Sloth bear
+2 | Which of these animals has blue blood? | Horseshoe crab | Earthworm | Salmon | Tree frog
+3 | Vanilla comes from which kind of plant? | Orchid | Lily | Palm | Fern
+2 | Which wood is traditionally used for cricket bats? | Willow | Ash | Maple | Beech
+2 | Axolotls are native to which country? | Mexico | Brazil | Japan | Australia
+2 | What is Britain's only native venomous snake? | Adder | Grass snake | Smooth snake | Asp viper
+2 | What is the study of fungi called? | Mycology | Phycology | Bryology | Virology
+3 | Which dog breed is famous for not barking normally? | Basenji | Beagle | Saluki | Whippet
+2 | Which animal has horizontal, slot-shaped pupils? | Goat | Fox | Owl | Lynx
+2 | A gharial is a type of what? | Crocodilian | Antelope | Turtle | Eel
+2 | How many arms does a squid have, not counting its two tentacles? | Eight | Six | Ten | Four
+2 | Which bird lays its eggs in other birds' nests across Britain and Europe? | Cuckoo | Wren | Nightjar | Magpie
+2 | What does a herpetologist study? | Reptiles and amphibians | Shellfish | Spiders | Diseases
+2 | Which tree does amber mostly come from? | Conifers | Oaks | Birches | Willows
+1 | What is a female fox called? | Vixen | Jill | Sow | Hind
+list | Which of these are birds? | Ostrich, Puffin, Kestrel, Toucan, Emu, Heron, Kiwi, Dunlin | Pangolin, Lemur, Axolotl, Marmot, Gecko, Narwhal
+list | Which of these are dog breeds? | Beagle, Boxer, Whippet, Pug, Akita, Saluki, Corgi, Papillon | Manx, Ragdoll, Persian, Siamese, Sphynx, Appaloosa
+list | Which of these animals are mammals? | Dolphin, Bat, Platypus, Walrus, Hedgehog, Manatee, Armadillo, Otter | Penguin, Shark, Newt, Iguana, Turtle, Seahorse
+list | Which of these are trees? | Rowan, Larch, Alder, Sycamore, Hornbeam, Aspen, Baobab, Yew | Thistle, Foxglove, Bracken, Clover, Nettle, Heather
+list | Which of these animals hatch from eggs? | Crocodile, Salmon, Ostrich, Platypus, Gecko, Moth, Penguin, Frog | Dolphin, Koala, Bat, Walrus, Elephant, Hamster
+number | How many months is an African elephant pregnant? | 22 | 5 | 40 | months
+number | How many bones are in a giraffe's neck? | 7 | 1 | 50 |
+number | How many days does a chicken egg take to hatch? | 21 | 5 | 60 | days
+number | How many days is a dog pregnant, on average? | 63 | 20 | 150 | days
+number | How many eyes does a typical spider have? | 8 | 1 | 30 |
+number | How many teeth does an adult dog have? | 42 | 10 | 80 |
+number | How many legs does a lobster have, counting its claws? | 10 | 2 | 40 |
+number | How many days does a mouse pregnancy last, on average? | 20 | 5 | 90 | days
+number | How long is an adult blue whale, roughly, in metres? | 25 | 5 | 70 | m
+number | What is the peregrine falcon's top diving speed, roughly, in km/h? | 320 | 100 | 600 | km/h
+dash | A dolphin is a... | Mammal | Fish
+dash | Which is faster? | Cheetah | Greyhound
+dash | Koalas mostly eat... | Eucalyptus | Bamboo
+dash | A tadpole becomes a... | Frog | Lizard
+dash | Which has antlers? | Moose | Goat
+dash | A mule is a donkey crossed with a... | Horse | Zebra
+dash | Wild penguins mostly live in the... | Southern Hemisphere | Northern Hemisphere
+dash | Which is bigger? | Colossal squid | Giant Pacific octopus
+dash | Spiders are... | Arachnids | Insects
+dash | Venus flytraps catch... | Insects | Seeds
+dash | A gosling is a baby... | Goose | Duck
+dash | Which sleeps through winter? | Hedgehog | Red fox
+dash | Which is a big cat genus? | Panthera | Felis
+dash | A group of wolves is a... | Pack | Pride
+dash | Which bird can't fly? | Cassowary | Puffin
+dash | Tigers live wild in... | Asia | Africa
+dash | A doe is a female... | Deer | Bear
+dash | Which has the longer lifespan? | Giant tortoise | Horse
+dash | Conifers mostly keep their... | Needles all year | Flowers all year
+dash | A Clydesdale is a breed of... | Horse | Cattle
