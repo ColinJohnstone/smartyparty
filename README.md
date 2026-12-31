@@ -7,7 +7,7 @@ An original party quiz for 1 to 8 players, made for a homebrew Nintendo Switch. 
 ![Title screen](docs/title.jpg)
 
 - About 5,250 questions in 18 categories, 745 of them pictures and tunes
-- 14 games, plus computer players when you're short of people
+- 15 games, plus computer players when you're short of people
 - 36 pixel-art characters, or make a person of your own
 - Works with controllers, single Joy-Cons and the touch screen
 
@@ -39,7 +39,7 @@ Install [LÖVE 11.5](https://love2d.org), then drag this folder onto it. The key
 
 | Group | Games |
 |---|---|
-| Main events | The Big Show, Party Night, Boss Battle |
+| Main events | The Big Show, One Category, Party Night, Boss Battle |
 | Quick quizzes | Buzzer Battle, Hot Potato, Wager, Step Up, Blackout, Picture This |
 | Brain games | Timeline, Higher or Lower, Brain Race |
 | Just you | Three Strikes, Brain Test |
@@ -60,6 +60,10 @@ Questions are plain text files. [How to add questions](packs/HOW%20TO%20ADD%20QU
 | `cast.lua`, `person.lua`, `monsters.lua`, `sprite.lua` | The pixel art, drawn in code |
 | `packs/`, `facts/` | Questions, pictures, tunes and facts |
 | `audio/`, `voice/` | Music, sound effects and the host's voice |
+
+## Versions
+
+The version is on the title screen, and it's set in `name.lua`. [CHANGELOG.md](CHANGELOG.md) lists what's new in each one.
 
 ## Credits
 

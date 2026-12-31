@@ -63,6 +63,11 @@ right in a row gives a heart to whoever needs it most. Out of hearts, you're kno
 your next right answer gets you up again. You lose if everyone's down at once (with five or
 more players, three quarters of you). There are five monsters and three strengths, and the
 game remembers which ones you've beaten.
+One Category: pick a category and play nothing else, for 1 to 8 players. Choose 10, 20 or 30
+questions, or let "Surprise me" choose the category. Everyone answers at once if they each have
+a controller, or you take turns. Harder questions and faster answers score more, and the last
+three count double. On your own, it keeps a best score for every category and length. You can
+pick a category here even if it's switched off in Categories.
 Buzzer Battle: twelve questions for 2 to 8 players with a controller each. The question appears
 one word at a time. Press any button to buzz, then you have six seconds to pick the answer.
 It's worth 300 points at the first word and 100 by the last. Get it wrong and you lose 100 and

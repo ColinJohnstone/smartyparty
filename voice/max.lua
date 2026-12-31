@@ -890,4 +890,5 @@ return {["welcome"]={0,11760,1.48,"233221222222113210","Welcome to Smarty Party!
 ["higher"]={6274692,15439,2.3,"2333222233100002232311222200","Higher or Lower! Keep that streak alive."},
 ["lockout"]={6290131,7815,0.78,"1320332000","Locked out!"},
 ["inorder"]={6297946,9395,1.09,"33232232022100","All in the right order!"},
-["streakup"]={6307341,9832,1.18,"322232222233100","That's five in a row!"}}
+["streakup"]={6307341,9832,1.18,"322232222233100","That's five in a row!"},
+["onecat"]={6317173,12997,1.72,"233233222122311131010","One category, start to finish!"}}

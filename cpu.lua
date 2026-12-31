@@ -214,8 +214,8 @@ return function(K)
       for i, s in ipairs(list) do
         if s.cpu and b.phase == "ask" and (not b.who or b.who == i) and not b.picks[i] then after(s, b.q, QUIZ[M.level][1] * 0.85, QUIZ[M.level][2] * 0.85, dt, function() b.press(s.dev, "face", POSN[guess(b.q)]); chirp(i) end) end
       end
-    elseif state == K.picture then
-      local c = K.picture
+    elseif state == K.picture or state == K.onecat then
+      local c = state
       if c.phase ~= "ask" or c.q.wait > 0 then return end
       for i, s in ipairs(list) do
         if s.cpu and c.phase == "ask" and (not c.who or c.who == i) and not c.pick[i] then

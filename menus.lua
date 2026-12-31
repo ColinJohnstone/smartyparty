@@ -169,6 +169,7 @@ return function(K)
     panel(400, 616, 480, 88, C.deep, 0.97, 16)
     A.text(I.nx and "Press any button, or tap" or "Press any button", 400, 622, 480, "display", 40, { C.sun[1] * p + 0.2, C.sun[2] * p + 0.2, C.sun[3] * p + 0.1 }, "center")
     A.text(I.nx and "Next: connect controllers, up to 8" or "Plus or minus: set up controllers", 400, 672, 480, "body", 19, C.snow, "center")
+    if NAME.version then A.text("Version " .. NAME.version, 960, 676, 290, "body", 20, C.mist, "right") end
     hit(0, 0, 1280, 660, function() title.press("touch", "face", "right") end)
     hit(400, 662, 480, 42, function() K.setupControllers() end)
   end
@@ -362,11 +363,12 @@ return function(K)
     { "Buzzer Battle", "The question appears one word at a time, and it's worth less with every word. Buzz early if you dare: get it wrong and you're locked out.", "2 to 8, a controller each" },
     { "Timeline", "Inventions, films, battles, songs. Put four of them in the order they happened, earliest first.", "1 to 8 players" },
     { "Higher or Lower", "Taller or shorter? Faster or slower? Call it right and keep your streak going, because every one in a row is worth more.", "1 to 8 players" },
+    { "One Category", "Know everything about history, music or Harry Potter? Pick one category and play nothing else, for 10, 20 or 30 questions.", "1 to 8 players" },
   }
   -- How they're laid out: five groups, with only one group's games on show. Up and down changes
   -- the group, left and right goes along it, and each group remembers where you were.
   local GROUPS = {
-    { "Main events", { 1, 14, 15 }, 1 },
+    { "Main events", { 1, 19, 14, 15 }, 1 },
     { "Quick quizzes", { 16, 12, 13, 5, 6, 2 }, 16 },
     { "Brain games", { 17, 18, 3 }, 17 },
     { "Just you", { 7, 4 }, 7 },
@@ -411,7 +413,7 @@ return function(K)
       local ok, why = canPlay(i)
       if P.count() == 0 and i ~= 3 and i ~= 4 then ok, why = false, "No questions found. Check the packs folder." end
       if not ok then modes.msg = why; S.play("no"); return end
-      S.play("ok"); go(({ K.show.setup, K.picture, K.brain, K.test, K.climb, K.avalanche, K.solo, [12] = K.potato, [13] = K.wager, [14] = K.party, [15] = K.boss, [16] = K.buzzer, [17] = K.timeline, [18] = K.higher })[i])
+      S.play("ok"); go(({ K.show.setup, K.picture, K.brain, K.test, K.climb, K.avalanche, K.solo, [12] = K.potato, [13] = K.wager, [14] = K.party, [15] = K.boss, [16] = K.buzzer, [17] = K.timeline, [18] = K.higher, [19] = K.onecat })[i])
     elseif v == "bottom" then S.play("move"); toPlayers() end
   end
   local function preview(i, x, y, t)                       -- a little scene for each item, 580 by 262
@@ -605,6 +607,21 @@ return function(K)
         K.panel(bx, by, 132, 74, C.snow, 0.97, 10); A.fit(set[k][1], bx + 6, by + 6, 120, 62, "body", 21, C.ink, "center", 12)
         if e > 0.95 then A.col(C.sun); g.rectangle("fill", bx + 64, by + 70, 4, 34); g.circle("fill", bx + 66, y + 155, 9); A.text(set[k][2], bx - 4, y + 172, 140, "display", 34, C.sun, "center") end
       end
+    elseif i == 19 then                                    -- the light runs round the categories and lands on one
+      local list, n9 = P.every(), 9
+      local lap, c = math.floor(t / 4.2), t % 4.2
+      local step = c < 2.4 and math.floor(12 * (1 - (1 - c / 2.4) ^ 2)) or 12
+      local lit = (lap * 5 + step) % n9
+      for k = 0, n9 - 1 do
+        local q = list[(lap * n9 + k) % math.max(1, #list) + 1]
+        if q then
+          local bx, by, on = x + 14 + k % 3 * 186, y + 16 + math.floor(k / 3) * 80, k == lit
+          local won = on and c > 2.4
+          K.panel(bx, by, 178, 72, on and C.sun or C.deep, (won or c < 2.4) and 0.97 or 0.5, 10)
+          K.show.square(bx + 10, by + 20, 32, K.catColor(q[1]), true)
+          A.fit(q[1], bx + 50, by + 4, 122, 64, "display", won and 26 or 23, on and C.ink or C.snow, "left", 12)
+        end
+      end
     elseif i == 18 then                                    -- two bars, and which one's bigger
       local list = { { "The Eiffel Tower", 330 }, { "The CN Tower", 553 }, { "The Shard", 310 }, { "Burj Khalifa", 828 }, { "Big Ben's tower", 96 } }
       local k = math.floor(t / 3.2)
@@ -627,7 +644,7 @@ return function(K)
     end
   end
   -- Every game has a colour and a sign of its own.
-  local TINT = { "FFC83D", "2ED3B7", "FF6B5E", "B77BFF", "4FA8FF", "FF9340", "FF5F8F", "8FB0BE", "8FB0BE", "8FB0BE", "8FB0BE", "A6E04B", "5AD1FF", "FF7AE0", "F0503C", "FFE45C", "8FB4FF", "34C98E" }
+  local TINT = { "FFC83D", "2ED3B7", "FF6B5E", "B77BFF", "4FA8FF", "FF9340", "FF5F8F", "8FB0BE", "8FB0BE", "8FB0BE", "8FB0BE", "A6E04B", "5AD1FF", "FF7AE0", "F0503C", "FFE45C", "8FB4FF", "34C98E", "FFAE9E" }
   for i, h in ipairs(TINT) do TINT[i] = A.hex(h) end
   modes.tint = TINT
   local function sign(i, x, y, s, c, dark)                 -- drawn round x, y; dark is the colour of the gaps
@@ -670,6 +687,8 @@ return function(K)
       g.rectangle("fill", -37, -38, 6, 34); g.rectangle("fill", -3, 4, 6, 34); g.rectangle("fill", 31, -38, 6, 34)
     elseif i == 18 then                                    -- up or down
       g.polygon("fill", -44, 0, -24, -36, -4, 0); g.rectangle("fill", -32, -2, 16, 36); g.polygon("fill", 4, 0, 24, 36, 44, 0); g.rectangle("fill", 16, -34, 16, 36)
+    elseif i == 19 then                                    -- four squares, and one of them picked
+      g.setLineWidth(6); for k = 0, 3 do g.rectangle(k == 1 and "fill" or "line", -38 + k % 2 * 42, -38 + math.floor(k / 2) * 42, 34, 34, 5) end
     else for k = -1, 1 do g.rectangle("fill", -40, k * 28 - 4, 80, 8, 4); g.circle("fill", ({ 16, -18, 6 })[k + 2], k * 28, 12) end end
     g.pop()
   end
@@ -946,7 +965,7 @@ return function(K)
     if results.again == K.climb then return s.won and "Reached the top" or "Step " .. s.pos end
     if results.again == K.avalanche then return s.out and "Out on question " .. s.out or "Still in the light" end
     if results.again == K.potato then return s.out and "Blown up at bomb " .. s.out or plural(s.hearts, "life", "lives") .. " left" end
-    if results.again == K.picture or results.again == K.brain or results.again == K.wager or results.again == K.buzzer or results.again == K.timeline or results.again == K.higher then return s.pts .. " points" end
+    if results.again == K.picture or results.again == K.brain or results.again == K.wager or results.again == K.buzzer or results.again == K.timeline or results.again == K.higher or results.again == K.onecat then return s.pts .. " points" end
     if results.team then return s.pts .. " damage" end
     return s.right .. " of " .. s.asked .. " right"
   end

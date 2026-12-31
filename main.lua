@@ -17,7 +17,7 @@ local best = 0
 local POSN = { "top", "right", "bottom", "left" }
 local INDEX = { top = 1, right = 2, bottom = 3, left = 4 }
 local DIFF = { "Easy", "Medium", "Hard" }
-local K = { inGame = {}, brain = {}, test = {}, potato = {}, wager = {}, party = {}, boss = {}, buzzer = {}, timeline = {}, higher = {} }           -- shared with show.lua and the round files
+local K = { inGame = {}, brain = {}, test = {}, potato = {}, wager = {}, party = {}, boss = {}, buzzer = {}, timeline = {}, higher = {}, onecat = {} }           -- shared with show.lua and the round files
 local options, editor = {}, {}
 local title, lobby, modes, packs, climb, avalanche, solo, results, cats, stats, picture = {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}
 
@@ -1265,6 +1265,7 @@ local GUIDE = {
   [K.buzzer] = { "Buzzer Battle", "The question appears a word at a time. Press any button to buzz.", "Then you've six seconds to pick the answer.", "It's worth 300 at the first word and 100 by the last, so buzz early if you dare.", "Get it wrong and you lose 100 and you're locked out. The last three count double." },
   [K.timeline] = { "Timeline", "Four things that happened, one on each button.", "Press them in order, earliest first. Press one again to take it back.", "You get 50 for each one in the right place, and up to 200 more if they all are.", "The last round counts double." },
   [K.higher] = { "Higher or Lower", "You can see the first number. Is the next one higher or lower?", "Press the top button for higher, or the bottom one for lower.", "Right answers are worth 100, then 200, 300, 400 and 500 as your streak grows. A miss starts it again.", "On your own, you've three lives and a best score to beat." },
+  [K.onecat] = { "One Category", "Every question comes from the category you picked.", "Everyone answers at once, or in turn if you're sharing a controller.", "Harder questions and faster answers score more. The last three count double.", "On your own, there's a best score for every category." },
   [K.party] = { "Party Night", "Different games in a row, on one scoreboard.", "First place gets 10 party points, then 7, 5, 4, 3, 2 and 1.", "The last game counts double." },
 }
 local SHOWGUIDE = { "The Big Show", "Every round scores points, and enough points win you a coloured square.", "The square is the colour of the category that took you over the line.", "Before the final you can hold up to four. Then it's one race for each category.", "Fill your box to win. If nobody does, the most squares wins." }
@@ -1333,7 +1334,7 @@ end
 -- move from a cheerful one to a tense one, then to the final's, and never back down.
 local PATH = { [climb] = { "r2", "r3", "final" }, [avalanche] = { "r3", "r4", "final" }, [solo] = { "r1", "r4", "final" }, [picture] = { "r1", "r3", "final" }, [K.brain] = { "r2", "r4", "final" }, [K.test] = { "r2", "r3", "r4" },
   [K.potato] = { "r3", "r4", "final" }, [K.wager] = { "r2", "r4", "final" }, [K.party] = { "r1", "r1", "r2" }, [K.boss] = { "r3", "r4", "final" },
-  [K.buzzer] = { "r2", "r4", "final" }, [K.timeline] = { "r1", "r3", "final" }, [K.higher] = { "r2", "r3", "final" } }
+  [K.buzzer] = { "r2", "r4", "final" }, [K.timeline] = { "r1", "r3", "final" }, [K.higher] = { "r2", "r3", "final" }, [K.onecat] = { "r1", "r3", "final" } }
 local function music()
   local x
   if state == climb then
@@ -1416,13 +1417,14 @@ require("strip")(K)
 require("buzzer")(K)
 require("timeline")(K)
 require("higher")(K)
+require("onecat")(K)
 require("menus")(K)
 require("party")(K)
 K.show = require("show")(K)
 controls = require("controls")(K)
 
 local inGame = K.inGame
-for s in pairs { [climb] = true, [avalanche] = true, [solo] = true, [picture] = true, [K.brain] = true, [K.test] = true, [K.potato] = true, [K.wager] = true, [K.boss] = true, [K.party] = true, [K.buzzer] = true, [K.timeline] = true, [K.higher] = true } do inGame[s] = true end
+for s in pairs { [climb] = true, [avalanche] = true, [solo] = true, [picture] = true, [K.brain] = true, [K.test] = true, [K.potato] = true, [K.wager] = true, [K.boss] = true, [K.party] = true, [K.buzzer] = true, [K.timeline] = true, [K.higher] = true, [K.onecat] = true } do inGame[s] = true end
 local function press(dev, kind, v, p)
   if pairing then return end
   if dev ~= "touch" then
@@ -1473,7 +1475,7 @@ function love.load()
   pace = math.max(1, math.min(3, tonumber(set:match("^%d\n%d\n(%d)")) or 2))
   K.rumbles(set:match("^%d\n%d\n%d\n%d\n(%d)") ~= "0")
   best = tonumber(P.readSave("best.txt") or "") or 0
-  K.show.loadChoice(); climb.load(P.readSave("climb.txt")); K.brain.load(P.readSave("brain_race.txt")); K.test.load(P.readSave("brain_test.txt")); K.potato.load(P.readSave("potato.txt")); K.party.load(P.readSave("party.txt")); K.boss.load(P.readSave("boss.txt")); K.facts.load(); K.higher.load(P.readSave("higher.txt"))
+  K.show.loadChoice(); climb.load(P.readSave("climb.txt")); K.brain.load(P.readSave("brain_race.txt")); K.test.load(P.readSave("brain_test.txt")); K.potato.load(P.readSave("potato.txt")); K.party.load(P.readSave("party.txt")); K.boss.load(P.readSave("boss.txt")); K.facts.load(); K.onecat.load(P.readSave("category.txt")); K.higher.load(P.readSave("higher.txt"))
   love.keyboard.setKeyRepeat(false)
   go(title)
 end

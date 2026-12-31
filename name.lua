@@ -3,5 +3,6 @@ return {
   lead = "",                          -- small line above the title ("" for none)
   title = "Smarty Party",
   full = "Smarty Party",
+  version = "1.1",                    -- shown on the title screen; goes up with every release
   tagline = "Everybody thinks they know. Prove it.",
 }

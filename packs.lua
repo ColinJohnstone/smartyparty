@@ -223,7 +223,7 @@ end
 local function gather(kind, allow, anyPack)
   local o = {}
   for _, p in ipairs(P.list) do if p.on or anyPack then
-    for _, q in ipairs(kind == "qs" and p.qs or p.extra[kind]) do if (anyPack or not P.off[q.cat]) and allow(p, q) then o[#o + 1] = q end end
+    for _, q in ipairs(kind == "qs" and p.qs or p.extra[kind]) do if (anyPack or not P.off[q.cat] or q.cat == P.only) and allow(p, q) then o[#o + 1] = q end end
   end end
   return o
 end
