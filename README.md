@@ -6,7 +6,7 @@ An original party quiz for 1 to 8 players, made for a homebrew Nintendo Switch. 
 
 ![Title screen](docs/title.jpg)
 
-- About 5,250 questions in 18 categories, 745 of them pictures and tunes
+- About 6,000 questions in 21 categories, 745 of them pictures and tunes
 - 15 games, plus computer players when you're short of people
 - 36 pixel-art characters, or make a person of your own
 - Works with controllers, single Joy-Cons and the touch screen

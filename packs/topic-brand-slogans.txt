@@ -1,0 +1,258 @@
+name: Brand Slogans
+
+# Brand Slogans
+1 | Which brand says "Just Do It"? | Nike | Adidas | Puma | Reebok
+1 | Which restaurant says "I'm Lovin' It"? | McDonald's | Burger King | Wendy's | Subway
+1 | Whose chicken is "Finger Lickin' Good"? | KFC | Popeyes | Chick-fil-A | Mary Brown's
+1 | Which restaurant told you to "Have It Your Way"? | Burger King | McDonald's | Taco Bell | Pizza Hut
+1 | Which sandwich chain says "Eat Fresh"? | Subway | Quiznos | Mr. Sub | Arby's
+1 | Which sweets tell you to "Taste the Rainbow"? | Skittles | Starburst | M&M's | Smarties
+1 | Which drink "gives you wings"? | Red Bull | Monster | Gatorade | Sprite
+1 | Which chocolate bar goes with "Have a break"? | KitKat | Twix | Mars | Snickers
+1 | Which sweets "melt in your mouth, not in your hands"? | M&M's | Skittles | Reese's | Maltesers
+1 | Which company told people to "Think Different"? | Apple | IBM | Dell | Sony
+1 | Which make-up brand says "Because You're Worth It"? | L'Oréal | Maybelline | CoverGirl | Revlon
+1 | Which brand asked "Maybe she's born with it"? | Maybelline | L'Oréal | Avon | Clinique
+1 | Which breakfast cereal is "Grrreat!"? | Frosted Flakes | Cheerios | Froot Loops | Corn Pops
+1 | Which cereal goes "Snap! Crackle! Pop!"? | Rice Krispies | Shreddies | Lucky Charms | Raisin Bran
+1 | Which cereal is "The Breakfast of Champions"? | Wheaties | Cheerios | Special K | Weetabix
+1 | "Silly rabbit" goes with which cereal? | Trix | Froot Loops | Cap'n Crunch | Life
+1 | "They're magically delicious" is about which cereal? | Lucky Charms | Trix | Count Chocula | Cheerios
+1 | Which chips warn "Once you pop, you can't stop"? | Pringles | Lay's | Doritos | Ruffles
+1 | Which chips dared you: "Betcha can't eat just one"? | Lay's | Pringles | Cheetos | Tostitos
+1 | "Got Milk?" was an advert for what? | Milk | Cookies | Cereal | Cheese
+1 | Which car maker makes "The Ultimate Driving Machine"? | BMW | Audi | Porsche | Lexus
+1 | Which chocolate bar says "You're not you when you're hungry"? | Snickers | Mars | Twix | Milky Way
+1 | Which soft drink told you to "Obey Your Thirst"? | Sprite | Fanta | Pepsi | 7 Up
+1 | Which drink tells you to "Do the Dew"? | Mountain Dew | Dr Pepper | Fanta | Crush
+1 | Which drink used the slogan "Open Happiness"? | Coca-Cola | Pepsi | Sprite | Fanta
+1 | Which toy shop's kids sang that they didn't want to grow up? | Toys "R" Us | Hamleys | FAO Schwarz | Build-A-Bear
+1 | Which company promises to "Save Money. Live Better."? | Walmart | Target | Costco | IKEA
+1 | Which shop says "Expect More. Pay Less."? | Target | Walmart | Sears | Best Buy
+1 | Which paper towel is "the quicker picker-upper"? | Bounty | Brawny | Viva | Sponge Towels
+1 | Which battery's bunny "keeps going and going"? | Energizer | Duracell | Panasonic | Rayovac
+1 | Which place calls itself "The Happiest Place on Earth"? | Disneyland | Legoland | Universal Studios | Sea World
+1 | "What happens here, stays here" is about which city? | Las Vegas | Miami | New Orleans | Hollywood
+1 | Which razor brand is "The Best a Man Can Get"? | Gillette | Schick | Bic | Wilkinson Sword
+1 | Which pizza chain shouts its own name with "Pizza! Pizza!"? | Little Caesars | Domino's | Pizza Hut | Papa John's
+1 | "Better Ingredients. Better Pizza." belongs to whom? | Papa John's | Domino's | Pizza Hut | Little Caesars
+1 | Which peanut butter cup said "Two great tastes that taste great together"? | Reese's | Butterfinger | Baby Ruth | Oh Henry!
+1 | Which coffee chain says "America Runs on" its name? | Dunkin' | Starbucks | Tim Hortons | Peet's
+1 | Which Canadian chain used the slogan "Always Fresh"? | Tim Hortons | Second Cup | Country Style | Robin's
+1 | Which contest told Canadians to "Roll up the rim to win"? | Tim Hortons | McDonald's | Harvey's | Swiss Chalet
+1 | Which beer declared "I Am Canadian"? | Molson Canadian | Labatt Blue | Moosehead | Sleeman
+1 | Which sports drink asked "Is it in you?" | Gatorade | Powerade | Lucozade | Vitaminwater
+1 | Which search engine once had the motto "Don't be evil"? | Google | Yahoo! | Bing | Ask Jeeves
+1 | Which stores say "You can do it. We can help."? | Home Depot | Lowe's | RONA | IKEA
+1 | "Now you're playing with power" sold which console? | Nintendo | Sega Genesis | PlayStation | Atari
+1 | Which card company says "There are some things money can't buy"? | Mastercard | Visa | Discover | Diners Club
+2 | In 1984, which chain's advert asked "Where's the beef?" | Wendy's | Arby's | Burger King | Harvey's
+2 | Which car rental firm said "We Try Harder"? | Avis | Hertz | Budget | Enterprise
+2 | Avis said "We Try Harder" because it was number two. Who was number one? | Hertz | Budget | National | Alamo
+2 | Which company said "A Diamond Is Forever"? | De Beers | Tiffany | Cartier | Pandora
+2 | Which car did the 1959 advert "Think Small" sell? | Volkswagen Beetle | Mini Cooper | Fiat 500 | Smart car
+2 | Which watch "takes a licking and keeps on ticking"? | Timex | Casio | Swatch | Rolex
+2 | Which coffee is "Good to the Last Drop"? | Maxwell House | Folgers | Nescafé | Nabob
+2 | "The best part of wakin' up" is which coffee in your cup? | Folgers | Maxwell House | Nescafé | Lavazza
+2 | Which credit card said "Don't leave home without it"? | American Express | Visa | Mastercard | Discover
+2 | Which insurance company says "You're in good hands"? | Allstate | State Farm | Geico | Progressive
+2 | Which insurer is there "like a good neighbor"? | State Farm | Allstate | Aflac | Nationwide
+2 | Which insurer promised that 15 minutes could save you 15 percent? | Geico | Progressive | Allstate | Farmers
+2 | Which courier was for when it "absolutely, positively has to be there overnight"? | FedEx | UPS | DHL | Purolator
+2 | Which delivery firm asked "What can brown do for you?" | UPS | FedEx | DHL | Canada Post
+2 | Which soup is "M'm! M'm! Good!"? | Campbell's | Heinz | Progresso | Lipton
+2 | "Beanz Meanz" which brand? | Heinz | Bush's | Branston | Libby's
+2 | Which German car brand uses "Vorsprung durch Technik"? | Audi | BMW | Opel | Mercedes-Benz
+2 | Which car maker promises "The Best or Nothing"? | Mercedes-Benz | BMW | Rolls-Royce | Volvo
+2 | Which car maker went "Zoom-Zoom"? | Mazda | Toyota | Nissan | Kia
+2 | Which car maker says "Oh, what a feeling!"? | Toyota | Honda | Subaru | Mazda
+2 | Which trucks were sold as "Like a Rock"? | Chevrolet | Ford | Dodge | GMC
+2 | Which trucks are "Built Tough"? | Ford | Ram | Toyota | Chevrolet
+2 | Which car maker says "The Power of Dreams"? | Honda | Hyundai | Nissan | Kia
+2 | "Nothing Runs Like a" what? | Deere | Harley | Jaguar | Ferrari
+2 | Which phone maker was "Connecting People"? | Nokia | Motorola | Ericsson | BlackBerry
+2 | Which US phone company asked "Can you hear me now?" | Verizon | AT&T | Sprint | T-Mobile
+2 | Which phone company said "Reach out and touch someone"? | AT&T | Nokia | Verizon | Vodafone
+2 | Which electronics brand says "Life's Good"? | LG | Samsung | Philips | Sharp
+2 | Which software giant asked "Where do you want to go today?" | Microsoft | Netscape | Apple | Adobe
+2 | Which two words went on stickers for PCs with a certain chip? | Intel Inside | Power Within | Chip Smart | Think Fast
+2 | Which brand says "Impossible Is Nothing"? | Adidas | Nike | Under Armour | Puma
+2 | Which clothing brand's athletes vow to "Protect This House"? | Under Armour | Nike | Champion | Lululemon
+2 | Which make-up brand is "Easy, breezy, beautiful"? | CoverGirl | Maybelline | Revlon | Rimmel
+2 | Which soap brand is "99 and 44/100 percent pure"? | Ivory | Dove | Dial | Irish Spring
+2 | Which hair cream said "A little dab'll do ya"? | Brylcreem | Vitalis | Dippity-Do | Old Spice
+2 | Which card shop is for "when you care enough to send the very best"? | Hallmark | Carlton | American Greetings | Moonpig
+2 | Which antacid had the jingle "Plop, plop, fizz, fizz"? | Alka-Seltzer | Tums | Rolaids | Eno
+2 | Which mint has been "the freshmaker"? | Mentos | Tic Tac | Altoids | Polo
+2 | Which mints are "curiously strong"? | Altoids | Mentos | Tic Tac | Fisherman's Friend
+2 | Which cookies are "Milk's Favorite Cookie"? | Oreo | Chips Ahoy! | Fig Newtons | Dad's
+2 | "Nobody doesn't like" which baker? | Sara Lee | Betty Crocker | Aunt Bessie | Mrs. Fields
+2 | Which TV network was "Must See TV" in the 1990s? | NBC | CBS | ABC | Fox
+2 | Which channel once said "It's not TV"? | HBO | Netflix | MTV | Showtime
+2 | Which news channel is "The most trusted name in news"? | CNN | Fox News | BBC | Al Jazeera
+2 | Which lager claimed to refresh "the parts other beers cannot reach"? | Heineken | Carlsberg | Stella Artois | Guinness
+2 | Which beer is "probably the best in the world"? | Carlsberg | Heineken | Beck's | Budweiser
+2 | Which beer calls itself the "King of Beers"? | Budweiser | Coors | Corona | Miller
+2 | Which beer was sold as "Tastes great, less filling"? | Miller Lite | Bud Light | Coors Light | Corona Light
+2 | "Good things come to those who wait" was for which drink? | Guinness | Baileys | Jameson | Moët
+2 | Which whisky's motto is "Keep Walking"? | Johnnie Walker | Crown Royal | Jack Daniel's | Chivas Regal
+2 | Which chain told you to "Think outside the bun"? | Taco Bell | Subway | Wendy's | Chipotle
+2 | Which chain "has the meats"? | Arby's | Wendy's | Subway | Harvey's
+2 | Which cough syrup says "It tastes awful. And it works."? | Buckley's | Benylin | Robitussin | Vicks
+2 | Which Canadian chain "makes a hamburger a beautiful thing"? | Harvey's | A&W | Dairy Queen | Wendy's
+2 | "When you eat your" which sweets "do you eat the red ones last?" | Smarties | Skittles | M&M's | Jelly beans
+2 | "Only in Canada, you say? Pity" advertised which drink? | Red Rose tea | Canada Dry | Tim Hortons coffee | Crown Royal
+2 | Which bank tells Canadians "You're richer than you think"? | Scotiabank | TD | BMO | RBC
+2 | Which phone company says "The future is friendly"? | Telus | Bell | Rogers | Fido
+2 | Which shop said "Give like Santa, save like Scrooge"? | Canadian Tire | Zellers | The Bay | Home Hardware
+2 | At which shop was the lowest price "the law"? | Zellers | Kmart | Eaton's | Giant Tiger
+2 | "Why buy a mattress anywhere else?" asks which Canadian chain? | Sleep Country | The Brick | Leon's | Structube
+2 | Which wood stain does "exactly what it says on the tin"? | Ronseal | Dulux | Minwax | Thompson's
+2 | Which British supermarket says "Every Little Helps"? | Tesco | Asda | Sainsbury's | Morrisons
+2 | Which chocolate was "the sweet you can eat between meals"? | Milky Way | Mars | Bounty | Galaxy
+2 | "A Mars a day helps you" do what? | Work, rest and play | Eat, sleep and run | Sing, dance and win | Think, read and grow
+2 | Which toy brand sang that its robots were "more than meets the eye"? | Transformers | GoBots | Voltron | Bionicle
+2 | Which toys were "Gotta catch 'em all!"? | Pokémon | Beanie Babies | Pogs | Digimon
+2 | Which games company said its console did "what Nintendon't"? | Sega | Atari | Sony | NEC
+2 | Which video site used the slogan "Broadcast Yourself"? | YouTube | Vimeo | Twitch | Dailymotion
+2 | Which airline called itself "The World's Favourite Airline"? | British Airways | Air Canada | Qantas | Delta
+2 | Which airline invited people to "Fly the friendly skies"? | United | American | Delta | Lufthansa
+3 | In which year did Nike first say "Just Do It"? | 1988 | 1972 | 1996 | 2001
+3 | Which advertising man came up with "Just Do It"? | Dan Wieden | David Ogilvy | Leo Burnett | Don Draper
+3 | Who wrote "A Diamond Is Forever"? | Frances Gerety | Mary Wells | Shirley Polykoff | Ilon Specht
+3 | Who wrote L'Oréal's "Because I'm Worth It"? | Ilon Specht | Frances Gerety | Coco Chanel | Estée Lauder
+3 | L'Oréal's famous line was first about what kind of product? | Hair colour | Lipstick | Perfume | Nail polish
+3 | Which pop star sang on the launch of "I'm Lovin' It"? | Justin Timberlake | Usher | Britney Spears | Robbie Williams
+3 | In which country did "I'm Lovin' It" first launch, as "Ich liebe es"? | Germany | Austria | Switzerland | United States
+3 | Which politician borrowed "Where's the beef?" in a 1984 debate? | Walter Mondale | Ronald Reagan | Gary Hart | Jimmy Carter
+3 | Which agency created "Think Small" and "We Try Harder"? | Doyle Dane Bernbach | Ogilvy & Mather | Wieden+Kennedy | Saatchi & Saatchi
+3 | Which director made Apple's "1984" advert? | Ridley Scott | David Fincher | Spike Jonze | James Cameron
+3 | "Think Different" is seen as an answer to whose motto, "Think"? | IBM | Microsoft | Intel | Hewlett-Packard
+3 | Which film director made the first "Got Milk?" advert? | Michael Bay | Tim Burton | Spike Lee | Ridley Scott
+3 | The first "Got Milk?" advert was about whose famous duel? | Aaron Burr | Wyatt Earp | Wild Bill Hickok | Zorro
+3 | What was the man in the first "Got Milk?" advert eating? | A peanut butter sandwich | A chocolate cake | A cookie | A bowl of cereal
+3 | Which group paid for the "Got Milk?" adverts in 1993? | California milk processors | Wisconsin farmers | Nestlé | The US government
+3 | Which Canadian actor gave the Molson "I Am Canadian" rant? | Jeff Douglas | Rick Mercer | Paul Gross | Colin Mochrie
+3 | What is the name of the man in Molson's famous rant? | Joe | Bob | Gord | Doug
+3 | Which slogan did Coca-Cola use in 1929? | The pause that refreshes | It's the real thing | Open happiness | Coke is it
+3 | Which brand's 1964 slogan began "Come alive!"? | Pepsi | Coca-Cola | 7 Up | Dr Pepper
+3 | Which drink called itself "The Uncola"? | 7 Up | Sprite | Dr Pepper | Orange Crush
+3 | Which drink asked "Wouldn't you like to be a Pepper too?" | Dr Pepper | Pepsi | Mr. Pibb | Barq's
+3 | Which root beer "has bite"? | Barq's | A&W | Mug | Dad's
+3 | Which gin and tonic partner was advertised as "Schhh! You know who"? | Schweppes | Canada Dry | Fever-Tree | Perrier
+3 | Which US service told recruits "Be all that you can be"? | Army | Navy | Marines | Air Force
+3 | Which US service is looking for "The Few. The Proud."? | Marines | Navy | Coast Guard | Army
+3 | Which charity said "A mind is a terrible thing to waste"? | United Negro College Fund | UNICEF | Red Cross | Scholastic
+3 | Who told us "Only you can prevent" forest fires? | Smokey Bear | Woodsy Owl | McGruff | Yogi Bear
+3 | "Give a hoot, don't pollute" was said by which character? | Woodsy Owl | Smokey Bear | Captain Planet | Big Bird
+3 | Which company's motto was "Better living through chemistry"? | DuPont | Bayer | Dow | BASF
+3 | "Let your fingers do the walking" advertised what? | The Yellow Pages | A typewriter | A piano | Finger puppets
+3 | Which cars were "For Life"? | Volvo | Saab | Subaru | Volkswagen
+3 | Which car maker told drivers to "Think. Feel. Drive."? | Subaru | Mazda | Honda | Hyundai
+3 | Which car brand made "The Relentless Pursuit of Perfection" its line? | Lexus | Infiniti | Acura | Cadillac
+3 | Which watchmaker says "You never actually own" one of its watches? | Patek Philippe | Rolex | Omega | Cartier
+3 | Which newspaper prints "All the News That's Fit to Print"? | The New York Times | The Washington Post | The Globe and Mail | The Guardian
+3 | Which newspaper took the slogan "Democracy Dies in Darkness" in 2017? | The Washington Post | The New York Times | USA Today | Chicago Tribune
+3 | Which tyre maker says "Power is nothing without control"? | Pirelli | Michelin | Goodyear | Bridgestone
+3 | Which travel company told people "Don't just book it"? | Thomas Cook | Thomson | Expedia | Club Med
+3 | Which vacuum brand said "Nothing sucks like" its name? | Electrolux | Hoover | Dyson | Dirt Devil
+3 | "Look, Ma, no cavities!" sold which toothpaste? | Crest | Colgate | Aquafresh | Arm & Hammer
+3 | "You'll wonder where the yellow went" sold which toothpaste? | Pepsodent | Colgate | Crest | Sensodyne
+3 | Which hair product asked "Does she or doesn't she?" | Clairol | Pantene | Wella | Head & Shoulders
+3 | Which brand brought back "Finger Lickin' Good" after a break in 2020? | KFC | Popeyes | Nando's | Church's
+3 | Why did KFC pause "Finger Lickin' Good" in 2020? | The pandemic | A court case | A new recipe | A rival copied it
+3 | In 2019 Dairy Queen switched to which slogan? | Happy Tastes Good | Live Más | Love That Chicken | Eat Fresh
+3 | "Aren't you glad you use" which soap? | Dial | Dove | Zest | Camay
+list | Which of these are real Coca-Cola slogans? | Open Happiness, Always Coca-Cola, Coke Is It, Life Tastes Good, It's the Real Thing, Make It Real, Taste the Feeling | Obey Your Thirst, Do the Dew, Is It in You?, Live for Now, Image Is Nothing, The Uncola
+list | Which of these are real restaurant chain slogans? | I'm Lovin' It, Have It Your Way, Eat Fresh, Live Más, Finger Lickin' Good, Happy Tastes Good, We Have the Meats | Just Do It, Think Different, Zoom-Zoom, Life's Good, Connecting People, We Try Harder
+list | Which of these animals are famous advertising mascots? | Tiger, Rabbit, Gecko, Duck, Toucan, Bear, Meerkat | Wombat, Porcupine, Jellyfish, Vulture, Walrus, Newt
+list | Which of these are cereal mascots? | Tony the Tiger, Toucan Sam, Cap'n Crunch, Count Chocula, Snap, Crackle, Dig'em Frog, Trix Rabbit | Ronald McDonald, Mr. Clean, Mr. Peanut, Jolly Green Giant, Chester Cheetah, Duke
+list | Which of these slogans are only three words long? | Just Do It, I'm Lovin' It, Taste the Rainbow, We Try Harder, Do the Dew, Obey Your Thirst, Coke Is It | Think Different, Eat Fresh, Got Milk?, Life's Good, Have It Your Way, Keep Walking
+list | Which of these slogans are only two words long? | Think Different, Eat Fresh, Got Milk?, Life's Good, Think Small, Open Happiness, Keep Walking | Just Do It, I'm Lovin' It, We Try Harder, Obey Your Thirst, Taste the Rainbow, Do the Dew
+list | Which of these brands are Canadian? | Tim Hortons, Harvey's, Canadian Tire, Roots, Lululemon, Swiss Chalet, Moosehead, Telus | Wendy's, Target, Old Navy, Tesco, Geico, Hallmark
+list | Which of these companies sell insurance? | Allstate, State Farm, Geico, Progressive, Aflac, Nationwide, Manulife | FedEx, Avis, Verizon, Hallmark, Timex, Bounty
+list | Which of these brands make running or sports shoes? | Nike, Adidas, Puma, Reebok, Under Armour, New Balance, Asics, Converse | Nokia, Pirelli, Gillette, Maytag, Nabisco, Dulux
+number | In which year did Nike start using "Just Do It"? | 1988 | 1964 | 2010 |
+number | In which year did "I'm Lovin' It" begin? | 2003 | 1980 | 2020 |
+number | In which year did Apple start using "Think Different"? | 1997 | 1976 | 2015 |
+number | In which year did De Beers' "A Diamond Is Forever" begin? | 1947 | 1900 | 1990 |
+number | In which year did the first "Got Milk?" advert appear? | 1993 | 1960 | 2012 |
+number | In which year did Wendy's first ask "Where's the beef?" | 1984 | 1960 | 2005 |
+number | In which year did Avis start saying "We Try Harder"? | 1962 | 1920 | 1995 |
+number | In which year did BMW become "The Ultimate Driving Machine"? | 1975 | 1930 | 2005 |
+number | In which year did M&M's first "melt in your mouth"? | 1954 | 1900 | 1999 |
+number | In which year did KitKat first tell people to "Have a break"? | 1957 | 1910 | 2000 |
+number | In which year did Gillette become "The Best a Man Can Get"? | 1989 | 1940 | 2015 |
+number | In which year did Mastercard's "Priceless" adverts begin? | 1997 | 1960 | 2018 |
+number | In which year was Coke's "The pause that refreshes" first used? | 1929 | 1880 | 1985 |
+number | In which year did Burger King first say "Have It Your Way"? | 1973 | 1940 | 2010 |
+number | In which year did Subway start saying "Eat Fresh"? | 2000 | 1970 | 2020 |
+number | In which year did Joe's "I Am Canadian" rant first air? | 2000 | 1975 | 2018 |
+number | In which year did Walmart switch to "Save Money. Live Better."? | 2007 | 1970 | 2022 |
+number | In which year was "Beanz Meanz Heinz" first used? | 1967 | 1910 | 2005 |
+number | Geico says 15 minutes could save you what percent? | 15 | 1 | 60 | percent
+number | Heinz is famous for how many varieties? | 57 | 5 | 150 | varieties
+dash | "Just Do It" is... | Nike | Adidas
+dash | "Impossible Is Nothing" is... | Adidas | Nike
+dash | "I'm Lovin' It" is... | McDonald's | Burger King
+dash | "Have It Your Way" is... | Burger King | McDonald's
+dash | "Eat Fresh" is... | Subway | Quiznos
+dash | "Finger Lickin' Good" is... | KFC | Popeyes
+dash | "Think Outside the Bun" is... | Taco Bell | Wendy's
+dash | "We Have the Meats" is... | Arby's | Subway
+dash | "Pizza! Pizza!" is... | Little Caesars | Domino's
+dash | "Taste the Rainbow" is... | Skittles | M&M's
+dash | "Have a Break" is... | KitKat | Twix
+dash | "Gives you wings" is... | Red Bull | Monster
+dash | "Obey Your Thirst" is... | Sprite | Pepsi
+dash | "Open Happiness" is... | Coca-Cola | Pepsi
+dash | "The Uncola" is... | 7 Up | Sprite
+dash | "Is It in You?" is... | Gatorade | Powerade
+dash | "Think Different" is... | Apple | Microsoft
+dash | "Think Small" is... | Volkswagen | Mini
+dash | "Zoom-Zoom" is... | Mazda | Nissan
+dash | "Vorsprung durch Technik" is... | Audi | BMW
+dash | "The Best or Nothing" is... | Mercedes-Benz | Audi
+dash | "Like a Rock" is... | Chevrolet | Ford
+dash | "Built Tough" is... | Ford | Chevrolet
+dash | "Oh, what a feeling!" is... | Toyota | Honda
+dash | "We Try Harder" is... | Avis | Hertz
+dash | "Connecting People" is... | Nokia | Motorola
+dash | "Life's Good" is... | LG | Samsung
+dash | "The future is friendly" is... | Telus | Rogers
+dash | "You're in good hands" is... | Allstate | Geico
+dash | "Like a good neighbor" is... | State Farm | Allstate
+dash | "Because You're Worth It" is... | L'Oréal | Revlon
+dash | "Easy, breezy, beautiful" is... | CoverGirl | Maybelline
+dash | "The Best a Man Can Get" is... | Gillette | Schick
+dash | "The quicker picker-upper" is... | Bounty | Brawny
+dash | "Good to the Last Drop" is... | Maxwell House | Folgers
+dash | "America Runs on..." | Dunkin' | Starbucks
+dash | "Always Fresh" is... | Tim Hortons | Starbucks
+dash | "I Am Canadian" is... | Molson | Labatt
+dash | "Every Little Helps" is... | Tesco | Asda
+dash | "Expect More. Pay Less." is... | Target | Walmart
+dash | "Save Money. Live Better." is... | Walmart | Target
+dash | "You're richer than you think" is... | Scotiabank | TD
+dash | "Priceless" is... | Mastercard | Visa
+dash | "It's everywhere you want to be" is... | Visa | Mastercard
+dash | "Don't leave home without it" is... | American Express | Visa
+dash | "What can brown do for you?" is... | UPS | FedEx
+dash | "Once you pop" is... | Pringles | Lay's
+dash | "Grrreat!" is... | Frosted Flakes | Corn Pops
+dash | "Breakfast of Champions" is... | Wheaties | Cheerios
+dash | "Snap! Crackle! Pop!" is... | Rice Krispies | Cheerios
+dash | "Milk's Favorite Cookie" is... | Oreo | Chips Ahoy!
+dash | "The freshmaker" is... | Mentos | Tic Tac
+dash | "King of Beers" is... | Budweiser | Heineken
+dash | "Keep Walking" is... | Johnnie Walker | Jack Daniel's
+dash | "Probably the best beer" is... | Carlsberg | Heineken
+dash | "A Diamond Is Forever" is... | De Beers | Tiffany
+dash | "Takes a licking" is... | Timex | Rolex
+dash | "Nothing Runs Like a..." | Deere | Jaguar
+dash | "Broadcast Yourself" is... | YouTube | Facebook
+dash | "Don't be evil" was... | Google | Apple
+dash | "Gotta catch 'em all" is... | Pokémon | Digimon
+dash | "It tastes awful" is... | Buckley's | Benylin
+dash | "Must See TV" was... | NBC | CBS
+dash | "Every Kiss Begins with..." | Kay | Zales

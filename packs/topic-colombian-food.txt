@@ -1,0 +1,252 @@
+name: Colombian Food
+
+# Colombian Food
+1 | What is a Colombian arepa made from? | Corn | Wheat | Potato | Oats
+1 | What is hidden inside an arepa de huevo? | An egg | A sausage | A plum | A fish
+1 | What is a patacón made from? | Green plantain | Potato | Pumpkin | Bread
+1 | What is arequipe? | A caramel spread | A hot sauce | A hard cheese | A herbal tea
+1 | At which time of year do Colombian families share buñuelos and natilla? | Christmas | Easter | Halloween | Mother's Day
+1 | What are Colombian buñuelos? | Fried cheesy dough balls | Spicy chicken wings | Pickled onions | Rice cakes
+1 | What is chicharrón? | Crispy fried pork | Boiled fish | Mashed beans | Grilled cheese
+1 | What sort of dish is sancocho? | A hearty soup | A cold salad | A layer cake | A sandwich
+1 | What sort of dish is ajiaco? | A soup | A dessert | A pizza | A pickle
+1 | What sort of food is pandebono? | A cheesy bread | A grilled steak | A fruit salad | A noodle dish
+1 | What does a Colombian get when they order a "tinto"? | A black coffee | A glass of milk | A lemonade | A cold beer
+1 | Which animal is a lechona made from? | A pig | A goat | A duck | A lamb
+1 | What do people in Bogotá like to drop into their hot chocolate? | Cheese | Ham | Ice cubes | Pickles
+1 | What are lulo, maracuyá and guanábana? | Fruits | Cheeses | Soups | Breads
+1 | Maracuyá is the Spanish name for which fruit? | Passion fruit | Pineapple | Watermelon | Cherry
+1 | Which plant does panela come from? | Sugar cane | Corn | Coffee | Cotton
+1 | What is dissolved in water to make aguapanela? | Unrefined cane sugar | Cocoa powder | Sea salt | Honeycomb
+1 | Which fruit is made into the sweet paste called bocadillo? | Guava | Orange | Banana | Grape
+1 | What does "arroz con pollo" mean? | Rice with chicken | Beans with pork | Bread with cheese | Soup with fish
+1 | What does "arroz con coco" mean? | Coconut rice | Chocolate rice | Rice with corn | Rice with crab
+1 | What is the Spanish word for avocado? | Aguacate | Cebolla | Zanahoria | Fresa
+1 | Yuca is another name for which root vegetable? | Cassava | Beetroot | Carrot | Turnip
+1 | What do you find in the middle of a Colombian oblea? | Arequipe | Mustard | Fried egg | Tuna
+1 | What is an oblea made of? | Two thin wafers | Two arepas | Two bananas | Two leaves
+1 | Juan Valdez is the famous face of which Colombian product? | Coffee | Chocolate | Bananas | Sugar
+1 | What is Pony Malta? | A malt drink with no alcohol | A chocolate bar | A type of cheese | A chewing gum
+1 | How is a Colombian empanada usually cooked? | Deep-fried | Steamed | Smoked | Served raw
+1 | What is on top of a bandeja paisa? | A fried egg | A scoop of ice cream | A slice of lemon | A pickle
+1 | Which beans go in a bandeja paisa? | Red beans | Green beans | Jelly beans | Coffee beans
+1 | Cazuela de mariscos is a creamy stew full of what? | Seafood | Sausages | Mushrooms | Pumpkin
+1 | What does "queso" mean? | Cheese | Butter | Bread | Salt
+1 | What does "jugo" mean? | Juice | Jam | Soup | Gum
+1 | What does "desayuno" mean? | Breakfast | Lunch | Dinner | Dessert
+1 | What does "almuerzo" mean? | Lunch | Breakfast | Snack | Drink
+1 | What does "helado" mean? | Ice cream | Honey | Ham | Hazelnut
+1 | What is Colombian arroz con leche? | A sweet rice pudding | A savoury rice soup | A rice cracker | A rice wine
+1 | How are huevos pericos cooked? | Scrambled | Boiled | Poached | Pickled
+1 | What do you cook with the eggs in huevos pericos? | Tomato and onion | Apple and pear | Peas and mint | Beef and beer
+1 | What does "carne de res" mean? | Beef | Pork | Lamb | Turkey
+1 | What is Club Colombia? | A beer | A coffee | A football snack | A biscuit
+1 | What sort of sweet is a Bon Bon Bum? | A lollipop | A toffee | A marshmallow | A mint
+1 | Which bean is Colombia famous around the world for growing? | Coffee | Vanilla | Soya | Black-eyed peas
+2 | Which part of Colombia does bandeja paisa come from? | Antioquia | Tolima | Nariño | Amazonas
+2 | Lechona is the pride of which part of Colombia? | Tolima | Antioquia | La Guajira | Chocó
+2 | Which herb gives ajiaco its special flavour? | Guascas | Rosemary | Basil | Dill
+2 | Which meat is in Bogotá's ajiaco? | Chicken | Goat | Beef | Duck
+2 | Which city is ajiaco santafereño from? | Bogotá | Cali | Cartagena | Medellín
+2 | What is served with ajiaco to stir in at the table? | Cream and capers | Ketchup and mayo | Honey and lime | Soy sauce and rice
+2 | Which part of Colombia is the arepa de huevo from? | The Caribbean coast | The Amazon | The Llanos | The Pacific coast
+2 | Which insects are eaten as a snack in Santander? | Fat-bottomed ants | Crickets | Honeybees | Butterflies
+2 | Which animal is cuy? | Guinea pig | Rabbit | Armadillo | Iguana
+2 | Which part of Colombia is best known for roast cuy? | Nariño | Atlántico | San Andrés | Tolima
+2 | What is the breakfast soup changua made with? | Milk and eggs | Beef and beans | Fish and lime | Corn and pumpkin
+2 | What goes into hogao, Colombia's favourite sauce? | Tomato and onion | Peanuts and lime | Cream and garlic | Mango and chilli
+2 | What is the main ingredient of mondongo soup? | Tripe | Lentils | Prawns | Cauliflower
+2 | What sort of food is morcilla? | Blood sausage | Cream cheese | Corn bread | Fried fish
+2 | Which part of Colombia is pandebono from? | Valle del Cauca | La Guajira | Boyacá | Amazonas
+2 | Which city is famous for lulada and cholado? | Cali | Bogotá | Santa Marta | Bucaramanga
+2 | Which fruit goes into a lulada? | Lulo | Mango | Coconut | Guava
+2 | What is a cholado built on? | Shaved ice | Hot rice | Bread | Black beans
+2 | Refajo is beer mixed with what? | Soda | Milk | Coffee | Red wine
+2 | Which flavour does aguardiente have? | Anise | Mint | Orange | Coffee
+2 | What is the short nickname for aguardiente? | Guaro | Tinto | Perico | Pola
+2 | What does the name aguardiente mean? | Burning water | Sweet cane | Happy night | Golden drop
+2 | Which spice gives canelazo its name? | Cinnamon | Ginger | Cumin | Saffron
+2 | What is the dough of a carimañola made from? | Yuca | Wheat | Plantain | Rice
+2 | What are Colombian tamales wrapped in to cook? | Plantain leaves | Vine leaves | Rice paper | Seaweed
+2 | Ternera a la llanera is barbecued veal from where? | The Llanos | San Andrés | Bogotá | The Amazon
+2 | Achiras are crunchy cheese biscuits from which department? | Huila | Magdalena | Chocó | Antioquia
+2 | Rondón is a seafood stew from which islands? | San Andrés and Providencia | The Galápagos | The Canaries | Trinidad and Tobago
+2 | What is rondón simmered in? | Coconut milk | Red wine | Tomato juice | Beer
+2 | Which two fillings are typical in a roscón? | Guava or arequipe | Ham or cheese | Tuna or egg | Beans or rice
+2 | What is salpicón? | Chopped fruit in soda or juice | Mashed potato | Grilled fish | Fried cheese
+2 | Which corn is used for an arepa de choclo? | Sweet corn | Popcorn | Purple corn | Dried blue corn
+2 | Guanábana is known in English as what? | Soursop | Star fruit | Lychee | Papaya
+2 | Uchuva is known in English as what? | Cape gooseberry | Blackcurrant | Kumquat | Rhubarb
+2 | What is mora, a favourite for juices? | Blackberry | Melon | Tamarind | Lime
+2 | Pitahaya is known in English as what? | Dragon fruit | Jackfruit | Grapefruit | Pomegranate
+2 | What does "tomate de árbol" mean? | Tree tomato | Cherry tomato | Dried tomato | Tomato sauce
+2 | In Cali, what do people put on chontaduro fruit? | Salt and honey | Butter and jam | Vinegar and oil | Cream and cocoa
+2 | What thickens Colombian natilla? | Cornstarch | Gelatine | Potato | Breadcrumbs
+2 | What are brevas, often served with arequipe? | Figs | Dates | Plums | Pears
+2 | What is Colombian avena, a cool sweet drink, made from? | Oats | Almonds | Barley | Rice
+2 | What is crushed over the top of a Colombian hot dog? | Potato chips | Peppercorns | Walnuts | Cornflakes
+2 | Which tiny eggs often top a Colombian hot dog? | Quail eggs | Duck eggs | Fish eggs | Pigeon eggs
+2 | What is under the chocolate on a Chocoramo? | Sponge cake | Caramel | Peanuts | Ice cream
+2 | What is the chain Frisby known for? | Fried chicken | Sushi | Ice cream | Pancakes
+2 | What is the chain El Corral known for? | Hamburgers | Pizza | Seafood | Doughnuts
+2 | What is the main ingredient of caldo de costilla? | Beef ribs | Chicken feet | Pork belly | Fish heads
+2 | What is calentado, eaten for breakfast? | Reheated leftovers | Hot cereal | Toasted bread | Warm fruit
+2 | What is hidden inside a Cali marranita? | Pork crackling | Prawns | Sweetcorn | Chocolate
+2 | What are Cali's aborrajados stuffed with? | Cheese | Rice | Chicken | Beans
+2 | Suero costeño is most like which food? | Sour cream | Peanut butter | Maple syrup | Tomato paste
+2 | Which vegetable thickens the coastal soup mote de queso? | Yam | Carrot | Spinach | Aubergine
+2 | What is Antioquia's mazamorra made from? | White corn | Black beans | Green banana | Oats
+2 | What are cocadas made from? | Coconut | Cocoa | Coffee | Cashews
+2 | Which type of coffee does Colombia grow? | Arabica | Robusta | Liberica | Excelsa
+2 | What is Colombia's coffee region called? | Eje Cafetero | Valle Tinto | Costa Negra | Sierra Dulce
+2 | Outside Colombia, "tinto" usually means which drink? | Red wine | Green tea | Dark rum | Hot chocolate
+2 | To a Colombian, what is a "guayabo"? | A hangover | A dance | A big lunch | A market
+2 | In Bogotá, what does it mean to go for "onces"? | Have an afternoon snack | Eat at midnight | Skip breakfast | Pay the bill
+2 | What are envueltos wrapped in? | Corn husks | Banana skins | Pastry | Cabbage leaves
+2 | What is manjar blanco, a favourite in Cali? | A thick milk caramel | A white cheese | A coconut soup | A rice wine
+2 | What is Colombia's Ron Viejo de Caldas? | A rum | A cheese | A coffee | A sausage
+2 | What does "bandeja" mean? | Tray or platter | Farmer | Mountain | Spoon
+3 | How many kinds of potato go into a classic ajiaco? | Three | One | Two | Six
+3 | Arroz de lisa is a favourite in Barranquilla. What is lisa? | A fish | A bean | A sausage | A herb
+3 | Which Colombian city became UNESCO's first City of Gastronomy? | Popayán | Cartagena | Cali | Pasto
+3 | Which Bogotá chef was named the World's Best Female Chef in 2022? | Leonor Espinosa | Elena Reygadas | Daniela Soto-Innes | Pía León
+3 | What is the name of Juan Valdez's mule? | Conchita | Paloma | Rosita | Lola
+3 | Bogotá's La Puerta Falsa has been open since 1816. What is it? | A restaurant | A coffee farm | A brewery | A fish market
+3 | Which town gives its name to bocadillo veleño? | Vélez | Valledupar | Villavicencio | Villa de Leyva
+3 | What is bocadillo traditionally wrapped in? | Bijao leaves | Corn husks | Rice paper | Wax cloth
+3 | In which city did the soft drink Kola Román begin? | Cartagena | Medellín | Pereira | Cúcuta
+3 | In which city did the drinks company Postobón begin? | Medellín | Cali | Leticia | Barranquilla
+3 | Postobón's name joins the surnames of its founders, Tobón and who? | Posada | Pombo | Pinzón | Pérez
+3 | Which company brews Águila and Club Colombia? | Bavaria | Postobón | Nutresa | Colombina
+3 | Which grain is the drink masato fermented from? | Rice | Rye | Barley | Quinoa
+3 | What is Andean chicha fermented from? | Corn | Grapes | Honey | Potatoes
+3 | Sabajón is most like which drink? | Eggnog | Cider | Iced tea | Lemonade
+3 | Viche is a sugar cane spirit from which coast? | The Pacific | The Caribbean | The Amazon river | The Gulf of Urabá
+3 | Which fresh cheese goes into almojábanas? | Cuajada | Brie | Parmesan | Feta
+3 | The butifarra sausage is linked with which town near Barranquilla? | Soledad | Mompox | Tolú | Lorica
+3 | What gives an arepa santandereana its extra flavour? | Pork crackling | Coconut | Guava | Anchovies
+3 | Gelatina de pata is a chewy sweet made from what? | Cow's feet | Seaweed | Cactus | Banana skins
+3 | Which meat is friche, from La Guajira? | Goat | Turkey | Rabbit | Crocodile
+3 | What is cayeye, a breakfast from around Santa Marta? | Mashed green banana | Fried shark | Corn soup | Sweet rice
+3 | In the Amazon, what is a mojojoy? | An edible beetle grub | A river fish | A palm fruit | A fried bread
+3 | Which giant river fish is eaten in Colombia's Amazon? | Pirarucú | Barramundi | Sturgeon | Halibut
+3 | The Amazon fruit copoazú is a close relative of which plant? | Cacao | Coffee | Mango | Avocado
+3 | Casabe is a crisp flatbread made from what? | Yuca | Corn | Wheat | Chickpeas
+3 | Empanadas de pipián, with potato and peanut, are from which city? | Popayán | Bogotá | Riohacha | Montería
+3 | Which soup is Santander known for? | Mute | Ajiaco | Rondón | Mote de queso
+3 | Arroz atollado, a moist rice dish, is from where? | Valle del Cauca | Boyacá | La Guajira | Vichada
+3 | What is a "corrientazo"? | A cheap set lunch | A strong coffee | A spicy sauce | A street parade
+3 | Which cut of beef is sobrebarriga? | Flank | Rib-eye | Oxtail | Tongue
+3 | Posta negra cartagenera is which meat in a dark, sweet sauce? | Beef | Pork | Chicken | Lamb
+3 | Postre de natas is made from what? | The skin of boiled milk | Egg whites | Mashed yuca | Coconut water
+3 | In Bogotá, what is a "perico" to drink? | Coffee with milk | Green juice | A shot of rum | Hot chocolate
+3 | Paipa, a cheese with its own protected name, is from where? | Boyacá | Cesar | Nariño | Putumayo
+3 | Which fruit do lulada and champús share? | Lulo | Guava | Papaya | Banana
+3 | Borojó is a brown fruit from which part of Colombia? | The Pacific coast | The Llanos | Bogotá's hills | San Andrés
+3 | Which three departments make up the heart of the coffee region? | Caldas, Quindío, Risaralda | Cauca, Huila, Meta | Boyacá, Cesar, Sucre | Tolima, Arauca, Chocó
+1 | What does "sopa" mean? | Soup | Soap | Salad | Sugar
+1 | What does "huevo" mean? | Egg | Oven | Ham | Honey
+1 | What does "pescado" mean? | Fish | Peach | Pork | Peanut
+1 | What sort of thing is ají, served with empanadas? | A spicy sauce | A sweet jam | A soft drink | A paper napkin
+2 | What does the name of the beef dish "ropa vieja" mean? | Old clothes | Hot rope | Grandma's soup | Red river
+2 | What is on a fritanga platter? | Mixed fried meats | Raw vegetables | Sliced fruit | Cheesecakes
+2 | What is the usual filling in a pastel de gloria? | Guava | Spinach | Tuna | Pumpkin
+2 | What is mojarra, often fried whole? | A fish | A squash | A sausage | A mushroom
+2 | What did children collect with Jet chocolate bars? | Picture cards | Toy cars | Marbles | Coins
+2 | Quibbe, a snack on the Caribbean coast, was brought by migrants from where? | The Middle East | China | Germany | India
+2 | How many times is a patacón usually fried? | Twice | Once | Four times | Never
+2 | What does "sin azúcar" mean on a drinks menu? | Without sugar | With ice | Extra strong | Freshly squeezed
+3 | What sort of plant does chontaduro fruit grow on? | A palm | A vine | A cactus | A bush
+3 | Lomo al trapo is beef cooked in salt and wrapped in what? | A cloth | A leaf | Pastry | Clay
+3 | What is a patarasca, eaten in the Amazon? | Fish cooked in a leaf | Fried banana | Corn beer | Turtle soup
+3 | Which grain is used in Boyacá's cuchuco soup? | Wheat | Rice | Oats | Rye
+3 | Tolima's "oreja de perro" arepa, or dog's ear, is made from what? | Rice | Potato | Wheat | Plantain
+3 | What is guarapo made from? | Sugar cane | Coffee cherries | Coconut | Rice
+list | Which of these go in a bandeja paisa? | Beans, Rice, Avocado, Fried egg, Chorizo, Chicharrón, Arepa, Morcilla | Prawns, Spaghetti, Cucumber, Tuna, Broccoli, Tofu
+list | Which of these are Colombian breads or bakes? | Pandebono, Almojábana, Pan de yuca, Roscón, Buñuelo, Achira, Garulla, Mogolla | Focaccia, Naan, Bagel, Brioche, Ciabatta, Pretzel
+list | Which of these are Colombian soups? | Ajiaco, Sancocho, Changua, Mondongo, Mute, Cuchuco, Mote de queso | Goulash, Miso, Gazpacho, Borscht, Laksa, Minestrone
+list | Which of these fruits are common in Colombian markets? | Lulo, Guanábana, Maracuyá, Uchuva, Curuba, Feijoa, Granadilla, Zapote | Cloudberry, Quince, Sloe, Cranberry, Damson, Yuzu
+list | Which of these are Colombian drinks? | Aguapanela, Lulada, Champús, Refajo, Canelazo, Chicha, Aguardiente, Cholado | Sake, Ouzo, Lassi, Horchata, Kvass, Pimm's
+list | Which of these are types of Colombian arepa? | De huevo, De choclo, De queso, Boyacense, Paisa, Santandereana, De yuca | Al pastor, Rancheros, Verde, Tikka, Margherita, Carbonara
+list | Which of these are Colombian sweets or desserts? | Natilla, Arequipe, Oblea, Bocadillo, Cocada, Manjar blanco, Merengón, Enyucado | Baklava, Tiramisu, Pavlova, Strudel, Cannoli, Mochi
+list | Which of these are Colombian food or drink brands? | Juan Valdez, Postobón, Pony Malta, Chocoramo, Bon Bon Bum, Frisby, El Corral, Colombiana | Inca Kola, Bimbo, Guaraná, Havanna, Jarritos, Pollo Campero
+number | How many days does Colombia's Christmas novena last, buñuelos and all? | 9 | 1 | 25 | days
+number | In which year did Bogotá's La Puerta Falsa restaurant open? | 1816 | 1750 | 1950 |
+number | In which year did the character Juan Valdez first appear? | 1959 | 1910 | 2000 |
+number | In which year did Colombia's coffee growers form their federation? | 1927 | 1850 | 1990 |
+number | In which year was Postobón founded? | 1904 | 1850 | 1980 |
+number | In which year did Crepes & Waffles start in Bogotá? | 1980 | 1940 | 2015 |
+number | In which year did the first Juan Valdez café open? | 2002 | 1960 | 2020 |
+number | In which year did the coffee region become a World Heritage Site? | 2011 | 1975 | 2024 |
+number | In which year did Popayán become a UNESCO City of Gastronomy? | 2005 | 1970 | 2023 |
+number | How many departments does Colombia have, each with its own food? | 32 | 5 | 80 | departments
+number | How strong is a typical bottle of Colombian aguardiente? | 29 | 5 | 70 | % alcohol
+dash | An arepa is made from... | Corn | Wheat
+dash | Patacones are... | Fried plantain | Fried potato
+dash | Ajiaco comes from... | Bogotá | Cartagena
+dash | Bandeja paisa comes from... | Antioquia | Amazonas
+dash | Lechona is... | Stuffed pork | Stuffed peppers
+dash | Buñuelos are... | Round | Square
+dash | Arequipe tastes of... | Caramel | Mustard
+dash | Tinto is a cup of... | Black coffee | Hot milk
+dash | Lulo is a... | Fruit | Fish
+dash | Bocadillo is made from... | Guava | Mango
+dash | Aguardiente tastes of... | Anise | Banana
+dash | Aguardiente is made from... | Sugar cane | Potatoes
+dash | Hormigas culonas are... | Ants | Snails
+dash | Cholado is served... | Ice cold | Steaming hot
+dash | Which is a soup? | Sancocho | Pandebono
+dash | Which is a bread? | Almojábana | Mondongo
+dash | Which is a dessert? | Natilla | Changua
+dash | Which is a drink? | Aguapanela | Carimañola
+dash | Which is a fruit? | Guanábana | Morcilla
+dash | Which is a sausage? | Butifarra | Oblea
+dash | Yuca is a... | Root | Leaf
+dash | Coconut rice is typical of... | The coast | Bogotá
+dash | Changua is eaten for... | Breakfast | Dinner
+dash | Refajo is made with... | Beer | Wine
+dash | Pandebono is from... | Valle del Cauca | La Guajira
+dash | The arepa de huevo is... | Fried | Boiled
+dash | Tamales are wrapped in... | Leaves | Pastry
+dash | Cuy is a... | Guinea pig | Fish
+dash | Maracuyá is... | Passion fruit | Pineapple
+dash | Mora is... | Blackberry | Lemon
+dash | Hogao is a... | Sauce | Cake
+dash | Panela is... | Unrefined sugar | Cream cheese
+dash | Colombian coffee is mostly... | Arabica | Robusta
+dash | Which is a Colombian beer? | Águila | Quilmes
+dash | Which is a Colombian soda? | Colombiana | Inca Kola
+dash | Rondón is cooked in... | Coconut milk | Red wine
+dash | Mondongo is made with... | Tripe | Trout
+dash | Obleas are... | Thin and crisp | Thick and soft
+dash | Lulada comes from... | Cali | Bogotá
+dash | Kola Román began in... | Cartagena | Cali
+dash | In Bogotá, hot chocolate comes with... | Cheese | Olives
+dash | The Eje Cafetero is known for... | Coffee | Seafood
+dash | Chicharrón comes from a... | Pig | Cow
+dash | Ajiaco is served with... | Capers | Raisins
+dash | Choclo is... | Corn | Chocolate
+dash | Aguacate is... | Avocado | Cucumber
+dash | Piña is... | Pineapple | Pine nut
+dash | Fresa is... | Strawberry | Cherry
+dash | Uvas are... | Grapes | Eggs
+dash | Ajo is... | Garlic | Onion
+dash | Pan means... | Bread | Rice
+dash | Leche means... | Milk | Lettuce
+dash | Cerveza means... | Beer | Cherry
+dash | Pollo means... | Chicken | Pork
+dash | Papa on a menu is... | Potato | Papaya
+dash | Masato is made from... | Rice | Grapes
+dash | Casabe is made from... | Yuca | Wheat
+dash | Mute comes from... | Santander | Cali
+dash | Butifarras come from... | The coast | The Amazon
+dash | Achiras come from... | Huila | Atlántico
+dash | Rondón comes from... | San Andrés | Bogotá
+dash | Suero costeño is... | Creamy | Crunchy
+dash | Avena is made from... | Oats | Corn
+dash | Champús contains... | Corn | Coffee
+dash | Curuba is a... | Fruit | Cheese
+dash | Marranitas contain... | Pork | Fish
+dash | A calentado is... | Reheated | Frozen
+dash | Chocoramo is a... | Cake | Drink
+dash | Bon Bon Bum is a... | Lollipop | Biscuit

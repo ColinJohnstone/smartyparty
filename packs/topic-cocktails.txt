@@ -1,0 +1,253 @@
+name: Cocktails
+
+# Cocktails
+1 | Which spirit is in a classic daiquiri? | Rum | Gin | Vodka | Whiskey
+1 | Which juice goes into a Bloody Mary? | Tomato | Orange | Apple | Grape
+1 | Which spirit is in a Bloody Mary? | Vodka | Rum | Tequila | Brandy
+1 | What do you add to orange juice to make a screwdriver? | Vodka | Gin | Beer | Coffee
+1 | Which herb is crushed into a mojito? | Mint | Rosemary | Parsley | Dill
+1 | What is often crusted around the rim of a margarita glass? | Salt | Pepper | Cinnamon | Cocoa
+1 | Which two flavours make a piña colada? | Pineapple and coconut | Apple and pear | Cherry and lime | Peach and mint
+1 | What does "piña colada" mean in Spanish? | Strained pineapple | Cold coconut | Sweet sunset | Beach party
+1 | Which spirit makes a piña colada? | Rum | Gin | Tequila | Whiskey
+1 | Which two things make a mimosa? | Sparkling wine and orange juice | Beer and lemonade | Rum and cola | Gin and tonic
+1 | Which spirit goes into a Moscow Mule? | Vodka | Tequila | Whiskey | Brandy
+1 | Which fizzy mixer goes into a Moscow Mule? | Ginger beer | Cola | Tonic water | Cream soda
+1 | What sort of mug is a Moscow Mule served in? | Copper | Wooden | Glass boot | Paper
+1 | What makes a rum and coke into a Cuba Libre? | Lime | Mint | Salt | Cream
+1 | Which hot drink is in an Irish coffee, along with whiskey? | Coffee | Tea | Hot chocolate | Hot milk
+1 | What floats on top of an Irish coffee? | Cream | Marshmallows | Foam bananas | Orange peel
+1 | Which spirit makes a Tequila Sunrise? | Tequila | Gin | Vodka | Rum
+1 | What is a cocktail without alcohol called? | A mocktail | A shortcake | A chaser | A nightcap
+1 | How does James Bond famously order his martini? | Shaken, not stirred | Stirred, not shaken | Hot, not cold | Neat, no ice
+1 | Which small green fruit is often dropped in a martini? | Olive | Grape | Lime | Pea
+1 | A martini garnished with a small pickled onion is called what? | A Gibson | A Gimlet | A Sidecar | A Stinger
+1 | What does "on the rocks" mean? | Served over ice | Served with salt | Served very hot | Served in a stone cup
+1 | What does "neat" mean when ordering a drink? | No ice, nothing added | Extra ice | In a tall glass | With a straw
+1 | What is a bartender's metal mixing container called? | A shaker | A kettle | A flask | A churn
+1 | What does a jigger do? | Measures drinks | Crushes ice | Opens bottles | Peels limes
+1 | What does a muddler do? | Crushes herbs and fruit | Pours beer | Cleans glasses | Cuts lemons
+1 | Which pink cocktail did Carrie love in Sex and the City? | Cosmopolitan | Mai Tai | Old Fashioned | White Russian
+1 | Which cocktail does the Dude drink in The Big Lebowski? | White Russian | Margarita | Mojito | Martini
+1 | What do you add to a Black Russian to make a White Russian? | Cream | Coconut | Egg | Sugar
+1 | Which shape is a classic martini glass? | A cone on a stem | A tall tube | A round mug | A square box
+1 | What is in a gin and tonic, besides gin? | Tonic water | Soda water | Cola | Lemonade
+1 | Which spirit makes an Old Fashioned? | Whiskey | Gin | Vodka | Rum
+1 | What sort of drink is a margarita at its most basic? | Tequila and lime | Rum and cola | Gin and juice | Vodka and coffee
+1 | Which country did the mojito come from? | Cuba | Canada | Italy | Japan
+1 | Which country did the caipirinha come from? | Brazil | France | Mexico | Greece
+1 | Which country did the margarita come from, as most people tell it? | Mexico | Spain | Peru | Portugal
+1 | Which fruit goes into a Bellini? | Peach | Mango | Kiwi | Plum
+1 | What colour is a Blue Lagoon? | Blue | Red | Green | Yellow
+1 | Which tiny paper decoration is popular in tropical drinks? | An umbrella | A kite | A flag | A hat
+1 | What is happy hour? | When drinks are cheaper | When the bar closes | When bands play | When food is free
+1 | Which drink is named after a tool for turning screws? | Screwdriver | Rusty Nail | Sidecar | Gimlet
+1 | What is sangria made from? | Wine and fruit | Beer and lime | Rum and milk | Gin and tea
+1 | Which country is sangria from? | Spain | Russia | Ireland | Japan
+2 | Which spirit makes a caipirinha? | Cachaça | Pisco | Tequila | Gin
+2 | What is cachaça made from? | Sugar cane juice | Grapes | Potatoes | Agave
+2 | Which spirit makes a Negroni, with Campari and vermouth? | Gin | Vodka | Rum | Brandy
+2 | A Boulevardier is a Negroni with whiskey in place of what? | Gin | Campari | Vermouth | Orange peel
+2 | An Americano cocktail is Campari, soda water and what? | Sweet vermouth | Espresso | Bourbon | Orange juice
+2 | Which spirit makes a Manhattan? | Whiskey | Gin | Rum | Vodka
+2 | Which fortified wine goes into a Manhattan? | Sweet vermouth | Port | Sherry | Marsala
+2 | Which cocktail is linked with the Kentucky Derby? | Mint Julep | Sidecar | Sazerac | Mai Tai
+2 | Which spirit makes a Mint Julep? | Bourbon | Rum | Gin | Tequila
+2 | Which cocktail is the official one of New Orleans? | Sazerac | Manhattan | Cosmopolitan | Bellini
+2 | What is a glass rinsed with before a Sazerac goes in? | Absinthe | Vinegar | Honey | Coffee
+2 | Which spirit makes a Sidecar? | Cognac | Vodka | Rum | Gin
+2 | What do you add to white wine to make a Kir? | Blackcurrant liqueur | Peach juice | Ginger ale | Mint syrup
+2 | What turns a Kir into a Kir Royale? | Champagne | Gold leaf | Brandy | Raspberries
+2 | A French 75 is topped up with what? | Champagne | Cola | Beer | Ginger ale
+2 | What was the French 75 named after? | A field gun | A racing car | A hotel room | A train line
+2 | Which spirit is in a White Russian? | Vodka | Rum | Gin | Whiskey
+2 | Which liqueur gives a White Russian its flavour? | Coffee | Orange | Melon | Almond
+2 | Which fruit juice colours a Cosmopolitan pink? | Cranberry | Cherry | Beetroot | Grape
+2 | Which syrup sinks to make a Tequila Sunrise look like a sunrise? | Grenadine | Honey | Maple | Vanilla
+2 | What was grenadine first made from? | Pomegranate | Cherry | Raspberry | Rose hips
+2 | Which nut flavours orgeat, the syrup in a Mai Tai? | Almond | Walnut | Coconut | Peanut
+2 | Where did Trader Vic say he invented the Mai Tai? | Oakland, California | Honolulu, Hawaii | Papeete, Tahiti | Havana, Cuba
+2 | Which language does the name Mai Tai come from? | Tahitian | Thai | Japanese | Maori
+2 | At which hotel was the Singapore Sling invented? | Raffles | The Ritz | The Savoy | The Plaza
+2 | Which spirit makes a Singapore Sling? | Gin | Rum | Vodka | Tequila
+2 | Which city is the home of the Bellini? | Venice | Paris | London | Naples
+2 | Which bar created the Bellini? | Harry's Bar | The Long Bar | Trader Vic's | The American Bar
+2 | What was the Bellini named after? | A painter | An opera | A racing driver | A type of pasta
+2 | Which sparkling wine goes into a Bellini? | Prosecco | Cava | Champagne | Lambrusco
+2 | Which country invented the Caesar cocktail? | Canada | Italy | Mexico | United States
+2 | What does a Caesar have that a Bloody Mary doesn't? | Clam juice | Egg white | Beef stock | Olive oil
+2 | In which Canadian city was the Caesar invented? | Calgary | Toronto | Montreal | Halifax
+2 | Which brand of clam and tomato juice goes into a Caesar? | Clamato | Tomolo | Seabird | Clammer
+2 | What usually goes on the rim of a Caesar glass? | Celery salt | Brown sugar | Cocoa | Coconut
+2 | Which spirit makes a Pisco Sour? | A grape brandy | A corn whiskey | A dark rum | A rice wine
+2 | Which two countries argue over who invented the Pisco Sour? | Peru and Chile | Spain and Portugal | Cuba and Mexico | Brazil and Argentina
+2 | What makes the foam on a Pisco Sour? | Egg white | Whipped cream | Beer | Coconut milk
+2 | Which spirit is in an espresso martini? | Vodka | Rum | Brandy | Gin
+2 | What traditionally decorates an espresso martini? | Three coffee beans | A cherry | A mint leaf | A cinnamon stick
+2 | Which drink mixes vodka, gin, rum, tequila and a splash of cola? | Long Island Iced Tea | Mudslide | Zombie | Hurricane
+2 | How much tea is in a Long Island Iced Tea? | None | One spoon | Half a cup | Two bags
+2 | Which spirit makes a Tom Collins? | Gin | Vodka | Brandy | Rum
+2 | Which honey-sweetened gin drink has a name meaning "the very best"? | Bee's Knees | Cat's Whiskers | Last Word | Clover Club
+2 | Which mixer goes into a Dark 'n' Stormy? | Ginger beer | Cola | Tonic water | Lemonade
+2 | Which island is the Dark 'n' Stormy linked with? | Bermuda | Jamaica | Ibiza | Malta
+2 | Which grapefruit and tequila drink is a favourite in Mexico? | Paloma | Mojito | Bramble | Mimosa
+2 | What does "paloma" mean in Spanish? | Dove | Peach | Sunset | Palm tree
+2 | Which juice joins vodka in a Greyhound? | Grapefruit | Orange | Pineapple | Apple
+2 | What makes a Greyhound into a Salty Dog? | A salted rim | A pickle | An olive | Soy sauce
+2 | Which Italian spirit goes into a Harvey Wallbanger? | Galliano | Campari | Grappa | Limoncello
+2 | Amaretto tastes of what? | Almond | Orange | Mint | Coffee
+2 | Which orange aperitif goes into Italy's most famous spritz? | Aperol | Amaretto | Baileys | Kahlúa
+2 | What flavour is Cointreau? | Orange | Cherry | Hazelnut | Banana
+2 | What flavour is Kahlúa? | Coffee | Coconut | Melon | Lemon
+2 | What colour is Midori, the melon liqueur? | Green | Blue | Pink | Brown
+2 | Which liqueur gives a Blue Lagoon its colour? | Blue curaçao | Blueberry gin | Violet cream | Sloe gin
+2 | What is gin mainly flavoured with? | Juniper | Anise | Vanilla | Ginger
+2 | Which plant is tequila made from? | Agave | Aloe vera | Corn | Sugar beet
+2 | Which country does all real tequila come from? | Mexico | Spain | Chile | Brazil
+2 | Which mint and chocolate cocktail is bright green? | Grasshopper | Stinger | Green Beast | Gimlet
+2 | Which cocktail is gin and lime cordial? | Gimlet | Gibson | Negroni | Bramble
+2 | What did sailors drink lime juice to avoid, helping create the gimlet? | Scurvy | Malaria | Seasickness | Sunburn
+2 | Which Scotch and Drambuie drink sounds like something from a toolbox? | Rusty Nail | Screwdriver | Hammer Horror | Steel Wedge
+2 | Which bittersweet red aperitif was created in Italy in 1860? | Campari | Aperol | Pimm's | Cinzano Rosso
+2 | Pimm's is a summer favourite in which country? | England | Germany | Sweden | Poland
+2 | Which tennis tournament is famous for serving Pimm's? | Wimbledon | The US Open | The French Open | The Australian Open
+2 | Which spirit is in a hot toddy, most often? | Whisky | Vodka | Tequila | Gin
+2 | Which fruit garnishes a classic Old Fashioned, with a cherry? | Orange | Kiwi | Strawberry | Banana
+3 | In which city was the Negroni first mixed, so the story goes? | Florence | Milan | Venice | Turin
+3 | Which bartender invented the Bramble? | Dick Bradsell | Harry Craddock | Jerry Thomas | Sam Ross
+3 | Which berry flavours a Bramble? | Blackberry | Raspberry | Cranberry | Strawberry
+3 | In which city was the espresso martini invented? | London | Rome | Seattle | Vienna
+3 | Which bartender created the Penicillin in 2005? | Sam Ross | Dick Bradsell | Don Beach | Salvatore Calabrese
+3 | Which two flavours join Scotch and lemon in a Penicillin? | Honey and ginger | Mint and lime | Coffee and cream | Peach and basil
+3 | Which amaro joins bourbon, Aperol and lemon in a Paper Plane? | Nonino | Averna | Montenegro | Cynar
+3 | Which breakfast spread goes into a Breakfast Martini? | Marmalade | Peanut butter | Marmite | Maple butter
+3 | Which green herbal liqueur goes into a Last Word? | Chartreuse | Midori | Absinthe | Crème de menthe
+3 | Who makes Chartreuse? | French monks | Italian nuns | Swiss doctors | Belgian farmers
+3 | Which liqueur gives an Aviation its pale sky colour? | Crème de violette | Blue curaçao | Parfait d'orange | Sloe gin
+3 | Which cherry liqueur goes into an Aviation? | Maraschino | Kirsch | Cherry Heering | Amarena
+3 | Which bitters are traditional in a Sazerac? | Peychaud's | Angostura | Orange | Celery
+3 | On which island country is Angostura bitters made? | Trinidad and Tobago | Barbados | Jamaica | Cuba
+3 | Which writer has a grapefruit daiquiri named after him? | Ernest Hemingway | Mark Twain | Ian Fleming | Oscar Wilde
+3 | Which Havana bar was Hemingway's favourite for daiquiris? | El Floridita | La Bodeguita | Tropicana | Sloppy Joe's
+3 | Near which Cuban city is the beach that named the daiquiri? | Santiago de Cuba | Havana | Trinidad | Varadero
+3 | Which cocktail did James Bond invent in Casino Royale? | The Vesper | The Moonraker | The Solitaire | The Goldeneye
+3 | Who wrote The Savoy Cocktail Book of 1930? | Harry Craddock | Jerry Thomas | Trader Vic | Harry MacElhone
+3 | Which American wrote one of the first bartending guides, in 1862? | Jerry Thomas | Harry Craddock | Don Beach | Victor Bergeron
+3 | Jerry Thomas's most famous drink was poured while it was what? | On fire | Frozen solid | Upside down | Singing
+3 | Which bar owner is known as the father of tiki? | Don the Beachcomber | Trader Vic | Harry Craddock | Joe Gilmore
+3 | Which tiki drink was limited to two per customer? | The Zombie | The Hurricane | The Painkiller | The Scorpion
+3 | Which bitter red Italian liqueur is in a Jungle Bird? | Campari | Aperol | Cynar | Fernet
+3 | In which city was the Jungle Bird created? | Kuala Lumpur | Honolulu | Bangkok | Miami
+3 | Where was the Hurricane made famous? | Pat O'Brien's, New Orleans | Harry's Bar, Venice | The Savoy, London | Raffles, Singapore
+3 | In which city was the Black Russian first mixed? | Brussels | Moscow | Berlin | New York
+3 | Which vegetable is Cynar, the Italian bitter, named after? | Artichoke | Celery | Beetroot | Fennel
+3 | What makes a Ramos Gin Fizz tiring for the bartender? | It is shaken for minutes | It is lit on fire | It needs 20 fruits | It is stirred by foot
+3 | Which scented water goes into a Ramos Gin Fizz? | Orange flower | Rose | Lavender | Jasmine
+3 | Which cocktail blends rye, cognac, vermouth and Bénédictine? | Vieux Carré | Boulevardier | Sidecar | Martinez
+3 | What is the Vieux Carré named after? | The French Quarter | A Paris theatre | A card game | An old coin
+3 | Which spirit is in a Clover Club, with raspberry and egg white? | Gin | Rum | Whiskey | Vodka
+3 | Which old drink is thought to be the ancestor of the martini? | Martinez | Manhattan | Sidecar | Gibson
+3 | Which wine is floated on top of a New York Sour? | Red wine | Sherry | Champagne | White port
+3 | Fernet with cola is hugely popular in which country? | Argentina | Italy | Portugal | Mexico
+3 | Which smoky spirit goes into a Naked and Famous? | Mezcal | Scotch | Pisco | Rye
+3 | What replaces orange liqueur in a Tommy's Margarita? | Agave syrup | Honey | Maple syrup | Grenadine
+3 | In which city is Tommy's, home of the Tommy's Margarita? | San Francisco | Austin | Tijuana | Los Angeles
+3 | Which cocktail's name is Morse code for V, for victory? | Three Dots and a Dash | Dash of Glory | Signal Fire | Four Beats
+3 | Which spirit is in a Corpse Reviver No. 2? | Gin | Brandy | Rum | Tequila
+3 | Which Italian city does the drinks giant Campari come from? | Milan | Rome | Palermo | Bologna
+3 | What does IBA, keeper of the official cocktail list, stand for? | International Bartenders Association | Italian Bar Academy | Independent Bottle Alliance | International Beverage Agency
+3 | What is falernum, used in tiki drinks? | A spiced lime syrup | A dark rum | A pineapple wine | A bitter root
+3 | What is a "swizzle stick" in the Caribbean traditionally cut from? | A small tree | A sugar cane | A palm leaf | Driftwood
+list | Which of these cocktails are made with rum? | Mojito, Daiquiri, Mai Tai, Piña Colada, Zombie, Dark 'n' Stormy, Jungle Bird, Cuba Libre | Negroni, Margarita, Manhattan, Cosmopolitan, Sidecar, Gimlet
+list | Which of these cocktails are made with gin? | Negroni, Gimlet, Bramble, Aviation, Tom Collins, White Lady, Last Word, French 75 | Mojito, Paloma, Old Fashioned, White Russian, Mai Tai, Caipirinha
+list | Which of these cocktails are made with vodka? | Cosmopolitan, Moscow Mule, White Russian, Bloody Mary, Screwdriver, Sea Breeze, Caesar, Lemon Drop | Mojito, Negroni, Manhattan, Margarita, Sidecar, Daiquiri
+list | Which of these cocktails are made with whiskey? | Manhattan, Old Fashioned, Mint Julep, Boulevardier, Rusty Nail, Penicillin, Irish Coffee, Paper Plane | Negroni, Mojito, Bellini, Cosmopolitan, Paloma, Bramble
+list | Which of these cocktails have bubbles in them? | Bellini, Mimosa, French 75, Kir Royale, Mojito, Moscow Mule, Tom Collins, Paloma | Daiquiri, Manhattan, Negroni, Sidecar, Margarita, White Russian
+list | Which of these are liqueurs? | Cointreau, Kahlúa, Amaretto, Baileys, Midori, Chartreuse, Limoncello, Drambuie | Tequila, Gin, Bourbon, Pisco, Mezcal, Vodka
+list | Which of these are bartending tools? | Jigger, Shaker, Strainer, Muddler, Bar spoon, Mixing glass, Citrus press | Trowel, Spatula, Mallet, Chisel, Rolling pin, Whetstone
+list | Which of these are types of drinking glass? | Coupe, Highball, Hurricane, Martini, Flute, Snifter, Collins, Nick and Nora | Decanter, Carafe, Saucer, Ramekin, Colander, Cruet
+list | Which of these fruity drinks normally contain alcohol? | Greyhound, Sea Breeze, Salty Dog, Planter's Punch, Harvey Wallbanger, Mary Pickford, Paradise | Shirley Temple, Arnold Palmer, Lemonade, Roy Rogers, Ribena, Orangeade
+list | Which of these are types of whiskey? | Bourbon, Rye, Scotch, Irish, Canadian, Tennessee, Japanese | Cognac, Pisco, Mezcal, Grappa, Calvados, Aquavit
+number | In which year was the Negroni first mixed, so the story goes? | 1919 | 1850 | 1980 |
+number | In which year did Trader Vic say he created the Mai Tai? | 1944 | 1890 | 1985 |
+number | In which year was the Caesar invented in Calgary? | 1969 | 1920 | 2005 |
+number | In which year was the Penicillin cocktail created? | 2005 | 1928 | 2020 |
+number | In which year did alcohol Prohibition begin in the United States? | 1920 | 1880 | 1950 |
+number | In which year did Prohibition end in the United States? | 1933 | 1900 | 1960 |
+number | In which year was The Savoy Cocktail Book published? | 1930 | 1870 | 1990 |
+number | In which year was Jerry Thomas's bartending guide published? | 1862 | 1780 | 1950 |
+number | In which year did the IBA publish its first list of cocktails? | 1961 | 1900 | 2010 |
+number | How many cocktails were on the IBA's first official list? | 50 | 5 | 200 | cocktails
+number | What strength in % is a spirit of 80 US proof? | 40 | 10 | 80 | %
+number | How many equal parts make up a classic Negroni? | 3 | 1 | 10 | parts
+number | In which year was Campari created? | 1860 | 1700 | 1960 |
+number | In which year did the Breakfast Martini appear? | 1997 | 1920 | 2020 |
+number | How many ml are in a standard bottle of champagne? | 750 | 200 | 1500 | ml
+number | How many ordinary bottles fit in a magnum? | 2 | 1 | 12 | bottles
+number | In which year did the film Cocktail, with Tom Cruise, come out? | 1988 | 1960 | 2015 |
+number | In which year did The Big Lebowski come out? | 1998 | 1970 | 2020 |
+dash | A mojito is made with... | Rum | Vodka
+dash | A Negroni is made with... | Gin | Rum
+dash | A margarita is made with... | Tequila | Gin
+dash | A Manhattan is made with... | Whiskey | Vodka
+dash | A Cosmopolitan is made with... | Vodka | Rum
+dash | A Sidecar is made with... | Cognac | Gin
+dash | A Mai Tai is made with... | Rum | Tequila
+dash | A caipirinha is made with... | Cachaça | Vodka
+dash | A Tom Collins is made with... | Gin | Brandy
+dash | A Paloma is made with... | Tequila | Whiskey
+dash | A Mint Julep is made with... | Bourbon | Rum
+dash | A gimlet is made with... | Gin | Rum
+dash | A Bellini tastes of... | Peach | Coffee
+dash | A Bramble tastes of... | Blackberry | Banana
+dash | A Grasshopper tastes of... | Mint | Orange
+dash | A Bloody Mary is... | Red | Blue
+dash | A Grasshopper is... | Green | Red
+dash | A White Russian contains... | Cream | Lime
+dash | A Caesar contains... | Clam juice | Egg white
+dash | A Pisco Sour contains... | Egg white | Clam juice
+dash | The Caesar comes from... | Canada | Italy
+dash | The Singapore Sling is from... | Singapore | Scotland
+dash | The mojito comes from... | Cuba | France
+dash | The Bellini comes from... | Venice | Berlin
+dash | The Sazerac comes from... | New Orleans | Chicago
+dash | Campari is... | Bitter | Creamy
+dash | Campari is... | Red | Green
+dash | Aperol is... | Orange | Blue
+dash | Cointreau tastes of... | Orange | Mint
+dash | Kahlúa tastes of... | Coffee | Lemon
+dash | Amaretto tastes of... | Almond | Aniseed
+dash | Midori tastes of... | Melon | Cherry
+dash | Limoncello tastes of... | Lemon | Lime
+dash | Tequila is made from... | Agave | Potatoes
+dash | Rum is made from... | Sugar cane | Barley
+dash | Gin is flavoured with... | Juniper | Vanilla
+dash | Pisco is made from... | Grapes | Corn
+dash | A Gibson comes with an... | Onion | Olive
+dash | "Neat" means... | No ice | Extra ice
+dash | "On the rocks" means... | With ice | With salt
+dash | A jigger is for... | Measuring | Stirring
+dash | A muddler is for... | Crushing | Pouring
+dash | Champagne is served in a... | Flute | Mug
+dash | Which is a tall glass? | Highball | Coupe
+dash | Which has no alcohol? | Shirley Temple | Harvey Wallbanger
+dash | Which has bubbles? | Mimosa | Manhattan
+dash | Which is served hot? | Irish Coffee | Mai Tai
+dash | Which is a tiki drink? | Zombie | Manhattan
+dash | Which is stronger? | Gin | Vermouth
+dash | Which is a brandy? | Cognac | Bourbon
+dash | Which is a whiskey? | Bourbon | Pisco
+dash | Which one is smoky? | Mezcal | White rum
+dash | James Bond invented the... | Vesper | Bellini
+dash | The Dude drinks a... | White Russian | Negroni
+dash | The Last Word contains... | Chartreuse | Kahlúa
+dash | The Penicillin contains... | Scotch | Tequila
+dash | The Jungle Bird contains... | Pineapple | Tomato
+dash | The Mint Julep goes with... | Horse racing | Tennis
+dash | Pimm's goes with... | Tennis | Ice hockey
+dash | A Moscow Mule comes in a... | Copper mug | Wine glass
+dash | A Dark 'n' Stormy has... | Ginger beer | Tomato juice
+dash | A Greyhound has... | Grapefruit juice | Tomato juice
+dash | A Sea Breeze has... | Cranberry juice | Clam juice
+dash | A Kir is made with... | White wine | Red wine
+dash | Sangria is made with... | Wine | Whiskey

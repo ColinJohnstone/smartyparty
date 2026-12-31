@@ -905,13 +905,16 @@ return function(K)
       if a[3] ~= b[3] then if a[4] < 0.5 then return a[3] < b[3] end return a[3] > b[3] end
       return a[1] < b[1]
     end)
+    while #list > 22 do table.remove(list, 12) end          -- no room: drop from the middle, keep best and worst
+    local tall = math.max(9, math.ceil(#list / 2))
+    local step = math.floor(272 / tall)
     local full = 0
     for _, x in ipairs(list) do if x[3] >= MINIMUM then full = full + 1 end end
     panel(386, 108, 854, 330, C.deep, 0.97, 18)
     A.text("Right answers by category", 410, 116, 500, "display", 28, C.snow)
     if #list == 0 then A.text("Play a game to fill this in.", 386, 250, 854, "body", 25, C.mist, "center") end
-    for i = 1, math.min(18, #list) do
-      local x, y = 410 + math.floor((i - 1) / 9) * 416, 160 + (i - 1) % 9 * 30
+    for i = 1, #list do
+      local x, y = 410 + math.floor((i - 1) / tall) * 416, 160 + (i - 1) % tall * step
       local it = list[i]
       local tag = full > 1 and (i == 1 and "Best" or i == full and "Worst")
       A.fit(it[1], x, y, 158, 26, "body", 18, it[3] < MINIMUM and C.mist or C.snow, "left", 11)

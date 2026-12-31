@@ -13,6 +13,7 @@ return function(K)
     ["Turn It Up"] = "Music", ["Reel Talk"] = "Film and TV", ["Second Helpings"] = "Food and drink", ["True North"] = "Canada",
     ["On the Move"] = "Cars, trains and planes", ["Out There"] = "Space", ["Word Nerds"] = "Words and language", ["Myths and Monsters"] = "Myths and legends",
     ["Logged In"] = "Computers and tech", ["Harry Potter"] = "Books and films",
+    ["Colombian Food"] = "Dishes, snacks and drinks", ["Cocktails"] = "Mixed drinks and bars", ["Brand Slogans"] = "Adverts and taglines",
   }
   local function seats() return K.seats() end
   local function total() return SECS * K.relax() end

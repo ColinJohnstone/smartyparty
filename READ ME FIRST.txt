@@ -166,7 +166,7 @@ Each question shows its category first, then the question, then the answers and 
 clock. If that's too slow or too quick, change Pace in Options.
 
 QUESTIONS
-There are about 5,250 questions in 18 categories, 745 of them pictures and tunes. The game remembers what each profile
+There are about 6,000 questions in 21 categories, 745 of them pictures and tunes. The game remembers what each profile
 has been asked, so it picks something new to everyone playing whenever it can. A repeat
 is possible but rare, and it'll be an old one. Guests share one memory, so use profiles.
 Challenge in Options sets the difficulty: Family, Mixed or Expert. On Mixed, Step Up's

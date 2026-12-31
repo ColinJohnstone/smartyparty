@@ -1,5 +1,10 @@
 # What's new
 
+## 1.2
+
+- Three new categories: Colombian Food, Cocktails and Brand Slogans, with about 250 questions each.
+- The Player stats screen has room for every category.
+
 ## 1.1
 
 - New game: One Category. Pick a category and play nothing else, for 10, 20 or 30 questions, with a best score for each when you play alone.

@@ -29,6 +29,14 @@ The 2026 Edition pack has its own list in SOURCES-2026.md.
 
 Written in December 2026, mostly from general knowledge of the books and films. Hogwarts' 142 staircases, Nearly Headless Nick's 45 hacks, Dudley's 36 presents, Alnwick Castle and the Glenfinnan Viaduct were looked up. It's a fan quiz and isn't connected with the books, the films or their owners.
 
+## Colombian Food, Cocktails and Brand Slogans
+
+Written in December 2026, from general knowledge plus the pages below. The dates, places and inventors most likely to be argued over were looked up; the rest weren't checked one by one.
+
+- Colombian Food: Wikipedia's Colombian cuisine page, The Colombian Way's food glossary, UNESCO (Popayán), Colombia Travel and The World's 50 Best (Leonor Espinosa), Noticias Caracol (Juan Valdez), Pulzo and El Colombiano (Kola Román and Postobón)
+- Cocktails: Wikipedia's list of IBA official cocktails, and pages on the Caesar, Mai Tai, Negroni, Bellini, Penicillin and Bramble. Some recipes and origin stories vary, and the questions use the best-known version.
+- Brand Slogans: Wikiquote's advertising slogans page, Tagline Guru's top 100, Strategy magazine (Canada) and Wikipedia. Slogans and brand names belong to their owners. The quiz isn't connected with any of them.
+
 ## Pictures and tunes
 
 - Animals, food, objects and emojis: Noto Emoji by Google, Apache License 2.0. https://github.com/googlefonts/noto-emoji

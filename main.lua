@@ -148,6 +148,7 @@ local HOME = {
   ["Game On"] = "FF6464", ["Level Up"] = "8C7BFF", ["Pipes and Drums"] = "FFC93C", ["Second Helpings"] = "FF9140", ["Reel Talk"] = "FF7EB6",
   ["Turn It Up"] = "F04FD0", ["True North"] = "C6CFD6", ["On the Move"] = "B9E34B", ["Out There"] = "3ED0F5", ["Word Nerds"] = "D9B38C",
   ["Myths and Monsters"] = "3FBF7F", ["Logged In"] = "9DB8FF", ["Harry Potter"] = "E85A4A",
+  ["Colombian Food"] = "F4EE70", ["Cocktails"] = "D8FFBE", ["Brand Slogans"] = "F2B1FF",
 }
 local catCol = {}
 local function home(c)
