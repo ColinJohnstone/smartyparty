@@ -1,3 +1,10 @@
+# Console keys and built NSPs must never be uploaded
+*.keys
+keys.dat
+keys.txt
+keys.ini
+*.nsp
+
 # The LOVE player sits next to main.lua on the Switch, but it is not part of the game
 *.nro
 

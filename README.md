@@ -27,6 +27,10 @@ You need a Switch that already runs homebrew.
 
 Profiles and settings are saved outside the game folder, in `switch/know-it-alps-saves.txt`, so you can replace the folder to update. Keep the `.nro` file and any question packs you've added.
 
+### Put it on the home screen
+
+To open the game from its own icon, follow [Put Smarty Party on the home screen](docs/HOME-SCREEN.md). You'll need the `prod.keys` file from your own Switch.
+
 ## Play it on a computer
 
 Install [LÖVE 11.5](https://love2d.org), then drag this folder onto it. The keyboard controls are in [READ ME FIRST.txt](READ%20ME%20FIRST.txt).
