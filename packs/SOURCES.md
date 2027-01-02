@@ -37,6 +37,15 @@ Written in December 2026, from general knowledge plus the pages below. The dates
 - Cocktails: Wikipedia's list of IBA official cocktails, and pages on the Caesar, Mai Tai, Negroni, Bellini, Penicillin and Bramble. Some recipes and origin stories vary, and the questions use the best-known version.
 - Brand Slogans: Wikiquote's advertising slogans page, Tagline Guru's top 100, Strategy magazine (Canada) and Wikipedia. Slogans and brand names belong to their owners. The quiz isn't connected with any of them.
 
+## League of Legends
+
+Written in January 2027, from general knowledge of the game plus the pages below. The World Championship results, songs, champion count, 2026 map changes and Arcane cast were looked up; most champion and lore questions weren't checked one by one. Riot changes the game often, so a few answers, like item costs and spawn times, may go out of date.
+
+- Wikipedia: League of Legends, the World Championship and its 2011 to 2026 finals, and Arcane
+- LoLNow (champions by release date), esports.gg, Dot Esports and Dignitas (the 2026 season), Red Bull (Worlds songs), Thomas Lyte (the original Summoner's Cup), gHacks (League Classic)
+
+It's a fan quiz and isn't connected with or endorsed by Riot Games.
+
 ## Pictures and tunes
 
 - Animals, food, objects and emojis: Noto Emoji by Google, Apache License 2.0. https://github.com/googlefonts/noto-emoji

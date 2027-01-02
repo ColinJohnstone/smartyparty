@@ -1,0 +1,296 @@
+name: League of Legends
+
+# League of Legends
+1 | Which company makes League of Legends? | Riot Games | Blizzard | Valve | Epic Games
+1 | How many players are on each team in a normal League game? | Five | Three | Four | Ten
+1 | What must you destroy to win on Summoner's Rift? | The enemy Nexus | The enemy flag | The dragon pit | The shop
+1 | What is League's main map called? | Summoner's Rift | Dust II | Erangel | King's Canyon
+1 | What are League's playable characters called? | Champions | Legends | Agents | Heroes
+1 | How many lanes does Summoner's Rift have? | Three | Two | Four | Five
+1 | Which one of these is a lane on Summoner's Rift? | Mid | North | Coast | Main
+1 | What is the area between the lanes called? | The jungle | The swamp | The desert | The maze
+1 | What are the small soldiers that march down each lane? | Minions | Goombas | Creepers | Drones
+1 | What do you call landing the killing blow on a minion for gold? | Last hitting | Top decking | Kiting | Respawning
+1 | What do turrets shoot at? | Nearby enemies | Your own team | The dragon only | Nothing
+1 | Which Netflix series is based on League of Legends? | Arcane | Castlevania | Cyberpunk: Edgerunners | The Dragon Prince
+1 | Which champion is a fox with nine tails? | Ahri | Nidalee | Rengar | Neeko
+1 | Which tiny champion leaves poison mushrooms around the map? | Teemo | Poppy | Lulu | Corki
+1 | What is Jinx's rocket launcher called? | Fishbones | Sharky | Boomer | Big Bertha
+1 | What does Vi fight with? | Giant gauntlets | A bow | Twin daggers | A staff
+1 | Who is Vi's little sister? | Jinx | Caitlyn | Lux | Annie
+1 | What does Ashe fight with? | A bow | A hammer | A whip | A fan
+1 | Which champion is a little girl with a fiery bear? | Annie | Lulu | Zoe | Lillia
+1 | What is the name of Annie's bear? | Tibbers | Willump | Snuggles | Valor
+1 | Who shouts "Demacia!" as he spins his sword? | Garen | Darius | Yasuo | Draven
+1 | What is Garen famous for doing with his sword? | Spinning | Juggling | Throwing it away | Painting
+1 | What does Draven throw? | Spinning axes | Snowballs | Bombs | Cards
+1 | Blitzcrank is a robot known for which move? | Grabbing you with a hook | Turning invisible | Healing allies | Flying away
+1 | What does Thresh carry besides his hook? | A lantern | A book | An umbrella | A drum
+1 | Which champion throws playing cards? | Twisted Fate | Graves | Shaco | Gangplank
+1 | What sort of creature is Alistar? | A minotaur | A walrus | A vampire | A mermaid
+1 | What sort of creature is Nami? | A mermaid | A fairy | A dragon | A spider
+1 | What sort of animal is Yuumi? | A cat | A dog | A rabbit | An owl
+1 | What does Yuumi ride around on? | A magic book | A broom | A carpet | A cloud
+1 | What sort of creature is Rammus? | An armadillo | A turtle | A hedgehog | A crab
+1 | What is Rammus known for saying? | OK | Never | Maybe later | Hooray
+1 | Gangplank stops his enemies and heals up by eating what? | An orange | A fish | A biscuit | A banana
+1 | What is Gangplank's job? | Pirate | Chef | Doctor | Miner
+1 | Which monster lives in the pit on the top side of the river late in a game? | Baron Nashor | Elder Dragon | Roshan | Kraken
+1 | What does "ADC" stand for? | Attack damage carry | All day champion | Armour defence class | Area denial control
+1 | What does "GG" at the end of a match mean? | Good game | Get going | Great goal | Go again
+1 | What does "gank" mean in League? | A surprise attack on a lane | A free gift | A long break | A failed login
+1 | What does a ward do? | Gives your team vision | Heals you | Gives you gold | Speeds you up
+1 | What is it called when one team kills all five enemies? | An ace | A sweep | A triple | A wipeout card
+1 | What is it called when one player kills all five enemies in quick succession? | A pentakill | A quadrakill | A high five | A full house
+1 | Which summoner spell blinks you a short distance? | Flash | Ignite | Heal | Smite
+1 | Which summoner spell do junglers need? | Smite | Ghost | Barrier | Cleanse
+1 | What are the outfits you can buy for champions called? | Skins | Shells | Coats | Wraps
+1 | What does it cost to download and play League of Legends? | Nothing | $20 | $60 | $10 a month
+1 | What is League's yearly world championship usually called? | Worlds | The Major | The International | Evo
+1 | Which country does star player Faker come from? | South Korea | China | Denmark | Canada
+2 | What does ARAM stand for? | All Random All Mid | Any Role Any Map | Attack Rush And Move | A Really Awful Match
+2 | Which map is ARAM best known for? | Howling Abyss | Twisted Treeline | Crystal Scar | Nexus Blitz
+2 | Which older three-lane game mod inspired League of Legends? | Defense of the Ancients | Counter-Strike | Team Fortress | Garry's Mod
+2 | DotA, which inspired League, was a mod for which game? | Warcraft III | StarCraft | Half-Life | Diablo II
+2 | Which two people founded Riot Games? | Brandon Beck and Marc Merrill | John Carmack and John Romero | Bill Gates and Paul Allen | Sam and Dan Houser
+2 | Which Chinese company owns Riot Games? | Tencent | NetEase | Alibaba | Baidu
+2 | What is the in-game money you buy with real cash? | Riot Points | Blue Essence | Honour | Influence coins
+2 | Which currency do you earn by playing, to unlock champions? | Blue Essence | Riot Points | Silver Serpents | Poros
+2 | What is the lowest ranked tier? | Iron | Bronze | Silver | Wood
+2 | What is the highest ranked tier? | Challenger | Grandmaster | Diamond | Legend
+2 | Which ranked tier was added between Platinum and Diamond in 2023? | Emerald | Ruby | Obsidian | Jade
+2 | What are the fluffy white creatures of the Howling Abyss? | Poros | Moogles | Chocobos | Kirins
+2 | What can you feed a poro? | Poro-Snax | Honeyfruit | Mushrooms | Gold
+2 | Who is Lux's older brother? | Garen | Jarvan IV | Darius | Ezreal
+2 | Who is Darius's younger brother? | Draven | Talon | Swain | Sion
+2 | Who is Yasuo's half-brother? | Yone | Shen | Zed | Kayn
+2 | Who is Renekton's brother? | Nasus | Azir | Rammus | Xerath
+2 | Who is Kayle's twin sister? | Morgana | Leona | Diana | Vayne
+2 | Who is Katarina's snake-bodied sister? | Cassiopeia | Evelynn | Elise | Nami
+2 | Xayah and who else make up a famous couple of bird-like champions? | Rakan | Kayn | Varus | Talon
+2 | Who is Senna's husband? | Lucian | Graves | Thresh | Jayce
+2 | Which snowy region is home to Ashe, Tryndamere and Braum? | The Freljord | Ionia | Shurima | Bilgewater
+2 | Which region is a great desert empire? | Shurima | Demacia | Zaun | Targon
+2 | Which port city is full of pirates and sea monsters? | Bilgewater | Piltover | Ixtal | Noxus
+2 | Which city sits right beneath Piltover? | Zaun | Noxus | Demacia | Bandle City
+2 | Which region is home to the yordles? | Bandle City | Ixtal | Targon | The Shadow Isles
+2 | Which kingdom distrusts magic and locks up mages? | Demacia | Ionia | Zaun | Shurima
+2 | Which empire is Demacia's great rival? | Noxus | Ionia | Ixtal | Piltover
+2 | What is the name of the world where League takes place? | Runeterra | Azeroth | Hyrule | Tamriel
+2 | Which champion has the title "the Unforgiven"? | Yasuo | Yone | Viego | Sylas
+2 | Which champion has the title "the Loose Cannon"? | Jinx | Ziggs | Tristana | Samira
+2 | Which champion has the title "the Might of Demacia"? | Garen | Jarvan IV | Galio | Xin Zhao
+2 | Which champion has the title "the Virtuoso"? | Jhin | Sona | Seraphine | Hwei
+2 | Which number is Jhin obsessed with? | Four | Three | Seven | Thirteen
+2 | Which champion has the title "the Chain Warden"? | Thresh | Nautilus | Pyke | Blitzcrank
+2 | Which champion has the title "the Swift Scout"? | Teemo | Quinn | Kled | Ezreal
+2 | Which champion has the title "the Sheriff of Piltover"? | Caitlyn | Vi | Jayce | Camille
+2 | What is the name of Quinn's eagle? | Valor | Beatrice | Skaarl | Sky
+2 | What is the name of the yeti who travels with Nunu? | Willump | Tibbers | Braum | Ornn
+2 | What is the name of Kled's nervous mount? | Skaarl | Valor | Shelly | Norra
+2 | Kindred is made up of which two animals? | A lamb and a wolf | A cat and a dog | A fox and a crow | A bear and an owl
+2 | What does Braum carry into battle as his shield? | A huge door | A wagon wheel | A turtle shell | A table
+2 | What does Bard collect around the map? | Chimes | Shells | Feathers | Coins
+2 | What does Nasus gain when he last hits with his Q? | Stacks of damage | Extra lives | Free wards | More turrets
+2 | Which champion grows stronger by collecting souls in a lantern? | Thresh | Bard | Jarvan IV | Rakan
+2 | Which champion can steal the enemy's ultimate ability and use it? | Sylas | Lux | Zed | Akali
+2 | Which champion can become the enemy he helped to kill? | Viego | Neeko | Shaco | Kayn
+2 | Which champion can disguise herself as an ally? | Neeko | LeBlanc | Ahri | Zoe
+2 | Which support champion attaches herself to an ally? | Yuumi | Janna | Karma | Soraka
+2 | Which wind-using champion shouts "Hasagi!"? | Yasuo | Janna | Yone | Rakan
+2 | Which mad doctor "goes where he pleases"? | Dr. Mundo | Singed | Viktor | Heimerdinger
+2 | You should never chase which champion, because of his poison trail? | Singed | Twitch | Teemo | Cassiopeia
+2 | How many kinds of elemental dragon can appear on Summoner's Rift? | Six | Two | Four | Ten
+2 | What do you earn after your team kills four elemental dragons? | A Dragon Soul | The Baron buff | A free inhibitor | A new champion
+2 | Which dragon appears once a team has a Dragon Soul? | Elder Dragon | Ghost Dragon | Ancient Wyrm | Baby Dragon
+2 | What turns up in the lanes when you destroy an inhibitor? | Super minions | Extra turrets | The Rift Herald | Poros
+2 | Which epic monster can be summoned to charge at turrets? | Rift Herald | Baron Nashor | Elder Dragon | Blue Sentinel
+2 | Who are the two neutral crabs in the river? | Rift Scuttlers | Void Grubs | Gromps | Krugs
+2 | Which jungle camp is a single giant toad? | Gromp | Krug | Raptor | Murk Wolf
+2 | Which item freezes you in gold, where nothing can hurt you? | Zhonya's Hourglass | Infinity Edge | Rabadon's Deathcap | Warmog's Armor
+2 | Which item brings you back to life after you die? | Guardian Angel | Sunfire Aegis | Trinity Force | Thornmail
+2 | Rabadon's Deathcap boosts which kind of damage? | Ability power | Attack damage | True damage | Armour
+2 | Which League girl group sang "Pop/Stars"? | K/DA | Heartsteel | Pentakill | True Damage
+2 | Ahri, Akali, Evelynn and who else make up K/DA? | Kai'Sa | Lux | Katarina | Miss Fortune
+2 | What kind of music do Pentakill play? | Heavy metal | Hip hop | Country | Jazz
+2 | Which band sang "Warriors" for the 2014 World Championship? | Imagine Dragons | Linkin Park | Coldplay | Fall Out Boy
+2 | Which band sang the 2024 Worlds anthem "Heavy Is the Crown"? | Linkin Park | Imagine Dragons | Green Day | Muse
+2 | Who sang the 2022 Worlds anthem "Star Walkin'"? | Lil Nas X | Post Malone | Travis Scott | Drake
+2 | Which K-pop group sang the 2023 Worlds anthem "Gods"? | NewJeans | BLACKPINK | aespa | TWICE
+2 | Who sings Arcane's theme song "Enemy" with JID? | Imagine Dragons | Linkin Park | OneRepublic | Sting
+2 | Who voices Vi in Arcane? | Hailee Steinfeld | Ella Purnell | Katie Leung | Zendaya
+2 | Who voices Jinx in Arcane? | Ella Purnell | Hailee Steinfeld | Florence Pugh | Maisie Williams
+2 | What was Jinx's name as a child in Arcane? | Powder | Sparky | Violet | Isha
+2 | Which crime lord raises Jinx in Arcane? | Silco | Vander | Finn | Marcus
+2 | What is the dangerous purple drug in Arcane? | Shimmer | Glimmer | Haze | Nova
+2 | What is Teamfight Tactics? | An auto battler | A racing game | A card game | A shooter
+2 | What is the phone and tablet version of League called? | Wild Rift | Mobile Legends | Pocket League | Rift Go
+2 | Which Riot game is a shooter with agents, not champions? | Valorant | Overwatch | Apex Legends | Splitgate
+2 | Which trophy is given to the World Champions? | The Summoner's Cup | The Nexus Shield | The Baron Crown | The Aegis
+2 | Which team has won the most World Championships? | T1 | Gen.G | G2 Esports | Fnatic
+2 | Which role does Faker play? | Mid | Top | Support | Jungle
+2 | Which team won the 2026 World Championship? | Bilibili Gaming | Gen.G | T1 | G2 Esports
+3 | What is Faker's real name? | Lee Sang-hyeok | Lee Min-hyeong | Choi Woo-je | Park Jae-hyuk
+3 | Which team won the very first World Championship, in 2011? | Fnatic | Taipei Assassins | SK Telecom T1 | Team SoloMid
+3 | In which country was the first World Championship held? | Sweden | South Korea | United States | Germany
+3 | Which team were surprise world champions in 2012? | Taipei Assassins | Azubu Frost | Moscow Five | Cloud9
+3 | Which team won Worlds 2022 after starting in the play-ins? | DRX | T1 | Gen.G | Edward Gaming
+3 | Who was named Finals MVP at Worlds 2026? | Knight | Bin | Faker | Chovy
+3 | Who was named Finals MVP at Worlds 2025? | Gumayusi | Faker | Zeus | Bdd
+3 | Which team did T1 beat in the 2025 final? | KT Rolster | Gen.G | Bilibili Gaming | Weibo Gaming
+3 | Which team did T1 beat in the 2024 final in London? | Bilibili Gaming | Weibo Gaming | Top Esports | Hanwha Life
+3 | In which city was the 2019 final, won by FunPlus Phoenix? | Paris | Berlin | Madrid | London
+3 | In which capital city was the 2021 World Championship held? | Reykjavík | Oslo | Helsinki | Copenhagen
+3 | In which New York arena was the 2026 final played? | Barclays Center | Madison Square Garden | Yankee Stadium | UBS Arena
+3 | Which jeweller redesigned the Summoner's Cup in 2022? | Tiffany & Co. | Cartier | Swarovski | Pandora
+3 | Who sang the 2025 Worlds anthem "Sacrifice"? | G.E.M. | Jay Chou | NewJeans | IU
+3 | Which virtual group performed the 2026 anthem "Know My Name"? | True Damage | K/DA | Heartsteel | Pentakill
+3 | Which band sang the 2017 anthem "Legends Never Die"? | Against the Current | Paramore | Evanescence | PVRIS
+3 | What is South Korea's top league called? | LCK | LPL | LEC | LCS
+3 | What is China's top league called? | LPL | LCP | LCK | LJL
+3 | What does MSI stand for in League esports? | Mid-Season Invitational | Major Series International | Masters Summer Invite | Main Stage Internationals
+3 | In Fearless Draft, what can't a team do during a series? | Reuse a champion | Ban champions | Swap sides | Pick a support
+3 | Who was the newest champion of 2026? | Locke | Zaahen | Yunara | Mel
+3 | Which title does Locke have? | The Ashen Exorcist | The Hollow King | The Iron Judge | The Last Light
+3 | Which 2025 champion first appeared in Arcane? | Mel | Yunara | Zaahen | Smolder
+3 | Which 2024 champion is Mel's mother? | Ambessa | Aurora | Briar | Renata Glasc
+3 | Which early-season epic monsters arrive before the Rift Herald? | Void Grubs | Blood Roses | Murk Wolves | Poros
+3 | Which epic monster was added in 2025 and removed in 2026? | Atakhan | Vilemaw | Baron Nashor | Rift Herald
+3 | Which region was the theme of Season 1 in 2026? | Demacia | Noxus | Ionia | Shurima
+3 | Which mode launched in July 2026 to bring back old-school League? | League Classic | Season Zero | Retro Rift | Twisted Treeline
+3 | Which French studio animated Arcane? | Fortiche | Illumination | Ubisoft | Cyber Group
+3 | Who voices Viktor in Arcane? | Harry Lloyd | Jason Spisak | Kevin Alejandro | JB Blanc
+3 | Who voices Caitlyn in Arcane? | Katie Leung | Ella Purnell | Toks Olagundoye | Gemma Chan
+3 | What is Arcane's magic technology called? | Hextech | Chemtech | Runetech | Arcanum
+3 | What is the name of the bar Vander runs in Arcane? | The Last Drop | The Rusty Anchor | The Lucky Poro | The Old Lantern
+3 | Which spider-like boss lived on the Twisted Treeline? | Vilemaw | Elise | Atakhan | Ledros
+3 | On which old map did teams capture points in Dominion mode? | Crystal Scar | Howling Abyss | Butcher's Bridge | Valoran City Park
+3 | Baron Nashor's name is an anagram of which Dota boss? | Roshan | Tormentor | Necronomicon | Razor
+3 | Which champion has the title "the Kraken Priestess"? | Illaoi | Nami | Nilah | Fizz
+3 | Which champion has the title "the Rabble Rouser"? | Gragas | Jax | Sett | Olaf
+3 | Which champion has the title "the Eye of Twilight"? | Shen | Zed | Akali | Kennen
+3 | Which champion has the title "the Hallowed Seamstress"? | Gwen | Vex | Lillia | Lissandra
+3 | Which champion has the title "the Missing Link"? | Gnar | Wukong | Rengar | Trundle
+3 | Which champion has the title "the Grandmaster at Arms"? | Jax | Fiora | Pantheon | Master Yi
+3 | What does Jax fight with in his classic look? | A lamppost | A fishing rod | A broken oar | A pitchfork
+3 | What sort of creature is Aurelion Sol? | A star-forging dragon | A giant wolf | A sea serpent | A phoenix
+3 | Which champion is a phoenix made of ice? | Anivia | Ashe | Lissandra | Sejuani
+3 | Which Darkin lives in the scythe that Kayn carries? | Rhaast | Aatrox | Varus | Naafiri
+3 | What is Viego searching for a way to bring back? | His queen, Isolde | His lost army | His sunken ship | His brother
+3 | Which baby dragon joined as a champion in 2024? | Smolder | Shyvana | Gnar | Milio
+3 | What is the normal price of a control ward, in gold? | 75 | 10 | 300 | 500
+list | Which of these champions are yordles? | Teemo, Tristana, Poppy, Lulu, Veigar, Rumble, Ziggs, Heimerdinger | Annie, Zoe, Yuumi, Braum, Kindred, Nunu
+list | Which of these champions appear in Arcane? | Vi, Jinx, Caitlyn, Jayce, Viktor, Ekko, Heimerdinger, Singed | Yasuo, Ahri, Garen, Teemo, Ashe, Thresh
+list | Which of these champions are from Demacia? | Garen, Lux, Jarvan IV, Quinn, Galio, Fiora, Vayne, Shyvana | Darius, Draven, Yasuo, Ashe, Jinx, Azir
+list | Which of these champions are from Noxus? | Darius, Draven, Katarina, Swain, Sion, Talon, LeBlanc, Cassiopeia | Garen, Braum, Nasus, Irelia, Caitlyn, Gangplank
+list | Which of these champions are from Ionia? | Yasuo, Yone, Irelia, Karma, Shen, Zed, Akali, Jhin | Garen, Sejuani, Renekton, Vi, Illaoi, Swain
+list | Which of these champions are from the Freljord? | Ashe, Tryndamere, Braum, Sejuani, Olaf, Volibear, Lissandra, Ornn | Lux, Azir, Pyke, Ekko, Darius, Kennen
+list | Which of these are summoner spells? | Flash, Ignite, Smite, Teleport, Heal, Exhaust, Ghost, Barrier | Fireball, Requiem, Blizzard, Polymorph, Haste, Revive Ally
+list | Which of these are ranked tiers? | Iron, Bronze, Silver, Gold, Emerald, Diamond, Master, Challenger | Copper, Ruby, Radiant, Immortal, Champion, Steel
+list | Which of these are regions of Runeterra? | Demacia, Noxus, Ionia, Shurima, Zaun, Piltover, Ixtal, Bilgewater | Azeroth, Hyrule, Tamriel, Sanctuary, Kanto, Hoenn
+list | Which of these teams have won Worlds? | Fnatic, T1, DRX, Edward Gaming, FunPlus Phoenix, Invictus Gaming, Taipei Assassins, Bilibili Gaming | G2 Esports, Cloud9, KT Rolster, Weibo Gaming, Team Liquid, FURIA
+list | Which of these champions fight with a gun or cannon? | Caitlyn, Jinx, Miss Fortune, Graves, Lucian, Jhin, Tristana, Senna | Ashe, Varus, Draven, Sivir, Vayne, Yasuo
+list | Which of these are real League items? | Infinity Edge, Trinity Force, Thornmail, Guardian Angel, Warmog's Armor, Black Cleaver, Bloodthirster | Master Sword, Blade Mail, Aghanim's Scepter, Diamond Pickaxe, Frostmourne, Buster Sword
+number | In which year was League of Legends released? | 2009 | 1999 | 2018 |
+number | In which year was the first World Championship held? | 2011 | 2004 | 2019 |
+number | How many champions were in the game at the end of 2026? | 173 | 60 | 400 | champions
+number | How many champions did League Classic launch with in 2026? | 60 | 10 | 170 | champions
+number | How many World Championships had T1 won by the end of 2026? | 6 | 1 | 12 | titles
+number | In which year did Faker win his first World Championship? | 2013 | 2009 | 2020 |
+number | In which year did Arcane start on Netflix? | 2021 | 2012 | 2026 |
+number | In which year did Arcane's second season come out? | 2024 | 2018 | 2026 |
+number | How many episodes does Arcane have across both seasons? | 18 | 4 | 50 | episodes
+number | In which year did Teamfight Tactics launch? | 2019 | 2010 | 2025 |
+number | In which year did Legends of Runeterra launch? | 2020 | 2011 | 2026 |
+number | In which year did K/DA release "Pop/Stars"? | 2018 | 2009 | 2025 |
+number | In which year did Imagine Dragons release "Warriors"? | 2014 | 2009 | 2022 |
+number | How many minutes into a 2026 game does Baron Nashor appear? | 20 | 2 | 45 | minutes
+number | How many seconds into a 2026 game do minions first set off? | 30 | 5 | 180 | seconds
+number | How many champions are banned in a ranked game, if nobody skips? | 10 | 2 | 40 | champions
+number | What is the normal top level for most champions? | 18 | 5 | 100 | levels
+number | How many turrets does each team start with on Summoner's Rift? | 11 | 3 | 30 | turrets
+number | How many ranked tiers are there, from Iron to Challenger? | 10 | 3 | 25 | tiers
+number | What is the base cooldown of Flash, in seconds? | 300 | 20 | 900 | seconds
+number | How heavy was the original Summoner's Cup, in kilograms? | 32 | 2 | 90 | kilograms
+dash | Jinx and Vi are... | Sisters | Cousins
+dash | Yasuo and Yone are... | Brothers | Strangers
+dash | Garen and Lux are... | Siblings | Rivals
+dash | Nasus is most like a... | Jackal | Crocodile
+dash | Renekton is most like a... | Crocodile | Jackal
+dash | Volibear is a... | Bear | Wolf
+dash | Warwick is most like a... | Wolf | Bear
+dash | Twitch is a... | Rat | Frog
+dash | Tahm Kench is most like a... | Catfish | Spider
+dash | Elise turns into a... | Spider | Snake
+dash | Nidalee turns into a... | Cougar | Bear
+dash | Shyvana turns into a... | Dragon | Phoenix
+dash | Gnar turns into something... | Huge | Tiny
+dash | Anivia is made of... | Ice | Fire
+dash | Brand is made of... | Fire | Stone
+dash | Malphite is made of... | Rock | Slime
+dash | Zac is made of... | Slime | Rock
+dash | Blitzcrank is made of... | Metal | Wood
+dash | Maokai is a... | Tree | Robot
+dash | Ivern is a friend to the... | Forest | Factory
+dash | Teemo is a... | Yordle | Human
+dash | Draven fights with... | Axes | Arrows
+dash | Ashe fights with a... | Bow | Gun
+dash | Caitlyn fights with a... | Rifle | Bow
+dash | Jayce fights with a... | Hammer | Spear
+dash | Pantheon fights with a... | Spear | Bow
+dash | Nautilus fights with an... | Anchor | Axe
+dash | Sona makes... | Music | Potions
+dash | Hwei is a... | Painter | Singer
+dash | Seraphine is a... | Singer | Painter
+dash | Ornn is a... | Blacksmith | Baker
+dash | Singed leaves behind... | Poison | Gold
+dash | Jhin's favourite number is... | Four | Seven
+dash | Dr. Mundo is... | Purple | Orange
+dash | Gragas loves to... | Drink | Sew
+dash | Veigar is... | Tiny and evil | Huge and kind
+dash | Amumu is a sad... | Mummy | Clown
+dash | Shaco is an evil... | Clown | Mummy
+dash | Fiddlesticks is a... | Scarecrow | Snowman
+dash | Vladimir is a... | Blood mage | Ice mage
+dash | Demacia's enemy is... | Noxus | Ionia
+dash | Zaun is... | Below Piltover | Above Piltover
+dash | The Freljord is... | Freezing | Scorching
+dash | Shurima is mostly... | Desert | Jungle
+dash | Bilgewater is full of... | Pirates | Knights
+dash | Ixtal is mostly... | Jungle | Ice
+dash | The jungler starts in the... | Jungle | Top lane
+dash | The ADC usually goes... | Bot lane | Top lane
+dash | The support usually goes with the... | ADC | Top laner
+dash | Baron Nashor's pit is nearer... | Top lane | Bot lane
+dash | The dragon pit is nearer... | Bot lane | Top lane
+dash | Flash is a... | Summoner spell | Champion
+dash | Smite is for... | Junglers | Supports
+dash | Bronze is above... | Iron | Gold
+dash | Diamond is above... | Emerald | Master
+dash | Infinity Edge boosts... | Critical hits | Healing
+dash | Thornmail gives you... | Armour | Ability power
+dash | Boots make you... | Move faster | Hit harder
+dash | ARAM has... | One lane | Three lanes
+dash | The main map has... | Three lanes | Four lanes
+dash | The LCK is from... | South Korea | China
+dash | The LPL is from... | China | South Korea
+dash | The LEC is for... | Europe and nearby | South America
+dash | Faker plays for... | T1 | Gen.G
+dash | G2 and Fnatic are from... | Europe | Korea
+dash | Bilibili Gaming is from... | China | Brazil
+dash | Worlds 2026 was in the... | United States | United Kingdom
+dash | Worlds 2024 finished in... | London | Paris
+dash | K/DA sing... | Pop | Metal
+dash | Pentakill play... | Metal | Pop
+dash | Heartsteel is a... | Boy band | Girl group
+dash | "Warriors" is by... | Imagine Dragons | Linkin Park
+dash | Arcane is on... | Netflix | Disney+
+dash | Arcane's Silco is a... | Crime lord | Professor
+dash | Heimerdinger is a... | Scientist | Chef
+dash | Viktor first works with... | Jayce | Silco
+dash | Caitlyn grows up in... | Piltover | Zaun
+dash | Ekko grows up in... | Zaun | Piltover
+dash | Wild Rift is played on... | Phones | Paper
+dash | Valorant is a... | Shooter | Card game
+dash | Legends of Runeterra is a... | Card game | Shooter
+dash | Song of Nunu is about a boy and a... | Yeti | Dragon

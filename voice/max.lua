@@ -894,4 +894,5 @@ return {["welcome"]={0,11760,1.48,"233221222222113210","Welcome to Smarty Party!
 ["onecat"]={6317173,12997,1.72,"233233222122311131010","One category, start to finish!"},
 ["c_Colombian Food"]={6330170,8963,1.04,"2332221132100","Colombian Food!"},
 ["c_Cocktails"]={6339133,7869,0.81,"1320331110","Cocktails!"},
-["c_Brand Slogans"]={6347002,9727,1.12,"23332223211010","Brand Slogans!"}}
+["c_Brand Slogans"]={6347002,9727,1.12,"23332223211010","Brand Slogans!"},
+["c_League of Legends"]={6356729,10076,1.18,"133131331210110","League of Legends!"}}

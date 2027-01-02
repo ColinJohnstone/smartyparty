@@ -1,5 +1,9 @@
 # What's new
 
+## 1.3
+
+- New category: League of Legends, with about 290 questions on champions, the map, lore, esports, music and Arcane.
+
 ## 1.2
 
 - Three new categories: Colombian Food, Cocktails and Brand Slogans, with about 250 questions each.

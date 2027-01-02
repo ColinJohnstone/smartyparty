@@ -14,6 +14,7 @@ return function(K)
     ["On the Move"] = "Cars, trains and planes", ["Out There"] = "Space", ["Word Nerds"] = "Words and language", ["Myths and Monsters"] = "Myths and legends",
     ["Logged In"] = "Computers and tech", ["Harry Potter"] = "Books and films",
     ["Colombian Food"] = "Dishes, snacks and drinks", ["Cocktails"] = "Mixed drinks and bars", ["Brand Slogans"] = "Adverts and taglines",
+    ["League of Legends"] = "The game and Arcane",
   }
   local function seats() return K.seats() end
   local function total() return SECS * K.relax() end
