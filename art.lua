@@ -33,14 +33,16 @@ function A.rescale(s) if math.abs(s - A.scale) > 0.01 then A.scale = s; fonts = 
 
 function A.col(c, a) g.setColor(c[1], c[2], c[3], (c[4] or 1) * (a or 1)) end
 
+-- Capitals, accented ones too.
+local function upper(s) return (s:upper():gsub("\195([\160-\182\184-\190])", function(c) return "\195" .. string.char(c:byte() - 32) end)) end
 function A.text(s, x, y, w, kind, size, c, align, a)
-  if kind == "display" then s = s:upper() end
+  if kind == "display" then s = upper(s) end
   g.setFont(A.font(kind, size)); A.col(c, a); g.printf(s, x, y, w, align or "left")
 end
 
 -- Draw text as large as fits in the box, vertically centred.
 function A.fit(s, x, y, w, h, kind, size, c, align, min)
-  if kind == "display" then s = s:upper() end
+  if kind == "display" then s = upper(s) end
   local f, lines
   while true do
     f = A.font(kind, size)

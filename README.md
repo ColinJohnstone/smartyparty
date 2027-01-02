@@ -2,17 +2,19 @@
 
 # Smarty Party
 
-An original party quiz for 1 to 8 players, made for a homebrew Nintendo Switch. It also runs on a computer. It's written in Lua for [LÖVE](https://love2d.org), so there's nothing to compile.
+An original party quiz for 1 to 8 players, or up to 40 on their phones, made for a homebrew Nintendo Switch. It also runs on a computer. It's written in Lua for [LÖVE](https://love2d.org), so there's nothing to compile.
 
 ![Title screen](docs/title.jpg)
 
 - About 6,300 questions in 22 categories, 745 of them pictures and tunes
-- 15 games, plus computer players when you're short of people
+- 16 games, plus computer players when you're short of people
 - 36 pixel-art characters, or make a person of your own
-- Works with controllers, single Joy-Cons and the touch screen
+- Works with controllers, single Joy-Cons, the touch screen and phones
+- Phone Party: everyone scans a code on the TV and answers on their own phone, with no app
 
 | | |
 |---|---|
+| ![Phone Party](docs/phone-party.jpg) | ![What a phone shows](docs/phones.jpg) |
 | ![Boss Battle](docs/boss-battle.jpg) | ![Picture This](docs/picture-this.jpg) |
 | ![Timeline](docs/timeline.jpg) | ![Step Up](docs/step-up.jpg) |
 
@@ -39,12 +41,18 @@ Install [LÖVE 11.5](https://love2d.org), then drag this folder onto it. The key
 
 | Group | Games |
 |---|---|
-| Main events | The Big Show, One Category, Party Night, Boss Battle |
+| Main events | The Big Show, Phone Party, One Category, Party Night, Boss Battle |
 | Quick quizzes | Buzzer Battle, Hot Potato, Wager, Step Up, Blackout, Picture This |
 | Brain games | Timeline, Higher or Lower, Brain Race |
 | Just you | Three Strikes, Brain Test |
 
 The rules for each one are in [READ ME FIRST.txt](READ%20ME%20FIRST.txt), and in the pause menu while you play.
+
+## Play with phones
+
+The Switch and the phones need to be on the same Wi-Fi. Choose Phone Party, then scan the code on the TV. For the other games, press the top button on "Who's playing?" and switch Phones on, and each phone works as a controller.
+
+The game runs a small web server on your own network, on port 8080, and never goes on the internet. Anyone on that Wi-Fi can open the page, and you can remove players before you start. Guest networks usually stop devices from seeing each other, so use your main one.
 
 ## Add your own questions
 
@@ -57,6 +65,7 @@ Questions are plain text files. [How to add questions](packs/HOW%20TO%20ADD%20QU
 | `main.lua` | Startup, input, the pause menu and several of the games |
 | `show.lua`, `rounds/` | The Big Show and its rounds |
 | `boss.lua`, `buzzer.lua`, `timeline.lua` and others | One file for each of the other games |
+| `phones.lua`, `phone.html`, `crowd.lua` | The phone connection, the page phones open, and Phone Party |
 | `cast.lua`, `person.lua`, `monsters.lua`, `sprite.lua` | The pixel art, drawn in code |
 | `packs/`, `facts/` | Questions, pictures, tunes and facts |
 | `audio/`, `voice/` | Music, sound effects and the host's voice |

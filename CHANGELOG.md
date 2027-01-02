@@ -1,5 +1,12 @@
 # What's new
 
+## 1.4
+
+- New game: Phone Party, for up to 40 people. Scan the code on the TV and answer on your own phone.
+- Phones can be controllers in the other games too. Switch them on from "Who's playing?".
+- The computer players box is now "Computers and phones", and starts with no computers until you add some.
+- Accented capitals show properly.
+
 ## 1.3
 
 - New category: League of Legends, with about 290 questions on champions, the map, lore, esports, music and Arcane.

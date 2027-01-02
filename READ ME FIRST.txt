@@ -1,5 +1,5 @@
 SMARTY PARTY
-An original party quiz for 1 to 8 players.
+An original party quiz for 1 to 8 players, or up to 40 on their phones.
 (It used to be called The Know-It-Alps. The folder and the save file still use that name,
 so updating is a straight copy and nobody loses their profile.)
 
@@ -39,6 +39,21 @@ playing, or for whoever's turn it is. When several people answer at once, one ca
 screen and everyone else needs a controller: tap an empty place on "Who's playing?" to join
 that way. You can switch between buttons and taps whenever you like.
 
+PHONES
+Phones work as controllers, with no app. The Switch and the phones need to be on the same Wi-Fi.
+For a big group: choose Phone Party on the main menu. Everyone scans the code on the TV, types a
+name and picks a character. Up to 40 can play, and people can join halfway through.
+For any other game: on "Who's playing?" press the top button, switch Phones on, and scan the
+code. Each phone becomes a controller, up to the usual 8 players.
+The first phone in can start Phone Party, so nobody needs a controller once it's open.
+If a phone locks or drops out, wake it up and it comes back to the same place and score.
+If phones can't open the page:
+- Check they're on the same Wi-Fi as the Switch, not on mobile data or a guest network. Guest
+  networks usually stop devices from seeing each other.
+- Type the address exactly as it's shown, with the colon and the number after it.
+- If the TV says "No Wi-Fi", connect in the Switch's System Settings first.
+The game only talks to phones on your own network. It never goes on the internet itself.
+
 UPDATING
 Your profiles, stats and settings are now kept outside the game folder, in
 switch/know-it-alps-saves.txt on the SD card. Once that file is there, you can delete
@@ -63,6 +78,11 @@ right in a row gives a heart to whoever needs it most. Out of hearts, you're kno
 your next right answer gets you up again. You lose if everyone's down at once (with five or
 more players, three quarters of you). There are five monsters and three strengths, and the
 game remembers which ones you've beaten.
+Phone Party: a quiz for up to 40 people on their phones. The question's on the TV and the four
+answers are on every phone. A right answer scores 500 to 1,000, and quicker is better. Each one
+in a row adds 100, up to 500 extra, and the last question counts double. Choose a category or a
+mix, and 10, 15 or 20 questions. People with controllers can play too: switch Controllers on.
+To take somebody out, press the left button before you start, or tap them.
 One Category: pick a category and play nothing else, for 1 to 8 players. Choose 10, 20 or 30
 questions, or let "Surprise me" choose the category. Everyone answers at once if they each have
 a controller, or you take turns. Harder questions and faster answers score more, and the last

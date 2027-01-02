@@ -17,7 +17,7 @@ local best = 0
 local POSN = { "top", "right", "bottom", "left" }
 local INDEX = { top = 1, right = 2, bottom = 3, left = 4 }
 local DIFF = { "Easy", "Medium", "Hard" }
-local K = { inGame = {}, brain = {}, test = {}, potato = {}, wager = {}, party = {}, boss = {}, buzzer = {}, timeline = {}, higher = {}, onecat = {} }           -- shared with show.lua and the round files
+local K = { inGame = {}, brain = {}, test = {}, potato = {}, wager = {}, party = {}, boss = {}, buzzer = {}, timeline = {}, higher = {}, onecat = {}, crowd = {} }           -- shared with show.lua and the round files
 local options, editor = {}, {}
 local title, lobby, modes, packs, climb, avalanche, solo, results, cats, stats, picture = {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}
 
@@ -213,6 +213,8 @@ local function drawInterlude(q)
   else flag(x + 565, 318, 150, DIFF[q.d], C.snow) end
   for i = 1, 3 do A.col(cc, k * 3.6 > i and 1 or 0.25); g.circle("fill", x + 600 + i * 20, 392, 6) end
 end
+
+K.interlude = drawInterlude
 
 local function out3(k) k = math.max(0, math.min(1, k)); return 1 - (1 - k) ^ 3 end
 local function back(k) k = math.max(0, math.min(1, k)) - 1; return 1 + 2.4 * k * k * k + 1.4 * k * k end      -- overshoots a little
@@ -1267,6 +1269,7 @@ local GUIDE = {
   [K.timeline] = { "Timeline", "Four things that happened, one on each button.", "Press them in order, earliest first. Press one again to take it back.", "You get 50 for each one in the right place, and up to 200 more if they all are.", "The last round counts double." },
   [K.higher] = { "Higher or Lower", "You can see the first number. Is the next one higher or lower?", "Press the top button for higher, or the bottom one for lower.", "Right answers are worth 100, then 200, 300, 400 and 500 as your streak grows. A miss starts it again.", "On your own, you've three lives and a best score to beat." },
   [K.onecat] = { "One Category", "Every question comes from the category you picked.", "Everyone answers at once, or in turn if you're sharing a controller.", "Harder questions and faster answers score more. The last three count double.", "On your own, there's a best score for every category." },
+  [K.crowd] = { "Phone Party", "Scan the code with a phone on the same Wi-Fi. There's no app to install.", "The question's on the TV, and the answers are on your phone.", "A right answer scores up to 1,000. The quicker, the better.", "Each one in a row adds 100 more, up to 500. The last question counts double." },
   [K.party] = { "Party Night", "Different games in a row, on one scoreboard.", "First place gets 10 party points, then 7, 5, 4, 3, 2 and 1.", "The last game counts double." },
 }
 local SHOWGUIDE = { "The Big Show", "Every round scores points, and enough points win you a coloured square.", "The square is the colour of the category that took you over the line.", "Before the final you can hold up to four. Then it's one race for each category.", "Fill your box to win. If nobody does, the most squares wins." }
@@ -1287,8 +1290,9 @@ local function drawPause()
   A.col(C.ink, paused.lost and 0.965 or 0.9); g.rectangle("fill", 0, 0, 1280, 720)
   if paused.lost then
     hit(0, 0, 1280, 720, function() for _, s in ipairs(seats) do if s.dev == paused.lost then s.dev = K.touch.FINGER end end S.play("join"); paused = nil end)
-    A.text("Controller lost", 0, 220, 1280, "display", 72, C.snow, "center")
-    A.text("Reconnect it, or pick up a spare, and press any button. Plus or minus opens setup.", 0, 330, 1280, "body", 28, C.snow, "center")
+    local ph = K.phones.byDev(paused.lost)
+    A.text(ph and ph.name .. "'s phone dropped out" or "Controller lost", 0, 220, 1280, "display", 72, C.snow, "center")
+    A.text(ph and "Wake it up and it should come straight back. Or pick up a spare controller and press any button." or "Reconnect it, or pick up a spare, and press any button. Plus or minus opens setup.", 0, 330, 1280, "body", 28, C.snow, "center")
     A.text("Or tap here to carry on with the touch screen.", 0, 380, 1280, "body", 28, C.sun, "center")
     return
   end
@@ -1335,7 +1339,7 @@ end
 -- move from a cheerful one to a tense one, then to the final's, and never back down.
 local PATH = { [climb] = { "r2", "r3", "final" }, [avalanche] = { "r3", "r4", "final" }, [solo] = { "r1", "r4", "final" }, [picture] = { "r1", "r3", "final" }, [K.brain] = { "r2", "r4", "final" }, [K.test] = { "r2", "r3", "r4" },
   [K.potato] = { "r3", "r4", "final" }, [K.wager] = { "r2", "r4", "final" }, [K.party] = { "r1", "r1", "r2" }, [K.boss] = { "r3", "r4", "final" },
-  [K.buzzer] = { "r2", "r4", "final" }, [K.timeline] = { "r1", "r3", "final" }, [K.higher] = { "r2", "r3", "final" }, [K.onecat] = { "r1", "r3", "final" } }
+  [K.buzzer] = { "r2", "r4", "final" }, [K.timeline] = { "r1", "r3", "final" }, [K.higher] = { "r2", "r3", "final" }, [K.onecat] = { "r1", "r3", "final" }, [K.crowd] = { "r2", "r4", "final" } }
 local function music()
   local x
   if state == climb then
@@ -1402,6 +1406,9 @@ K.wheel = require("wheel")(K)
 K.host = require("host")(K)
 I.block = K.wheel.busy
 K.cpu = require("cpu")(K)
+function K.now() return state end
+function K.isPaused() return paused ~= nil or notice ~= nil end
+K.phones = require("phones")(K)
 K.touch = require("touch")(K, {
   state = function() return state end, hits = function() return hits end,
   at = function(x, y) return (x - view.x) / view.s, (y - view.y) / view.s end,
@@ -1419,16 +1426,18 @@ require("buzzer")(K)
 require("timeline")(K)
 require("higher")(K)
 require("onecat")(K)
+require("crowd")(K)
 require("menus")(K)
 require("party")(K)
 K.show = require("show")(K)
 controls = require("controls")(K)
 
 local inGame = K.inGame
-for s in pairs { [climb] = true, [avalanche] = true, [solo] = true, [picture] = true, [K.brain] = true, [K.test] = true, [K.potato] = true, [K.wager] = true, [K.boss] = true, [K.party] = true, [K.buzzer] = true, [K.timeline] = true, [K.higher] = true, [K.onecat] = true } do inGame[s] = true end
+for s in pairs { [climb] = true, [avalanche] = true, [solo] = true, [picture] = true, [K.brain] = true, [K.test] = true, [K.potato] = true, [K.wager] = true, [K.boss] = true, [K.party] = true, [K.buzzer] = true, [K.timeline] = true, [K.higher] = true, [K.onecat] = true, [K.crowd] = true } do inGame[s] = true end
 local function press(dev, kind, v, p)
   if pairing then return end
-  if dev ~= "touch" then
+  if dev:match("^phone") then K.touch.on = false
+  elseif dev ~= "touch" then
     K.touch.on = false
     -- Joy-Cons on the console and the screen are the same person, so the buttons take over their seat.
     if seatsOf(dev) == 0 and seatsOf(K.touch.FINGER) == 1 and NATIVE.attached() then for _, s in ipairs(seats) do if s.dev == K.touch.FINGER then s.dev = dev end end end
@@ -1472,6 +1481,7 @@ function love.load()
   P.level = tonumber(set:match("^(%d)")) or 2
   if P.level < 1 or P.level > 3 then P.level = 2 end
   relaxed = set:match("^%d\n1") ~= nil
+  K.crowd.load(P.readSave("phone_party.txt"))
   P.pics = math.max(1, math.min(3, tonumber(set:match("^%d\n%d\n%d\n(%d)")) or 2))
   pace = math.max(1, math.min(3, tonumber(set:match("^%d\n%d\n(%d)")) or 2))
   K.rumbles(set:match("^%d\n%d\n%d\n%d\n(%d)") ~= "0")
@@ -1509,6 +1519,7 @@ local function tickGame(dt)
   if I.nx and dt > 1 and inGame[state] and not paused then paused = {} end
   dt = math.min(dt, 0.1)
   time = time + dt
+  K.phones.update(dt)
   I.rep = state == editor or state == packs or state == lobby or state == cats or state == stats
   I.update(dt)
   local track, rush = music()
@@ -1568,6 +1579,22 @@ for name, fn in pairs { pressed = "pressed", moved = "moved", released = "releas
 end
 function love.keypressed(k)
   if k == "f11" then love.window.setFullscreen(not love.window.getFullscreen(), "desktop") else I.keypressed(k) end
+end
+-- A phone that's playing as a controller went quiet, came back, or left for good.
+function K.phoneGone(p)
+  if seatsOf(p.dev) > 0 and inGame[state] and state ~= K.crowd and not paused then paused = { lost = p.dev } end
+end
+function K.phoneBack(p)
+  if paused and paused.lost == p.dev then paused = nil; S.play("join") end
+  for _, s in ipairs(seats) do if s.dev == p.dev and s.look then s.look.name, s.look.a = p.name, p.a end end
+  dress()
+end
+function K.phoneLeft(p)
+  if seatsOf(p.dev) == 0 then return end
+  if inGame[state] and state ~= K.crowd then paused = { lost = p.dev }; return end
+  for i = #seats, 1, -1 do if seats[i].dev == p.dev then table.remove(seats, i) end end
+  dress()
+  if K.cpu.humans() == 0 then go(title) end
 end
 love.gamepadpressed = I.gamepadpressed
 love.joystickpressed = I.joystickpressed

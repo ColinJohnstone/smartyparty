@@ -27,7 +27,10 @@ I.capture = nil               -- while set, the setup screen gets every press: (
 
 function I.dev(j) return "pad" .. j:getID() end
 -- Shakes one controller: strength from 0 to 1, for so many seconds. Not every controller can.
+I.phone = nil                 -- (dev, seconds) phones.lua buzzes a phone
+I.phoneHeld = {}              -- which way each phone is holding left or right
 function I.rumble(dev, power, secs)
+  if dev:match("^phone") then if I.phone then I.phone(dev, secs) end return end
   for _, j in ipairs(love.joystick.getJoysticks()) do if I.dev(j) == dev then pcall(j.setVibration, j, power, power, secs) end end
 end
 local function slot(j)
@@ -181,6 +184,7 @@ I.block = function() return false end                      -- (dev) true while t
 -- -1..1 while a player holds left or right.
 function I.held(dev)
   if I.block(dev) then return 0 end
+  if I.phoneHeld[dev] then return I.phoneHeld[dev] end
   if dev == "key1" then return (love.keyboard.isDown("right") and 1 or 0) - (love.keyboard.isDown("left") and 1 or 0) end
   if dev == "key2" then return (love.keyboard.isDown("d") and 1 or 0) - (love.keyboard.isDown("a") and 1 or 0) end
   return axisX[dev] or 0

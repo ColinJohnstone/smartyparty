@@ -200,20 +200,35 @@ return function(K)
     setReady(dev, false)
     table.insert(seats(), CPU.humans() + 1, { dev = dev, last = "right", lastT = now() }); S.play("join"); K.dress()
   end
-  -- The computer players box: how many, and how good.
+  -- A phone takes a seat. It plays as the profile with its name, if there is one.
+  function K.canSeat() return CPU.humans() < MAX end
+  function K.seatPhone(p)
+    if CPU.humans() >= MAX or seatsOf(p.dev) > 0 then return end
+    if #seats() >= MAX then CPU.set(CPU.count() - 1) end
+    local s = { dev = p.dev, last = "right", lastT = now(), look = K.phones.look(p.a, p.id) }
+    s.look.name = p.name
+    for _, f in ipairs(F.list) do if f.name:lower() == p.name:lower() then
+      local taken = false
+      for _, o in ipairs(seats()) do if o.prof == f then taken = true end end
+      if not taken then s.prof = f end
+    end end
+    table.insert(seats(), CPU.humans() + 1, s); S.play("join"); K.dress()
+  end
+  -- The extra players box: computers, how good they are, and phones.
   local function cpuPress(kind, v)
     local b = lobby.box
     if not b then return end
     if kind == "nav" then
-      if v == "up" or v == "down" then b.row = 3 - b.row; S.play("move")
+      if v == "up" or v == "down" then b.row = (b.row - 1 + (v == "up" and -1 or 1)) % 3 + 1; S.play("move")
       else
         local d = v == "left" and -1 or 1
         if b.row == 1 then local n = CPU.count(); CPU.set(n + d); S.play(CPU.count() ~= n and (d > 0 and "join" or "move") or "no")
-        else CPU.level = (CPU.level - 1 + d) % 3 + 1; S.play("move") end
+        elseif b.row == 2 then CPU.level = (CPU.level - 1 + d) % 3 + 1; S.play("move")
+        elseif K.phones.on then K.phones.stop(); S.play("move") else S.play(K.phones.start() and "ok" or "no") end
       end
     else lobby.box = nil; S.play("ok") end
   end
-  local function openBox(dev) lobby.box = { dev = dev, row = 1 }; if CPU.count() == 0 then CPU.set(#seats() == 1 and 3 or 1) end S.play("ok") end
+  local function openBox(dev) lobby.box = { dev = dev, row = 1 }; S.play("ok") end
   function lobby.enter() K.party.on = nil; K.dress(); lobby.box, lobby.ask = nil, nil end
   function lobby.press(dev, kind, v)
     local list = seats()
@@ -323,23 +338,27 @@ return function(K)
     local x = hint(50, 646, "right", #wait == 0 and "Go" or "Ready")
     if #list < MAX then x = hint(x, 646, "left", K.touch.say("Share this controller", "Share")) end
     if not K.touch.on or #wait == 0 then x = hint(x, 646, "bottom", #wait == 0 and "Not ready" or "Drop out") end
-    hint(x, 646, "top", "Computer players")
+    hint(x, 646, "top", "Computers and phones")
     A.text(K.touch.say("Plus or minus: controllers", "Tap here: controllers"), 960, 655, 270, "body", 19, C.mist, "right")
     hit(960, 646, 270, 44, function() K.setupControllers() end)
     if lobby.box then
       A.col(C.ink, 0.72); g.rectangle("fill", 0, 0, 1280, 720)
       hit(0, 0, 1280, 720, function() cpuPress("face", "right") end)
-      panel(350, 200, 580, 320, C.deep, 0.99, 20); hit(350, 200, 580, 320, function() end)
-      A.text("Computer players", 350, 214, 580, "display", 44, C.snow, "center")
-      for i, r in ipairs { { "How many", tostring(CPU.count()) }, { "How good", CPU.LEVELS[CPU.level] } } do
-        local y, on = 288 + (i - 1) * 74, lobby.box.row == i
-        panel(380, y, 520, 62, on and C.sel or C.ink, 0.97, 12)
-        A.fit(r[1], 404, y, 200, 62, "display", 30, on and C.ink or C.snow, "left")
-        A.text(r[2], 640, y + 12, 220, "display", 31, on and C.ink or C.sun, "center")
-        arrow(632, y + 31, "left", on and C.ink or C.mist); arrow(868, y + 31, "right", on and C.ink or C.mist)
-        hit(380, y, 520, 62, function(mx) if lobby.box then lobby.box.row = i end cpuPress("nav", mx < 750 and "left" or "right") end)
+      local ph = K.phones
+      panel(150, 130, 980, 470, C.deep, 0.99, 20); hit(150, 130, 980, 470, function() end)
+      A.text("Computers and phones", 190, 148, 560, "display", 44, C.snow)
+      for i, r in ipairs { { "Computers", tostring(CPU.count()) }, { "How good", CPU.LEVELS[CPU.level] }, { "Phones", ph.on and "On" or "Off" } } do
+        local y, on = 224 + (i - 1) * 78, lobby.box.row == i
+        panel(190, y, 520, 66, on and C.sel or C.ink, 0.97, 12)
+        A.fit(r[1], 214, y, 200, 66, "display", 30, on and C.ink or C.snow, "left")
+        A.text(r[2], 450, y + 14, 220, "display", 31, on and C.ink or C.sun, "center")
+        arrow(442, y + 33, "left", on and C.ink or C.mist); arrow(678, y + 33, "right", on and C.ink or C.mist)
+        hit(190, y, 520, 66, function(mx) if lobby.box then lobby.box.row = i end cpuPress("nav", mx < 560 and "left" or "right") end)
       end
-      hint(570, 454, "right", "Done")
+      A.fit(ph.on and "Scan the code, type a name, then press Join on the phone. It works like a controller." or "Short of controllers? Turn phones on and use them instead.", 194, 462, 512, 62, "body", 22, C.mist, "left", 14)
+      hint(190, 536, "right", "Done")
+      if ph.on then ph.drawJoin(794, 168, 272)
+      else A.col(C.ink, 0.6); g.rectangle("fill", 794, 168, 272, 272); A.text("For a bigger group, up to " .. ph.MAX .. ", play Phone Party from the main menu.", 814, 250, 232, "body", 23, C.mist, "center") end
     end
   end
 
@@ -364,11 +383,12 @@ return function(K)
     { "Timeline", "Inventions, films, battles, songs. Put four of them in the order they happened, earliest first.", "1 to 8 players" },
     { "Higher or Lower", "Taller or shorter? Faster or slower? Call it right and keep your streak going, because every one in a row is worth more.", "1 to 8 players" },
     { "One Category", "Know everything about history, music or Harry Potter? Pick one category and play nothing else, for 10, 20 or 30 questions.", "1 to 8 players" },
+    { "Phone Party", "A quiz for the whole room. Everyone scans a code and answers on their own phone. Quick answers score more, and the top three get a podium.", "1 to " .. K.phones.MAX .. " players, on phones" },
   }
   -- How they're laid out: five groups, with only one group's games on show. Up and down changes
   -- the group, left and right goes along it, and each group remembers where you were.
   local GROUPS = {
-    { "Main events", { 1, 19, 14, 15 }, 1 },
+    { "Main events", { 1, 20, 19, 14, 15 }, 1 },
     { "Quick quizzes", { 16, 12, 13, 5, 6, 2 }, 16 },
     { "Brain games", { 17, 18, 3 }, 17 },
     { "Just you", { 7, 4 }, 7 },
@@ -381,6 +401,7 @@ return function(K)
   function modes.enter() K.party.on = nil; modes.i = modes.i or 1; modes.msg = nil; modes.at = nil; K.dress(); K.setColors({}) end
   local function canPlay(i)
     local n = #seats()
+    if i == 20 then if not K.phones.can then return false, "Phones can't connect to this version of the game." end return true end
     if i == 1 and n < 2 then return false, "The Big Show needs two players. You can add computer ones on the Players screen." end
     if i == 3 then
       if n < 2 then return false, "Brain Race needs two players. Add computer ones on the Players screen, or try Brain Test." end
@@ -413,7 +434,7 @@ return function(K)
       local ok, why = canPlay(i)
       if P.count() == 0 and i ~= 3 and i ~= 4 then ok, why = false, "No questions found. Check the packs folder." end
       if not ok then modes.msg = why; S.play("no"); return end
-      S.play("ok"); go(({ K.show.setup, K.picture, K.brain, K.test, K.climb, K.avalanche, K.solo, [12] = K.potato, [13] = K.wager, [14] = K.party, [15] = K.boss, [16] = K.buzzer, [17] = K.timeline, [18] = K.higher, [19] = K.onecat })[i])
+      S.play("ok"); go(({ K.show.setup, K.picture, K.brain, K.test, K.climb, K.avalanche, K.solo, [12] = K.potato, [13] = K.wager, [14] = K.party, [15] = K.boss, [16] = K.buzzer, [17] = K.timeline, [18] = K.higher, [19] = K.onecat, [20] = K.crowd })[i])
     elseif v == "bottom" then S.play("move"); toPlayers() end
   end
   local function preview(i, x, y, t)                       -- a little scene for each item, 580 by 262
@@ -607,6 +628,20 @@ return function(K)
         K.panel(bx, by, 132, 74, C.snow, 0.97, 10); A.fit(set[k][1], bx + 6, by + 6, 120, 62, "body", 21, C.ink, "center", 12)
         if e > 0.95 then A.col(C.sun); g.rectangle("fill", bx + 64, by + 70, 4, 34); g.circle("fill", bx + 66, y + 155, 9); A.text(set[k][2], bx - 4, y + 172, 140, "display", 34, C.sun, "center") end
       end
+    elseif i == 20 then                                    -- a row of phones, all answering
+      local cols = { A.hex "A995FF", A.hex "2FD8B4", A.hex "FF9340", A.hex "FF7EB6" }
+      local c = t % 4
+      for p = 0, 4 do
+        local px, py = x + 18 + p * 112, y + 20 + math.sin(t * 2 + p) * 5
+        local pick, at = (math.floor(t / 4) * 7 + p * 3) % 4, 0.5 + (p * 0.37) % 1.1
+        K.panel(px, py, 98, 168, C.ink, 0.98, 10); A.col(C.slate); g.rectangle("line", px, py, 98, 168, 10)
+        for q = 0, 3 do
+          local done = c > at
+          A.col(cols[q + 1], done and q ~= pick and 0.18 or 1); g.rectangle("fill", px + 9 + q % 2 * 41, py + 16 + math.floor(q / 2) * 68, 38, 64, 4)
+          if done and q == pick then A.tick(px + 28 + q % 2 * 41, py + 48 + math.floor(q / 2) * 68, 22, C.ink) end
+        end
+        A.climber(look((p * 6 + 3) % 34 + 1, p + 1), px + 49, y + 254, 0.95, c > at and "cheer" or nil, t + p)
+      end
     elseif i == 19 then                                    -- the light runs round the categories and lands on one
       local list, n9 = P.every(), 9
       local lap, c = math.floor(t / 4.2), t % 4.2
@@ -644,7 +679,7 @@ return function(K)
     end
   end
   -- Every game has a colour and a sign of its own.
-  local TINT = { "FFC83D", "2ED3B7", "FF6B5E", "B77BFF", "4FA8FF", "FF9340", "FF5F8F", "8FB0BE", "8FB0BE", "8FB0BE", "8FB0BE", "A6E04B", "5AD1FF", "FF7AE0", "F0503C", "FFE45C", "8FB4FF", "34C98E", "FFAE9E" }
+  local TINT = { "FFC83D", "2ED3B7", "FF6B5E", "B77BFF", "4FA8FF", "FF9340", "FF5F8F", "8FB0BE", "8FB0BE", "8FB0BE", "8FB0BE", "A6E04B", "5AD1FF", "FF7AE0", "F0503C", "FFE45C", "8FB4FF", "34C98E", "FFAE9E", "A995FF" }
   for i, h in ipairs(TINT) do TINT[i] = A.hex(h) end
   modes.tint = TINT
   local function sign(i, x, y, s, c, dark)                 -- drawn round x, y; dark is the colour of the gaps
@@ -689,6 +724,9 @@ return function(K)
       g.polygon("fill", -44, 0, -24, -36, -4, 0); g.rectangle("fill", -32, -2, 16, 36); g.polygon("fill", 4, 0, 24, 36, 44, 0); g.rectangle("fill", 16, -34, 16, 36)
     elseif i == 19 then                                    -- four squares, and one of them picked
       g.setLineWidth(6); for k = 0, 3 do g.rectangle(k == 1 and "fill" or "line", -38 + k % 2 * 42, -38 + math.floor(k / 2) * 42, 34, 34, 5) end
+    elseif i == 20 then                                    -- a phone with four answers on it
+      g.rectangle("fill", -28, -48, 56, 96, 8); A.col(dark); g.rectangle("fill", -21, -38, 42, 72, 2); g.circle("fill", 0, 41, 4)
+      A.col(c); for k = 0, 3 do g.rectangle("fill", -18 + k % 2 * 19, -34 + math.floor(k / 2) * 33, 17, 31, 2) end
     else for k = -1, 1 do g.rectangle("fill", -40, k * 28 - 4, 80, 8, 4); g.circle("fill", ({ 16, -18, 6 })[k + 2], k * 28, 12) end end
     g.pop()
   end

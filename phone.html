@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050B12">
+<link rel="icon" href="data:,">
+<title>__TITLE__</title>
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{background:#050B12;color:#F2F8FA;font:500 18px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:none}
+#app{height:100%;height:100dvh;display:flex;flex-direction:column;padding:max(12px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));max-width:900px;margin:auto}
+h1,h2,.b{font-weight:800;text-transform:uppercase;letter-spacing:.01em;line-height:1.05}
+h1{font-size:clamp(34px,11vw,56px)}
+h2{font-size:clamp(28px,9vw,46px)}
+button{font:inherit;color:inherit;border:0;background:none;touch-action:manipulation}
+button:focus-visible,input:focus-visible{outline:3px solid #F2F8FA;outline-offset:2px}
+.cut{clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,16px 100%,0 calc(100% - 16px))}
+.emo .cut{clip-path:none}
+.top{display:flex;align-items:center;gap:10px;min-height:48px;flex:none}
+.top .name{font-weight:800;font-size:20px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top button{color:#8FB0BE;font-size:16px;padding:12px 4px 12px 16px;min-height:44px}
+.face{width:48px;height:48px;background:url(/faces.png) 0 0/336px auto;image-rendering:pixelated;flex:none}
+.mid{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:14px}
+.mid p{color:#B9CFD8;font-size:20px;max-width:30ch}
+.go{background:#FFB627;color:#050B12;font-size:24px;padding:18px 34px;min-height:64px;font-weight:800;text-transform:uppercase}
+.go:active{background:#FFD37A}
+.go:disabled{background:#284557;color:#8FB0BE}
+label{display:block;font-weight:700;margin:18px 0 8px}
+input{width:100%;font:700 26px/1 system-ui,sans-serif;padding:16px;background:#10212E;color:#F2F8FA;border:2px solid #284557;border-radius:0;-webkit-user-select:text;user-select:text}
+#join{display:flex;flex-direction:column;height:100%;min-height:0}
+#join .go{margin-top:14px;flex:none}
+.faces{flex:1;min-height:120px;overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:8px;align-content:start;padding:2px;touch-action:pan-y}
+.faces button{background:#10212E;height:68px;display:grid;place-items:center;border:3px solid transparent}
+.faces button[aria-pressed=true]{background:#284557;border-color:#FFB627}
+.q{font-size:clamp(17px,4.8vw,24px);font-weight:700;text-align:center;padding:6px 0 12px;flex:none;max-height:26vh;overflow:auto}
+.four{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px}
+.four button{color:#050B12;padding:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-weight:700;font-size:clamp(17px,5vw,26px);line-height:1.15;overflow:hidden;overflow-wrap:anywhere}
+.four button .b{font-size:clamp(26px,8vw,40px)}
+.four.done button:not(.me){background:#10212E!important;color:#6F909E}
+.emo{flex:none;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}
+.emo button{padding:0;font-size:clamp(20px,6.4vw,32px);height:52px;background:#10212E}
+.emo button:active{background:#284557}
+.pad{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;gap:10px}
+.cross{position:relative;width:min(40vh,66vw,250px);aspect-ratio:1}
+.cross button{position:absolute;width:35%;height:35%;background:#10212E;color:#8FB0BE;display:grid;place-items:center;font-size:24px;touch-action:none}
+.cross button.on{background:#FFB627;color:#050B12}
+.cross .up{left:32.5%;top:0}.cross .down{left:32.5%;bottom:0}.cross .left{left:0;top:32.5%}.cross .right{right:0;top:32.5%}
+.face4 button{border-radius:50%;background:#284557;color:#F2F8FA}
+#off{position:fixed;inset:auto 0 0 0;background:#FF5A36;color:#050B12;text-align:center;font-weight:700;padding:12px max(12px,env(safe-area-inset-bottom));display:none}
+@media (orientation:landscape){
+.pad{flex-direction:row}.cross{width:min(66vh,40vw,300px)}
+.four button{flex-direction:row}
+#join{max-width:640px;margin:auto;width:100%}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="off" role="status">Reconnecting...</div>
+<script>
+"use strict";
+var NAMES=__FACES__,COL=["#A995FF","#2FD8B4","#FF9340","#FF7EB6"],EMO=["😂","👏","😱","🤔","😭","😎","❤️","👍"];
+var app=document.getElementById("app"),off=document.getElementById("off");
+var ws,tries=0,last="",stop=false,inGame=false,heard=0,mem={};
+function get(k){try{return localStorage.getItem("sp_"+k)}catch(e){return mem[k]||null}}
+function put(k,v){mem[k]=v;try{localStorage.setItem("sp_"+k,v)}catch(e){}}
+var tok=get("tok");
+if(!tok){tok="";for(var i=0;i<20;i++)tok+="abcdefghijkmnpqrstuvwxyz23456789"[Math.floor(Math.random()*32)];put("tok",tok)}
+var me={n:get("name")||"",a:+get("face")||1+Math.floor(Math.random()*NAMES.length)};
+var wants=get("in")==="1"&&!!me.n;
+
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function say(){if(ws&&ws.readyState===1)ws.send([].join.call(arguments,"\t"))}
+function face(a){var f=el("span","face"),i=a-1;f.style.backgroundPosition=(-(i%7)*48)+"px "+(-Math.floor(i/7)*48)+"px";return f}
+function press(b,fn){b.addEventListener("click",function(e){e.preventDefault();fn(b)});return b}
+function buzz(ms){if(navigator.vibrate)try{navigator.vibrate(ms)}catch(e){}}
+
+function connect(){
+  if(stop)return;
+  try{ws=new WebSocket("ws://"+location.host+"/ws")}catch(e){return again()}
+  var mine=ws;
+  ws.onopen=function(){tries=0;heard=Date.now();off.style.display="none";last="";if(wants)say("hi",tok,me.n,me.a);else joinForm()};
+  ws.onmessage=function(e){heard=Date.now();var v;try{v=JSON.parse(e.data)}catch(x){return}show(v)};
+  ws.onclose=function(){if(ws===mine)again()};
+}
+function again(){if(stop)return;off.style.display="block";tries++;setTimeout(connect,Math.min(3000,400*tries))}
+setInterval(function(){
+  if(stop||!ws)return;
+  if(ws.readyState===1){if(Date.now()-heard>9000)ws.close();else say("p")}
+},3000);
+document.addEventListener("visibilitychange",function(){if(!document.hidden&&ws){if(ws.readyState===1)say("p");else if(ws.readyState===3){tries=0;connect()}}});
+
+function joinForm(msg){
+  inGame=false;app.textContent="";
+  var f=el("form");f.id="join";f.autocomplete="off";
+  f.append(el("h1","",document.title));
+  if(msg){var p=el("p","",msg);p.style.color="#FFC247";p.style.marginTop="8px";f.append(p)}
+  var l=el("label","","Your name");l.htmlFor="nm";
+  var i=el("input");i.id="nm";i.maxLength=12;i.value=me.n;i.autocapitalize="words";i.spellcheck=false;i.enterKeyHint="go";
+  var l2=el("label","","Your character"),box=el("div","faces");
+  NAMES.forEach(function(n,k){
+    var b=el("button");b.type="button";b.setAttribute("aria-label",n);b.setAttribute("aria-pressed",k+1===me.a);b.append(face(k+1));
+    press(b,function(){me.a=k+1;box.querySelectorAll("button").forEach(function(x,j){x.setAttribute("aria-pressed",j===k)})});box.append(b)
+  });
+  var g=el("button","go cut","Join");g.type="submit";
+  f.append(l,i,l2,box,g);
+  f.onsubmit=function(e){e.preventDefault();me.n=i.value.trim();if(!me.n){i.focus();return}
+    put("name",me.n);put("face",me.a);put("in","1");wants=true;i.blur();say("hi",tok,me.n,me.a)};
+  app.append(f);
+  var on=box.children[me.a-1];if(on)box.scrollTop=Math.max(0,on.offsetTop-box.offsetTop-70);
+}
+function leave(){say("x");wants=false;put("in","0");joinForm()}
+
+function bar(v){
+  var t=el("div","top");t.append(face(v.a||me.a));
+  var n=el("span","name",v.n||me.n);if(v.c)n.style.color="#"+v.c;t.append(n);
+  if(v.s==="pad")t.append(press(el("button","","Pause"),function(){say("m")}));
+  if(v.s!=="ask")t.append(press(el("button","","Leave"),function(){if(confirm("Leave the game?"))leave()}));
+  return t
+}
+function emojis(){
+  var d=el("div","emo"),t=0;
+  EMO.forEach(function(x,k){var b=el("button","cut",x);b.setAttribute("aria-label","Send "+x);press(b,function(){var n=Date.now();if(n-t<700)return;t=n;say("e",k+1);buzz(12)});d.append(b)});
+  return d
+}
+function message(v){
+  var m=el("div","mid");
+  var h=el("h2","",v.h||"");if(v.ok===true)h.style.color="#2EE59D";if(v.ok===false)h.style.color="#FF7A5C";m.append(h);
+  if(v.big)m.append(el("h1","",v.big));
+  if(v.m)m.append(el("p","",v.m));
+  if(v.go)m.append(press(el("button","go cut",v.go),function(b){b.disabled=true;setTimeout(function(){b.disabled=false},1200);say(v.act||"go")}));
+  return m
+}
+function cross(c,names,each){
+  var d=el("div","cross "+c);
+  names.forEach(function(n){var b=el("button",n[0]+(c?"":" cut"),n[2]);b.setAttribute("aria-label",n[1]);
+    b.addEventListener("pointerdown",function(e){e.preventDefault();try{b.setPointerCapture(e.pointerId)}catch(x){}b.classList.add("on");buzz(8);each(n[0],true)});
+    ["pointerup","pointercancel"].forEach(function(k){b.addEventListener(k,function(){if(b.classList.contains("on")){b.classList.remove("on");each(n[0],false)}})});
+    b.addEventListener("keydown",function(e){if((e.key==="Enter"||e.key===" ")&&!e.repeat){e.preventDefault();each(n[0],true);each(n[0],false)}});
+    d.append(b)});
+  return d
+}
+var FACE={up:"top",down:"bottom",left:"left",right:"right"};
+function show(v){
+  if(v.s==="p")return;
+  if(v.s==="v"){buzz(v.v);return}
+  if(v.s==="bye")return;
+  if(v.s==="out"){wants=false;put("in","0");stop=true;app.textContent="";app.append(message({h:"You've been removed",m:"Ask whoever's running the game."}));ws.close();return}
+  if(v.s==="moved"){stop=true;app.textContent="";app.append(message({h:"Open somewhere else",m:"You're playing in another tab. Close this one."}));return}
+  if(v.s==="full"){wants=false;joinForm("The game's full right now. Try again in a minute.");return}
+  var t=JSON.stringify(v);if(t===last)return;
+  var was=last?JSON.parse(last):{};last=t;inGame=true;
+  if(v.s==="ask"&&was.s==="ask"&&was.i===v.i){             // same question: just mark the answer
+    var f=app.querySelector(".four");if(f&&v.k){f.classList.add("done");f.children[v.k-1].classList.add("me")}return}
+  if(v.s==="pad"&&was.s==="pad"&&was.n===v.n)return;       // don't rebuild under somebody's thumbs
+  app.textContent="";app.append(bar(v));
+  if(v.s==="pad"){
+    var p=el("div","pad");
+    p.append(cross("",[["up","Up","▲"],["left","Left","◀"],["right","Right","▶"],["down","Down","▼"]],function(d,on){
+      if(on)say("n",d);if(d==="left"||d==="right")say("h",on?(d==="left"?-1:1):0)}),
+      cross("face4",[["up","Top button",""],["left","Left button",""],["right","Right button",""],["down","Bottom button",""]],function(d,on){if(on)say("f",FACE[d])}));
+    app.append(p,emojis());return}
+  if(v.s==="ask"){
+    app.append(el("div","q",v.q));
+    var four=el("div","four");
+    v.o.forEach(function(o,k){var b=el("button","cut");b.style.background=COL[k];b.append(el("span","b","ABCD"[k]),el("span","",o));
+      press(b,function(){if(four.classList.contains("done"))return;four.classList.add("done");b.classList.add("me");buzz(20);say("a",v.i,k+1)});four.append(b)});
+    if(v.k){four.classList.add("done");four.children[v.k-1].classList.add("me")}
+    app.append(four);return}
+  if(v.s==="res"&&was.s!=="res")buzz(v.ok?[30,40,60]:120);
+  app.append(message(v),emojis());
+}
+app.append(message({h:"Connecting..."}));
+connect();
+</script>
+</body>
+</html>

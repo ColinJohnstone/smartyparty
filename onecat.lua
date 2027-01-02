@@ -47,6 +47,7 @@ return function(K)
     for i = #o, 1, -1 do if o[i].words < LENGTHS[1] then table.remove(o, i) end end
     return o
   end
+  R.playable = list                                        -- Phone Party offers the same ones
   function R.enter()
     R.phase, R.t, R.list, R.scroll = "setup", 0, list(), R.slide
     R.i = math.min(R.i, math.max(1, #R.list))
